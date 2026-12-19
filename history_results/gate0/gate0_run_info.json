@@ -1,0 +1,63 @@
+[
+ {
+  "chip": "chip1",
+  "raw_spots": 25948,
+  "raw_genes": 63481,
+  "kept_spots": 25533,
+  "sections": {
+   "0": 10944,
+   "1": 10118,
+   "2": 4130,
+   "3": 341
+  },
+  "kept_genes": 22051,
+  "gate_edge_retention": 0.9971464241127163,
+  "nmf_rel_err": 0.9096395969390869,
+  "nmf_offdiag_cos": 0.10268775373697281,
+  "spot_weight_range": [
+   0.15394364009102002,
+   10.000463004107077
+  ],
+  "seconds": 9.5
+ },
+ {
+  "chip": "chip2",
+  "raw_spots": 14526,
+  "raw_genes": 62432,
+  "kept_spots": 13931,
+  "sections": {
+   "0": 7446,
+   "1": 5317,
+   "2": 1168
+  },
+  "kept_genes": 11550,
+  "gate_edge_retention": 0.9993799852537033,
+  "nmf_rel_err": 0.9144757390022278,
+  "nmf_offdiag_cos": 0.0884954035282135,
+  "spot_weight_range": [
+   0.09993119713892483,
+   4.426123779156916
+  ],
+  "seconds": 4.3
+ },
+ {
+  "chip": "chip4",
+  "raw_spots": 14131,
+  "raw_genes": 70766,
+  "kept_spots": 14000,
+  "sections": {
+   "0": 7888,
+   "1": 5007,
+   "2": 1105
+  },
+  "kept_genes": 14427,
+  "gate_edge_retention": 0.9982320406144064,
+  "nmf_rel_err": 0.8700886964797974,
+  "nmf_offdiag_cos": 0.12681812047958374,
+  "spot_weight_range": [
+   0.0999959958074342,
+   9.999599580743418
+  ],
+  "seconds": 3.5
+ }
+]

@@ -1,0 +1,79 @@
+{
+  "psg_version": "1.0.0",
+  "Leaf_NullA_PolyStruct": {
+    "n_traits": 10,
+    "psg_any": 0.1,
+    "psg_target_recall": null,
+    "psg_wrong_dom": null,
+    "gsmap_bonf_any": 0.2,
+    "gsmap_bonf_target_recall": null,
+    "gsmap_bonf_wrong_dom": null,
+    "gsmap_nom_any": 0.3,
+    "gsmap_nom_target_recall": null
+  },
+  "Leaf_NullB_MendelianBomb": {
+    "n_traits": 10,
+    "psg_any": 0.1,
+    "psg_target_recall": null,
+    "psg_wrong_dom": null,
+    "gsmap_bonf_any": 0.0,
+    "gsmap_bonf_target_recall": null,
+    "gsmap_bonf_wrong_dom": null,
+    "gsmap_nom_any": 0.1,
+    "gsmap_nom_target_recall": null
+  },
+  "Leaf_SigVasc_4.5pct": {
+    "n_traits": 10,
+    "psg_any": 0.0,
+    "psg_target_recall": 0.0,
+    "psg_wrong_dom": 0.0,
+    "gsmap_bonf_any": 0.0,
+    "gsmap_bonf_target_recall": 0.0,
+    "gsmap_bonf_wrong_dom": 0.0,
+    "gsmap_nom_any": 0.1,
+    "gsmap_nom_target_recall": 0.0
+  },
+  "Seed_NullA_PolyStruct": {
+    "n_traits": 10,
+    "psg_any": 0.0,
+    "psg_target_recall": null,
+    "psg_wrong_dom": null,
+    "gsmap_bonf_any": 0.1,
+    "gsmap_bonf_target_recall": null,
+    "gsmap_bonf_wrong_dom": null,
+    "gsmap_nom_any": 0.3,
+    "gsmap_nom_target_recall": null
+  },
+  "Seed_NullB_MendelianBomb": {
+    "n_traits": 10,
+    "psg_any": 0.1,
+    "psg_target_recall": null,
+    "psg_wrong_dom": null,
+    "gsmap_bonf_any": 0.1,
+    "gsmap_bonf_target_recall": null,
+    "gsmap_bonf_wrong_dom": null,
+    "gsmap_nom_any": 0.4,
+    "gsmap_nom_target_recall": null
+  },
+  "Seed_SigCoat_11.3pct": {
+    "n_traits": 10,
+    "psg_any": 0.1,
+    "psg_target_recall": 0.1,
+    "psg_wrong_dom": 0.0,
+    "gsmap_bonf_any": 0.0,
+    "gsmap_bonf_target_recall": 0.0,
+    "gsmap_bonf_wrong_dom": 0.0,
+    "gsmap_nom_any": 0.1,
+    "gsmap_nom_target_recall": 0.1
+  },
+  "timing_seconds": {
+    "psg_bank": 147.1,
+    "psg_spatial": 2.7,
+    "psg_infer_60pairs": 67.1,
+    "psg_total": 216.9,
+    "gcta_fastgwa_50traits": 528.5,
+    "gsmap_ldweights": 0.0,
+    "gsmap_leaf_seed_infer": 44.0,
+    "gsmap_total": 572.5
+  }
+}

@@ -1,0 +1,797 @@
+2026-12-16 18:27:42 INFO     gsMap - Stage quick_mode started | run_id=20261216T102742.156861Z__quick_mode__GPU5090__pid1593990__c0294e95
+                                   ___  ___            
+                                   |  \/  |            
+                          __ _ ___ | .  . | __ _ _ __  
+                         / _` / __|| |\/| |/ _` | '_ \ 
+                        | (_| \__ \| |  | | (_| | |_) |
+                         \__, |___/\_|  |_/\__,_| .__/ 
+                          __/ |                 | |    
+                         |___/                  |_|
+                                Version: 2.0.0b2                                
+================================================================================
+2026-12-16 18:27:42 INFO     gsMap - Running quick mode...
+2026-12-16 18:27:42 INFO     gsMap - Started at: 2026-12-16 18:27:42
+2026-12-16 18:27:42 INFO     gsMap.config - Using h5ad_path with 1 files
+2026-12-16 18:27:42 INFO     gsMap - Starting Quick Mode Pipeline
+2026-12-16 18:27:42 INFO     gsMap - Working directory: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work
+2026-12-16 18:27:42 INFO     gsMap - Project directory: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1
+2026-12-16 18:27:47 INFO     gsMap.pipeline - Starting Quick Mode pipeline
+2026-12-16 18:27:47 INFO     gsMap.pipeline - === Step 1: Find Latent Representations ===
+2026-12-16 18:27:47 INFO     gsMap.config - Using pre-defined sample_h5ad_dict from configuration
+2026-12-16 18:27:47 INFO     gsMap.config - Loaded and validated 1 samples
+2026-12-16 18:27:47 INFO     gsMap.config - No homolog file provided. Run in human mode.
+2026-12-16 18:27:47 INFO     gsMap - Stage find_latent started | run_id=20261216T102742.156861Z__quick_mode__GPU5090__pid1593990__c0294e95
+2026-12-16 18:27:47 INFO     gsMap.find_latent.find_latent_representation - Project dir: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1
+2026-12-16 18:27:47 INFO     gsMap.find_latent.find_latent_representation - Using GPU for computations.
+2026-12-16 18:27:47 INFO     gsMap.find_latent.st_process - Finding highly variable genes (HVGs)...
+2026-12-16 18:27:48 INFO     gsMap.find_latent.section_data - Cell QC chip1_v11_for_gsmap: 25533/25533 retained
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - HVG fit chip1_v11_for_gsmap: {'n_cells': 25533, 'n_fit_cells': 25533, 'n_zero_cells_excluded_from_fit': 0, 'n_genes': 51808, 'n_fit_genes': 49334}
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Creating subsampled adata with stratified sampling...
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Processing chip1_v11_for_gsmap...
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Processed chip1_v11_for_gsmap: 25533 cells, 51808 genes
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Concatenating all processed data...
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Final concatenated adata: 25533 cells, 51808 genes
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Processing concatenated subsampled data...
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Expression array shape: torch.Size([25533, 2000])
+2026-12-16 18:27:52 INFO     gsMap.find_latent.st_process - Processing batch chip1_v11_for_gsmap with 25533 cells...
+2026-12-16 18:27:54 INFO     gsMap.find_latent.st_process - Graph features for chip1_v11_for_gsmap used full-density graph with 303104 directed edges for 25533 sampled focal cells.
+2026-12-16 18:27:54 INFO     gsMap.find_latent.find_latent_representation - Detected count expression; using distribution=nb, variational=True, use_tf=False.
+2026-12-16 18:27:54 INFO     gsMap.find_latent.find_latent_representation - gsMap-LGCN parameters: 1682696.
+2026-12-16 18:27:54 INFO     gsMap.find_latent.find_latent_representation - Number of cells used in trainning: 25533.
+
+LGCN train (reconstruction):   0%|          | 0/100 [00:00<?, ?it/s]
+LGCN train (reconstruction):   0%|          | 0/100 [00:01<?, ?it/s, train loss=493.8874, validation loss=252.3373]
+LGCN train (reconstruction):   1%|          | 1/100 [00:01<02:47,  1.69s/it, train loss=493.8874, validation loss=252.3373]
+LGCN train (reconstruction):   1%|          | 1/100 [00:02<02:47,  1.69s/it, train loss=267.2366, validation loss=205.7453]
+LGCN train (reconstruction):   2%|▏         | 2/100 [00:02<02:19,  1.42s/it, train loss=267.2366, validation loss=205.7453]
+LGCN train (reconstruction):   2%|▏         | 2/100 [00:03<02:19,  1.42s/it, train loss=188.7175, validation loss=176.9747]
+LGCN train (reconstruction):   3%|▎         | 3/100 [00:03<01:59,  1.23s/it, train loss=188.7175, validation loss=176.9747]
+LGCN train (reconstruction):   3%|▎         | 3/100 [00:05<01:59,  1.23s/it, train loss=166.0321, validation loss=164.1066]
+LGCN train (reconstruction):   4%|▍         | 4/100 [00:05<01:57,  1.22s/it, train loss=166.0321, validation loss=164.1066]
+LGCN train (reconstruction):   4%|▍         | 4/100 [00:06<01:57,  1.22s/it, train loss=158.4485, validation loss=156.7391]
+LGCN train (reconstruction):   5%|▌         | 5/100 [00:06<01:46,  1.12s/it, train loss=158.4485, validation loss=156.7391]
+LGCN train (reconstruction):   5%|▌         | 5/100 [00:07<01:46,  1.12s/it, train loss=155.0527, validation loss=153.4216]
+LGCN train (reconstruction):   6%|▌         | 6/100 [00:07<01:39,  1.06s/it, train loss=155.0527, validation loss=153.4216]
+LGCN train (reconstruction):   6%|▌         | 6/100 [00:08<01:39,  1.06s/it, train loss=153.0524, validation loss=151.9649]
+LGCN train (reconstruction):   7%|▋         | 7/100 [00:08<01:42,  1.11s/it, train loss=153.0524, validation loss=151.9649]
+LGCN train (reconstruction):   7%|▋         | 7/100 [00:09<01:42,  1.11s/it, train loss=151.6390, validation loss=150.5006]
+LGCN train (reconstruction):   8%|▊         | 8/100 [00:09<01:37,  1.06s/it, train loss=151.6390, validation loss=150.5006]
+LGCN train (reconstruction):   8%|▊         | 8/100 [00:10<01:37,  1.06s/it, train loss=150.5427, validation loss=149.4287]
+LGCN train (reconstruction):   9%|▉         | 9/100 [00:10<01:39,  1.09s/it, train loss=150.5427, validation loss=149.4287]
+LGCN train (reconstruction):   9%|▉         | 9/100 [00:11<01:39,  1.09s/it, train loss=149.6925, validation loss=148.6797]
+LGCN train (reconstruction):  10%|█         | 10/100 [00:11<01:34,  1.05s/it, train loss=149.6925, validation loss=148.6797]
+LGCN train (reconstruction):  10%|█         | 10/100 [00:12<01:34,  1.05s/it, train loss=148.9615, validation loss=148.0823]
+LGCN train (reconstruction):  11%|█         | 11/100 [00:12<01:31,  1.03s/it, train loss=148.9615, validation loss=148.0823]
+LGCN train (reconstruction):  11%|█         | 11/100 [00:13<01:31,  1.03s/it, train loss=148.3934, validation loss=147.6665]
+LGCN train (reconstruction):  12%|█▏        | 12/100 [00:13<01:35,  1.08s/it, train loss=148.3934, validation loss=147.6665]
+LGCN train (reconstruction):  12%|█▏        | 12/100 [00:14<01:35,  1.08s/it, train loss=147.8090, validation loss=147.1468]
+LGCN train (reconstruction):  13%|█▎        | 13/100 [00:14<01:31,  1.05s/it, train loss=147.8090, validation loss=147.1468]
+LGCN train (reconstruction):  13%|█▎        | 13/100 [00:15<01:31,  1.05s/it, train loss=147.2921, validation loss=146.7075]
+LGCN train (reconstruction):  14%|█▍        | 14/100 [00:15<01:34,  1.10s/it, train loss=147.2921, validation loss=146.7075]
+LGCN train (reconstruction):  14%|█▍        | 14/100 [00:16<01:34,  1.10s/it, train loss=146.8971, validation loss=146.3288]
+LGCN train (reconstruction):  15%|█▌        | 15/100 [00:16<01:30,  1.06s/it, train loss=146.8971, validation loss=146.3288]
+LGCN train (reconstruction):  15%|█▌        | 15/100 [00:17<01:30,  1.06s/it, train loss=146.5062, validation loss=146.0184]
+LGCN train (reconstruction):  16%|█▌        | 16/100 [00:17<01:25,  1.02s/it, train loss=146.5062, validation loss=146.0184]
+LGCN train (reconstruction):  16%|█▌        | 16/100 [00:18<01:25,  1.02s/it, train loss=146.1530, validation loss=145.9037]
+LGCN train (reconstruction):  17%|█▋        | 17/100 [00:18<01:29,  1.08s/it, train loss=146.1530, validation loss=145.9037]
+LGCN train (reconstruction):  17%|█▋        | 17/100 [00:19<01:29,  1.08s/it, train loss=145.7526, validation loss=145.5705]
+LGCN train (reconstruction):  18%|█▊        | 18/100 [00:19<01:26,  1.06s/it, train loss=145.7526, validation loss=145.5705]
+LGCN train (reconstruction):  18%|█▊        | 18/100 [00:20<01:26,  1.06s/it, train loss=145.4349, validation loss=145.3053]
+LGCN train (reconstruction):  19%|█▉        | 19/100 [00:20<01:23,  1.03s/it, train loss=145.4349, validation loss=145.3053]
+LGCN train (reconstruction):  19%|█▉        | 19/100 [00:21<01:23,  1.03s/it, train loss=145.0521, validation loss=145.0372]
+LGCN train (reconstruction):  20%|██        | 20/100 [00:21<01:27,  1.09s/it, train loss=145.0521, validation loss=145.0372]
+LGCN train (reconstruction):  20%|██        | 20/100 [00:22<01:27,  1.09s/it, train loss=144.7334, validation loss=144.8145]
+LGCN train (reconstruction):  21%|██        | 21/100 [00:22<01:22,  1.04s/it, train loss=144.7334, validation loss=144.8145]
+LGCN train (reconstruction):  21%|██        | 21/100 [00:24<01:22,  1.04s/it, train loss=144.5115, validation loss=144.4168]
+LGCN train (reconstruction):  22%|██▏       | 22/100 [00:24<01:25,  1.10s/it, train loss=144.5115, validation loss=144.4168]
+LGCN train (reconstruction):  22%|██▏       | 22/100 [00:25<01:25,  1.10s/it, train loss=144.1786, validation loss=144.3621]
+LGCN train (reconstruction):  23%|██▎       | 23/100 [00:25<01:21,  1.06s/it, train loss=144.1786, validation loss=144.3621]
+LGCN train (reconstruction):  23%|██▎       | 23/100 [00:26<01:21,  1.06s/it, train loss=143.8635, validation loss=144.1513]
+LGCN train (reconstruction):  24%|██▍       | 24/100 [00:26<01:16,  1.01s/it, train loss=143.8635, validation loss=144.1513]
+LGCN train (reconstruction):  24%|██▍       | 24/100 [00:27<01:16,  1.01s/it, train loss=143.5786, validation loss=144.1364]
+LGCN train (reconstruction):  25%|██▌       | 25/100 [00:27<01:19,  1.06s/it, train loss=143.5786, validation loss=144.1364]
+LGCN train (reconstruction):  25%|██▌       | 25/100 [00:28<01:19,  1.06s/it, train loss=143.2896, validation loss=143.8814]
+LGCN train (reconstruction):  26%|██▌       | 26/100 [00:28<01:17,  1.05s/it, train loss=143.2896, validation loss=143.8814]
+LGCN train (reconstruction):  26%|██▌       | 26/100 [00:29<01:17,  1.05s/it, train loss=142.9956, validation loss=143.4473]
+LGCN train (reconstruction):  27%|██▋       | 27/100 [00:29<01:19,  1.09s/it, train loss=142.9956, validation loss=143.4473]
+LGCN train (reconstruction):  27%|██▋       | 27/100 [00:30<01:19,  1.09s/it, train loss=142.7885, validation loss=143.2380]
+LGCN train (reconstruction):  28%|██▊       | 28/100 [00:30<01:15,  1.05s/it, train loss=142.7885, validation loss=143.2380]
+LGCN train (reconstruction):  28%|██▊       | 28/100 [00:31<01:15,  1.05s/it, train loss=142.5466, validation loss=143.1695]
+LGCN train (reconstruction):  29%|██▉       | 29/100 [00:31<01:11,  1.01s/it, train loss=142.5466, validation loss=143.1695]
+LGCN train (reconstruction):  29%|██▉       | 29/100 [00:32<01:11,  1.01s/it, train loss=142.2502, validation loss=143.0932]
+LGCN train (reconstruction):  30%|███       | 30/100 [00:32<01:15,  1.08s/it, train loss=142.2502, validation loss=143.0932]
+LGCN train (reconstruction):  30%|███       | 30/100 [00:33<01:15,  1.08s/it, train loss=142.0403, validation loss=142.7543]
+LGCN train (reconstruction):  31%|███       | 31/100 [00:33<01:11,  1.03s/it, train loss=142.0403, validation loss=142.7543]
+LGCN train (reconstruction):  31%|███       | 31/100 [00:34<01:11,  1.03s/it, train loss=141.8018, validation loss=142.5699]
+LGCN train (reconstruction):  32%|███▏      | 32/100 [00:34<01:14,  1.10s/it, train loss=141.8018, validation loss=142.5699]
+LGCN train (reconstruction):  32%|███▏      | 32/100 [00:35<01:14,  1.10s/it, train loss=141.5421, validation loss=142.6667]
+LGCN train (reconstruction):  33%|███▎      | 33/100 [00:35<01:09,  1.04s/it, train loss=141.5421, validation loss=142.6667]
+LGCN train (reconstruction):  33%|███▎      | 33/100 [00:36<01:09,  1.04s/it, train loss=141.2818, validation loss=142.4237]
+LGCN train (reconstruction):  34%|███▍      | 34/100 [00:36<01:07,  1.03s/it, train loss=141.2818, validation loss=142.4237]
+LGCN train (reconstruction):  34%|███▍      | 34/100 [00:37<01:07,  1.03s/it, train loss=141.0555, validation loss=142.0117]
+LGCN train (reconstruction):  35%|███▌      | 35/100 [00:37<01:08,  1.06s/it, train loss=141.0555, validation loss=142.0117]
+LGCN train (reconstruction):  35%|███▌      | 35/100 [00:38<01:08,  1.06s/it, train loss=140.8063, validation loss=141.9115]
+LGCN train (reconstruction):  36%|███▌      | 36/100 [00:38<01:05,  1.03s/it, train loss=140.8063, validation loss=141.9115]
+LGCN train (reconstruction):  36%|███▌      | 36/100 [00:39<01:05,  1.03s/it, train loss=140.6525, validation loss=141.8196]
+LGCN train (reconstruction):  37%|███▋      | 37/100 [00:39<01:03,  1.00s/it, train loss=140.6525, validation loss=141.8196]
+LGCN train (reconstruction):  37%|███▋      | 37/100 [00:40<01:03,  1.00s/it, train loss=140.3696, validation loss=141.5718]
+LGCN train (reconstruction):  38%|███▊      | 38/100 [00:40<01:06,  1.07s/it, train loss=140.3696, validation loss=141.5718]
+LGCN train (reconstruction):  38%|███▊      | 38/100 [00:41<01:06,  1.07s/it, train loss=140.1325, validation loss=141.3674]
+LGCN train (reconstruction):  39%|███▉      | 39/100 [00:41<01:02,  1.03s/it, train loss=140.1325, validation loss=141.3674]
+LGCN train (reconstruction):  39%|███▉      | 39/100 [00:42<01:02,  1.03s/it, train loss=139.9207, validation loss=141.4689]
+LGCN train (reconstruction):  40%|████      | 40/100 [00:42<01:01,  1.02s/it, train loss=139.9207, validation loss=141.4689]
+LGCN train (reconstruction):  40%|████      | 40/100 [00:43<01:01,  1.02s/it, train loss=139.6810, validation loss=141.2601]
+LGCN train (reconstruction):  41%|████      | 41/100 [00:43<00:53,  1.10it/s, train loss=139.6810, validation loss=141.2601]
+LGCN train (reconstruction):  41%|████      | 41/100 [00:44<00:53,  1.10it/s, train loss=139.4458, validation loss=141.1350]
+LGCN train (reconstruction):  42%|████▏     | 42/100 [00:44<00:48,  1.19it/s, train loss=139.4458, validation loss=141.1350]
+LGCN train (reconstruction):  42%|████▏     | 42/100 [00:45<00:48,  1.19it/s, train loss=139.2147, validation loss=140.7294]
+LGCN train (reconstruction):  43%|████▎     | 43/100 [00:45<00:49,  1.14it/s, train loss=139.2147, validation loss=140.7294]
+LGCN train (reconstruction):  43%|████▎     | 43/100 [00:45<00:49,  1.14it/s, train loss=139.0209, validation loss=140.6409]
+LGCN train (reconstruction):  44%|████▍     | 44/100 [00:45<00:45,  1.23it/s, train loss=139.0209, validation loss=140.6409]
+LGCN train (reconstruction):  44%|████▍     | 44/100 [00:46<00:45,  1.23it/s, train loss=138.8245, validation loss=140.7224]
+LGCN train (reconstruction):  45%|████▌     | 45/100 [00:46<00:42,  1.30it/s, train loss=138.8245, validation loss=140.7224]
+LGCN train (reconstruction):  45%|████▌     | 45/100 [00:47<00:42,  1.30it/s, train loss=138.5375, validation loss=140.3844]
+LGCN train (reconstruction):  46%|████▌     | 46/100 [00:47<00:44,  1.21it/s, train loss=138.5375, validation loss=140.3844]
+LGCN train (reconstruction):  46%|████▌     | 46/100 [00:48<00:44,  1.21it/s, train loss=138.3012, validation loss=140.3493]
+LGCN train (reconstruction):  47%|████▋     | 47/100 [00:48<00:41,  1.29it/s, train loss=138.3012, validation loss=140.3493]
+LGCN train (reconstruction):  47%|████▋     | 47/100 [00:48<00:41,  1.29it/s, train loss=138.1009, validation loss=140.1680]
+LGCN train (reconstruction):  48%|████▊     | 48/100 [00:48<00:42,  1.22it/s, train loss=138.1009, validation loss=140.1680]
+LGCN train (reconstruction):  48%|████▊     | 48/100 [00:49<00:42,  1.22it/s, train loss=137.8926, validation loss=139.9686]
+LGCN train (reconstruction):  49%|████▉     | 49/100 [00:49<00:39,  1.29it/s, train loss=137.8926, validation loss=139.9686]
+LGCN train (reconstruction):  49%|████▉     | 49/100 [00:50<00:39,  1.29it/s, train loss=137.7198, validation loss=140.0112]
+LGCN train (reconstruction):  50%|█████     | 50/100 [00:50<00:37,  1.35it/s, train loss=137.7198, validation loss=140.0112]
+LGCN train (reconstruction):  50%|█████     | 50/100 [00:51<00:37,  1.35it/s, train loss=137.4863, validation loss=139.7960]
+LGCN train (reconstruction):  51%|█████     | 51/100 [00:51<00:38,  1.26it/s, train loss=137.4863, validation loss=139.7960]
+LGCN train (reconstruction):  51%|█████     | 51/100 [00:51<00:38,  1.26it/s, train loss=137.2714, validation loss=139.8958]
+LGCN train (reconstruction):  52%|█████▏    | 52/100 [00:51<00:36,  1.32it/s, train loss=137.2714, validation loss=139.8958]
+LGCN train (reconstruction):  52%|█████▏    | 52/100 [00:52<00:36,  1.32it/s, train loss=137.0703, validation loss=139.7231]
+LGCN train (reconstruction):  53%|█████▎    | 53/100 [00:52<00:38,  1.23it/s, train loss=137.0703, validation loss=139.7231]
+LGCN train (reconstruction):  53%|█████▎    | 53/100 [00:53<00:38,  1.23it/s, train loss=136.8747, validation loss=139.1879]
+LGCN train (reconstruction):  54%|█████▍    | 54/100 [00:53<00:35,  1.30it/s, train loss=136.8747, validation loss=139.1879]
+LGCN train (reconstruction):  54%|█████▍    | 54/100 [00:54<00:35,  1.30it/s, train loss=136.6254, validation loss=139.5015]
+LGCN train (reconstruction):  55%|█████▌    | 55/100 [00:54<00:32,  1.37it/s, train loss=136.6254, validation loss=139.5015]
+LGCN train (reconstruction):  55%|█████▌    | 55/100 [00:55<00:32,  1.37it/s, train loss=136.4427, validation loss=139.1559]
+LGCN train (reconstruction):  56%|█████▌    | 56/100 [00:55<00:34,  1.26it/s, train loss=136.4427, validation loss=139.1559]
+LGCN train (reconstruction):  56%|█████▌    | 56/100 [00:55<00:34,  1.26it/s, train loss=136.2117, validation loss=138.8720]
+LGCN train (reconstruction):  57%|█████▋    | 57/100 [00:55<00:32,  1.31it/s, train loss=136.2117, validation loss=138.8720]
+LGCN train (reconstruction):  57%|█████▋    | 57/100 [00:56<00:32,  1.31it/s, train loss=135.9957, validation loss=138.8292]
+LGCN train (reconstruction):  58%|█████▊    | 58/100 [00:56<00:34,  1.23it/s, train loss=135.9957, validation loss=138.8292]
+LGCN train (reconstruction):  58%|█████▊    | 58/100 [00:57<00:34,  1.23it/s, train loss=135.7411, validation loss=138.6571]
+LGCN train (reconstruction):  59%|█████▉    | 59/100 [00:57<00:31,  1.30it/s, train loss=135.7411, validation loss=138.6571]
+LGCN train (reconstruction):  59%|█████▉    | 59/100 [00:58<00:31,  1.30it/s, train loss=135.5427, validation loss=138.7643]
+LGCN train (reconstruction):  60%|██████    | 60/100 [00:58<00:29,  1.36it/s, train loss=135.5427, validation loss=138.7643]
+LGCN train (reconstruction):  60%|██████    | 60/100 [00:58<00:29,  1.36it/s, train loss=135.3471, validation loss=138.3153]
+LGCN train (reconstruction):  61%|██████    | 61/100 [00:58<00:31,  1.25it/s, train loss=135.3471, validation loss=138.3153]
+LGCN train (reconstruction):  61%|██████    | 61/100 [00:59<00:31,  1.25it/s, train loss=135.1546, validation loss=138.6377]
+LGCN train (reconstruction):  62%|██████▏   | 62/100 [00:59<00:29,  1.31it/s, train loss=135.1546, validation loss=138.6377]
+LGCN train (reconstruction):  62%|██████▏   | 62/100 [01:00<00:29,  1.31it/s, train loss=134.9251, validation loss=138.2265]
+LGCN train (reconstruction):  63%|██████▎   | 63/100 [01:00<00:27,  1.35it/s, train loss=134.9251, validation loss=138.2265]
+LGCN train (reconstruction):  63%|██████▎   | 63/100 [01:01<00:27,  1.35it/s, train loss=134.7351, validation loss=137.8659]
+LGCN train (reconstruction):  64%|██████▍   | 64/100 [01:01<00:28,  1.26it/s, train loss=134.7351, validation loss=137.8659]
+LGCN train (reconstruction):  64%|██████▍   | 64/100 [01:01<00:28,  1.26it/s, train loss=134.5508, validation loss=138.0460]
+LGCN train (reconstruction):  65%|██████▌   | 65/100 [01:01<00:26,  1.32it/s, train loss=134.5508, validation loss=138.0460]
+LGCN train (reconstruction):  65%|██████▌   | 65/100 [01:02<00:26,  1.32it/s, train loss=134.3219, validation loss=137.7221]
+LGCN train (reconstruction):  66%|██████▌   | 66/100 [01:02<00:27,  1.23it/s, train loss=134.3219, validation loss=137.7221]
+LGCN train (reconstruction):  66%|██████▌   | 66/100 [01:03<00:27,  1.23it/s, train loss=134.1105, validation loss=138.0613]
+LGCN train (reconstruction):  67%|██████▋   | 67/100 [01:03<00:25,  1.29it/s, train loss=134.1105, validation loss=138.0613]
+LGCN train (reconstruction):  67%|██████▋   | 67/100 [01:04<00:25,  1.29it/s, train loss=133.8965, validation loss=137.9379]
+LGCN train (reconstruction):  68%|██████▊   | 68/100 [01:04<00:26,  1.21it/s, train loss=133.8965, validation loss=137.9379]
+LGCN train (reconstruction):  68%|██████▊   | 68/100 [01:05<00:26,  1.21it/s, train loss=133.7039, validation loss=137.4123]
+LGCN train (reconstruction):  69%|██████▉   | 69/100 [01:05<00:23,  1.30it/s, train loss=133.7039, validation loss=137.4123]
+LGCN train (reconstruction):  69%|██████▉   | 69/100 [01:05<00:23,  1.30it/s, train loss=133.5416, validation loss=137.3039]
+LGCN train (reconstruction):  70%|███████   | 70/100 [01:05<00:22,  1.35it/s, train loss=133.5416, validation loss=137.3039]
+LGCN train (reconstruction):  70%|███████   | 70/100 [01:06<00:22,  1.35it/s, train loss=133.3164, validation loss=137.3854]
+LGCN train (reconstruction):  71%|███████   | 71/100 [01:06<00:23,  1.24it/s, train loss=133.3164, validation loss=137.3854]
+LGCN train (reconstruction):  71%|███████   | 71/100 [01:07<00:23,  1.24it/s, train loss=133.0861, validation loss=137.2502]
+LGCN train (reconstruction):  72%|███████▏  | 72/100 [01:07<00:21,  1.30it/s, train loss=133.0861, validation loss=137.2502]
+LGCN train (reconstruction):  72%|███████▏  | 72/100 [01:08<00:21,  1.30it/s, train loss=132.8393, validation loss=137.5632]
+LGCN train (reconstruction):  73%|███████▎  | 73/100 [01:08<00:22,  1.22it/s, train loss=132.8393, validation loss=137.5632]
+LGCN train (reconstruction):  73%|███████▎  | 73/100 [01:09<00:22,  1.22it/s, train loss=132.6854, validation loss=137.3828]
+LGCN train (reconstruction):  74%|███████▍  | 74/100 [01:09<00:20,  1.29it/s, train loss=132.6854, validation loss=137.3828]
+LGCN train (reconstruction):  74%|███████▍  | 74/100 [01:09<00:20,  1.29it/s, train loss=132.5633, validation loss=137.2902]
+LGCN train (reconstruction):  75%|███████▌  | 75/100 [01:09<00:18,  1.34it/s, train loss=132.5633, validation loss=137.2902]
+LGCN train (reconstruction):  75%|███████▌  | 75/100 [01:10<00:18,  1.34it/s, train loss=132.4199, validation loss=136.7589]
+LGCN train (reconstruction):  76%|███████▌  | 76/100 [01:10<00:19,  1.23it/s, train loss=132.4199, validation loss=136.7589]
+LGCN train (reconstruction):  76%|███████▌  | 76/100 [01:11<00:19,  1.23it/s, train loss=132.1632, validation loss=136.5762]
+LGCN train (reconstruction):  77%|███████▋  | 77/100 [01:11<00:17,  1.30it/s, train loss=132.1632, validation loss=136.5762]
+LGCN train (reconstruction):  77%|███████▋  | 77/100 [01:12<00:17,  1.30it/s, train loss=132.0800, validation loss=136.9184]
+LGCN train (reconstruction):  78%|███████▊  | 78/100 [01:12<00:16,  1.35it/s, train loss=132.0800, validation loss=136.9184]
+LGCN train (reconstruction):  78%|███████▊  | 78/100 [01:12<00:16,  1.35it/s, train loss=131.8270, validation loss=136.7203]
+LGCN train (reconstruction):  79%|███████▉  | 79/100 [01:12<00:16,  1.26it/s, train loss=131.8270, validation loss=136.7203]
+LGCN train (reconstruction):  79%|███████▉  | 79/100 [01:13<00:16,  1.26it/s, train loss=131.6494, validation loss=136.4811]
+LGCN train (reconstruction):  80%|████████  | 80/100 [01:13<00:15,  1.30it/s, train loss=131.6494, validation loss=136.4811]
+LGCN train (reconstruction):  80%|████████  | 80/100 [01:14<00:15,  1.30it/s, train loss=131.5117, validation loss=137.0214]
+LGCN train (reconstruction):  81%|████████  | 81/100 [01:14<00:15,  1.21it/s, train loss=131.5117, validation loss=137.0214]
+LGCN train (reconstruction):  81%|████████  | 81/100 [01:15<00:15,  1.21it/s, train loss=131.3465, validation loss=136.1606]
+LGCN train (reconstruction):  82%|████████▏ | 82/100 [01:15<00:14,  1.27it/s, train loss=131.3465, validation loss=136.1606]
+LGCN train (reconstruction):  82%|████████▏ | 82/100 [01:16<00:14,  1.27it/s, train loss=131.0693, validation loss=136.4838]
+LGCN train (reconstruction):  83%|████████▎ | 83/100 [01:16<00:12,  1.31it/s, train loss=131.0693, validation loss=136.4838]
+LGCN train (reconstruction):  83%|████████▎ | 83/100 [01:17<00:12,  1.31it/s, train loss=130.9369, validation loss=135.9712]
+LGCN train (reconstruction):  84%|████████▍ | 84/100 [01:17<00:13,  1.22it/s, train loss=130.9369, validation loss=135.9712]
+LGCN train (reconstruction):  84%|████████▍ | 84/100 [01:17<00:13,  1.22it/s, train loss=130.8022, validation loss=135.8637]
+LGCN train (reconstruction):  85%|████████▌ | 85/100 [01:17<00:11,  1.25it/s, train loss=130.8022, validation loss=135.8637]
+LGCN train (reconstruction):  85%|████████▌ | 85/100 [01:18<00:11,  1.25it/s, train loss=130.7277, validation loss=136.2389]
+LGCN train (reconstruction):  86%|████████▌ | 86/100 [01:18<00:11,  1.18it/s, train loss=130.7277, validation loss=136.2389]
+LGCN train (reconstruction):  86%|████████▌ | 86/100 [01:19<00:11,  1.18it/s, train loss=130.4254, validation loss=135.9439]
+LGCN train (reconstruction):  87%|████████▋ | 87/100 [01:19<00:10,  1.27it/s, train loss=130.4254, validation loss=135.9439]
+LGCN train (reconstruction):  87%|████████▋ | 87/100 [01:20<00:10,  1.27it/s, train loss=130.2863, validation loss=135.9289]
+LGCN train (reconstruction):  88%|████████▊ | 88/100 [01:20<00:09,  1.33it/s, train loss=130.2863, validation loss=135.9289]
+LGCN train (reconstruction):  88%|████████▊ | 88/100 [01:21<00:09,  1.33it/s, train loss=130.0902, validation loss=135.7917]
+LGCN train (reconstruction):  89%|████████▉ | 89/100 [01:21<00:09,  1.21it/s, train loss=130.0902, validation loss=135.7917]
+LGCN train (reconstruction):  89%|████████▉ | 89/100 [01:21<00:09,  1.21it/s, train loss=129.9040, validation loss=136.0195]
+LGCN train (reconstruction):  90%|█████████ | 90/100 [01:21<00:07,  1.27it/s, train loss=129.9040, validation loss=136.0195]
+LGCN train (reconstruction):  90%|█████████ | 90/100 [01:22<00:07,  1.27it/s, train loss=129.7449, validation loss=135.7850]
+LGCN train (reconstruction):  91%|█████████ | 91/100 [01:22<00:06,  1.31it/s, train loss=129.7449, validation loss=135.7850]
+LGCN train (reconstruction):  91%|█████████ | 91/100 [01:23<00:06,  1.31it/s, train loss=129.5916, validation loss=136.0984]
+LGCN train (reconstruction):  92%|█████████▏| 92/100 [01:23<00:06,  1.20it/s, train loss=129.5916, validation loss=136.0984]
+LGCN train (reconstruction):  92%|█████████▏| 92/100 [01:24<00:06,  1.20it/s, train loss=129.4729, validation loss=135.4944]
+LGCN train (reconstruction):  93%|█████████▎| 93/100 [01:24<00:05,  1.26it/s, train loss=129.4729, validation loss=135.4944]
+LGCN train (reconstruction):  93%|█████████▎| 93/100 [01:25<00:05,  1.26it/s, train loss=129.2954, validation loss=135.6094]
+LGCN train (reconstruction):  94%|█████████▍| 94/100 [01:25<00:05,  1.19it/s, train loss=129.2954, validation loss=135.6094]
+LGCN train (reconstruction):  94%|█████████▍| 94/100 [01:25<00:05,  1.19it/s, train loss=129.1545, validation loss=135.6071]
+LGCN train (reconstruction):  95%|█████████▌| 95/100 [01:25<00:03,  1.26it/s, train loss=129.1545, validation loss=135.6071]
+LGCN train (reconstruction):  95%|█████████▌| 95/100 [01:26<00:03,  1.26it/s, train loss=129.0401, validation loss=135.2901]
+LGCN train (reconstruction):  96%|█████████▌| 96/100 [01:26<00:03,  1.31it/s, train loss=129.0401, validation loss=135.2901]
+LGCN train (reconstruction):  96%|█████████▌| 96/100 [01:27<00:03,  1.31it/s, train loss=128.8200, validation loss=135.5915]
+LGCN train (reconstruction):  97%|█████████▋| 97/100 [01:27<00:02,  1.20it/s, train loss=128.8200, validation loss=135.5915]
+LGCN train (reconstruction):  97%|█████████▋| 97/100 [01:28<00:02,  1.20it/s, train loss=128.6547, validation loss=135.2041]
+LGCN train (reconstruction):  98%|█████████▊| 98/100 [01:28<00:01,  1.25it/s, train loss=128.6547, validation loss=135.2041]
+LGCN train (reconstruction):  98%|█████████▊| 98/100 [01:29<00:01,  1.25it/s, train loss=128.5099, validation loss=135.7746]
+LGCN train (reconstruction):  99%|█████████▉| 99/100 [01:29<00:00,  1.18it/s, train loss=128.5099, validation loss=135.7746]
+LGCN train (reconstruction):  99%|█████████▉| 99/100 [01:29<00:00,  1.18it/s, train loss=128.3745, validation loss=135.2057]
+LGCN train (reconstruction): 100%|██████████| 100/100 [01:29<00:00,  1.24it/s, train loss=128.3745, validation loss=135.2057]
+LGCN train (reconstruction): 100%|██████████| 100/100 [01:29<00:00,  1.11it/s, train loss=128.3745, validation loss=135.2057]
+2026-12-16 18:29:24 INFO     gsMap.find_latent.find_latent_representation - Saved training adata to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/find_latent_representations/training_adata.h5ad
+2026-12-16 18:29:24 INFO     gsMap.find_latent.st_process - Infering cell embeddings for chip1_v11_for_gsmap...
+2026-12-16 18:29:26 INFO     gsMap.find_latent.st_process - Graph for chip1_v11_for_gsmap has 303104 directed edges, 25533 cells.
+2026-12-16 18:29:26 INFO     gsMap.find_latent.find_latent_representation - Saved latent representation to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/find_latent_representations/chip1_v11_for_gsmap_add_latent.h5ad
+2026-12-16 18:29:26 INFO     gsMap.find_latent.find_latent_representation - Saved metadata to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/find_latent_representations/find_latent_metadata.yaml
+2026-12-16 18:29:26 INFO     gsMap - Resource usage summary | Stage find_latent
+2026-12-16 18:29:26 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 3.29 GiB
+2026-12-16 18:29:26 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 3.29 GiB
+2026-12-16 18:29:26 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 2.90 GiB
+2026-12-16 18:29:26 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=2.79 GiB; RssFile=0.43 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-16 18:29:26 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=2.79 GiB; RssFile=0.43 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-16 18:29:26 INFO     gsMap -   • Wall time: 99.33s; main-process CPU time: 185.48s; CPU utilization: 186.7% (100% = one core); max observed processes: 1
+2026-12-16 18:29:26 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-16 18:29:26 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-16 18:29:26 INFO     gsMap - Stage find_latent completed in 99.24s
+2026-12-16 18:29:26 INFO     gsMap.pipeline - Step 1 completed in 1m 39s
+2026-12-16 18:29:26 INFO     gsMap.pipeline - === Step 2: Latent to Gene Mapping ===
+2026-12-16 18:29:27 INFO     gsMap.config - Auto-detected 1 samples from find_latent_metadata_path: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/find_latent_representations/find_latent_metadata.yaml
+2026-12-16 18:29:27 INFO     gsMap.config - Using pre-defined sample_h5ad_dict from configuration
+2026-12-16 18:29:27 INFO     gsMap.config - Loaded and validated 1 samples
+2026-12-16 18:29:27 INFO     gsMap.config - Auto-detected 1 samples from find_latent_metadata_path: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/find_latent_representations/find_latent_metadata.yaml
+2026-12-16 18:29:27 INFO     gsMap.config - Using pre-defined sample_h5ad_dict from configuration
+2026-12-16 18:29:27 INFO     gsMap.config - Loaded and validated 1 samples
+2026-12-16 18:29:27 INFO     gsMap.config - JAX configured to use GPU for computations.
+2026-12-16 18:29:27 INFO     gsMap.config -  (1 device(s) detected). Device cuda:0 will be used.
+2026-12-16 18:29:27 INFO     gsMap - Stage latent_to_gene started | run_id=20261216T102742.156861Z__quick_mode__GPU5090__pid1593990__c0294e95
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.entry_point - Step 1/2: rank calculation and concatenation
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.entry_point - Found 1 samples to process
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Starting rank calculation and concatenation...
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Processing 1 samples
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Counting total cells across all sections...
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Cell filtering summary: input=25,533; final=25,533; removed_nan=0; removed_small_group=0; removed_low_gene_count=0
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Expected total cells after filtering: 25533
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Rank progress will be logged every 10% or 60s for 25,533 cells
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Rank input plan: selective HDF5 components with one-section prefetch
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Rank input ready: chip1_v11_for_gsmap (1/1); source=X; metadata=0.08s, matrix=0.03s, obsm=0.00s, prepare=0.14s, gene_order=canonical, exposed_wait=0.24s
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.rank_calculator - Resolved rank plan: backend=sparse-numba, batch=500, write interval=1, writers=2
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.memmap_io - Temporary directory /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/tmp shares the output filesystem; using the original path directly
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.memmap_io - Created MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/ranks.dat with shape (25533, 51808)
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.memmap_io - Matrix async write backend=pwrite
+2026-12-16 18:29:27 INFO     gsMap.latent2gene.memmap_io - Started 2 writer threads for MemMapDense
+2026-12-16 18:29:32 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 3,000/25,533 cells (11.7%); active throughput=611 cells/s; sample=chip1_v11_for_gsmap (3,000/25,533)
+2026-12-16 18:29:33 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 5,500/25,533 cells (21.5%); active throughput=1,064 cells/s; sample=chip1_v11_for_gsmap (5,500/25,533)
+2026-12-16 18:29:33 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 8,000/25,533 cells (31.3%); active throughput=1,479 cells/s; sample=chip1_v11_for_gsmap (8,000/25,533)
+2026-12-16 18:29:33 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 10,500/25,533 cells (41.1%); active throughput=1,860 cells/s; sample=chip1_v11_for_gsmap (10,500/25,533)
+2026-12-16 18:29:33 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 13,000/25,533 cells (50.9%); active throughput=2,213 cells/s; sample=chip1_v11_for_gsmap (13,000/25,533)
+2026-12-16 18:29:34 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 15,500/25,533 cells (60.7%); active throughput=2,467 cells/s; sample=chip1_v11_for_gsmap (15,500/25,533)
+2026-12-16 18:29:34 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 18,000/25,533 cells (70.5%); active throughput=2,731 cells/s; sample=chip1_v11_for_gsmap (18,000/25,533)
+2026-12-16 18:29:34 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 20,500/25,533 cells (80.3%); active throughput=2,984 cells/s; sample=chip1_v11_for_gsmap (20,500/25,533)
+2026-12-16 18:29:35 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 23,000/25,533 cells (90.1%); active throughput=3,202 cells/s; sample=chip1_v11_for_gsmap (23,000/25,533)
+2026-12-16 18:29:35 INFO     gsMap.latent2gene.rank_calculator - Rank progress: 25,533/25,533 cells (100.0%); active throughput=3,418 cells/s; sample=chip1_v11_for_gsmap (25,533/25,533)
+2026-12-16 18:29:35 INFO     gsMap.latent2gene.rank_calculator - Rank sample complete: chip1_v11_for_gsmap (1/1); 25,533 cells in 7.61s (3,353 cells/s)
+2026-12-16 18:29:35 INFO     gsMap.latent2gene.rank_calculator - Rank input pipeline summary: selective_load=0.24s; exposed_wait=0.24s; hidden_by_prefetch=0.00s (0.5%)
+2026-12-16 18:29:35 INFO     gsMap.latent2gene.rank_calculator - Rank calculation summary: 25,533 cells; active=7.47s (3,418 cells/s); section wall=8.23s (3,104 cells/s)
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Mean fraction data saved to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/mean_frac.parquet
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Concatenating and saving latent representations
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Saved concatenated latent representations to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator -   - Total cells: 25533
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator -   - Total genes: 51808
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator -   - Latent representations in obsm: ['emb_cell', 'emb_niche', 'spatial']
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator -   - Number of slices: 1
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Waiting for queued memmap writes...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - All queued writes have been processed
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Memmap writer threads stopped
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Marking memmap as complete
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Waiting for remaining writes before marking complete...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Flushing memmap to disk...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Memmap flush complete
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Marked MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/ranks.dat as complete
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Published rank matrix to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/ranks.dat; marker scoring will read /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/ranks.dat
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Rank output finalization: 2.46 GiB in 0.24s (10,648 MiB/s); scratch_used=False
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.rank_calculator - Rank calculation and concatenation completed successfully
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.entry_point - Step 2/2: marker score calculation
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Starting marker score calculation...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Loading concatenated AnnData from /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Loading global statistics from parquet...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Loaded global stats for 51808 genes
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Reusing generated rank memory map at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/ranks.dat
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - AnnData dimensions: 25533 cells × 51808 genes
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Rank MemMap dimensions: 25533 cells × 51808 genes
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - High quality filtering disabled - using all cells
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Temporary directory /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/tmp shares the output filesystem; using the original path directly
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Created MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat with shape (25533, 51808)
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Matrix async write backend=mmap
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.memmap_io - Started 0 writer threads for MemMapDense
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Processing 8 cell types
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Marker score input: 25,533 cells, 51,808 genes, 8 cell types, dataset=spatial2D, annotation=domain
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Loading shared data structures...
+2026-12-16 18:29:36 INFO     gsMap.latent2gene.marker_scores - Normalizing embeddings...
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.memmap_io - Applied rank mmap advice: random
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.memmap_io - Marker writer backend=pwrite; output=/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat; workers=2
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.marker_scores - Resolved bounded rank-cache engine: batch=50, rank readers=16, compute=4, writers=2, pending=4, writer queue=20, advice=random, cap=2.0 GiB, multi-window prefetch=True, retention=True
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.marker_scores - Processing D4:Aleurone_LTP(9): 1752 cells
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:37 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D4:Aleurone_LTP(9) (device cache 0.17 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D4:Aleurone_LTP(9): 0.77s, 2278 cells/s; unique/new/retained rows=1752/1752/0, remap/read/update=0.00/0.02/0.21s
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D4:Aleurone_LTP(9): compute futures=0.50s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:38 INFO     gsMap.latent2gene.marker_scores - Rank input for D4:Aleurone_LTP(9): 0.19 GiB read for 0.17 GiB selected; 9889 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.marker_scores - Processing D6:Aleurone_LTP(8): 1674 cells
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:39 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D6:Aleurone_LTP(8) (device cache 0.16 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D6:Aleurone_LTP(8): 0.34s, 4869 cells/s; unique/new/retained rows=1674/1674/0, remap/read/update=0.00/0.02/0.02s
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D6:Aleurone_LTP(8): compute futures=0.28s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.marker_scores - Rank input for D6:Aleurone_LTP(8): 0.20 GiB read for 0.16 GiB selected; 9653 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.marker_scores - Processing D1:Storage_Endo(16): 6461 cells
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:40 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:41 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:41 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:41 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D1:Storage_Endo(16) (device cache 0.62 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D1:Storage_Endo(16): 1.32s, 4893 cells/s; unique/new/retained rows=6461/6461/0, remap/read/update=0.01/0.05/0.79s
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D1:Storage_Endo(16): compute futures=0.44s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.marker_scores - Rank input for D1:Storage_Endo(16): 0.73 GiB read for 0.62 GiB selected; 15480 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.marker_scores - Processing D7:Storage_Endo(17): 1386 cells
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:42 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:43 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:43 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:43 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D7:Storage_Endo(17) (device cache 0.13 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D7:Storage_Endo(17): 0.34s, 4102 cells/s; unique/new/retained rows=1386/1386/0, remap/read/update=0.00/0.02/0.01s
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D7:Storage_Endo(17): compute futures=0.28s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.marker_scores - Rank input for D7:Storage_Endo(17): 0.17 GiB read for 0.13 GiB selected; 8549 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.marker_scores - Processing D2:Storage_Endo(24): 3080 cells
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:44 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D2:Storage_Endo(24) (device cache 0.30 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D2:Storage_Endo(24): 0.44s, 6992 cells/s; unique/new/retained rows=3080/3080/0, remap/read/update=0.00/0.03/0.03s
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D2:Storage_Endo(24): compute futures=0.36s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Rank input for D2:Storage_Endo(24): 0.42 GiB read for 0.30 GiB selected; 16044 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Processing D3:Storage_Endo(4): 2404 cells
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:45 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D3:Storage_Endo(4) (device cache 0.23 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D3:Storage_Endo(4): 0.39s, 6131 cells/s; unique/new/retained rows=2404/2404/0, remap/read/update=0.00/0.03/0.03s
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D3:Storage_Endo(4): compute futures=0.32s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:46 INFO     gsMap.latent2gene.marker_scores - Rank input for D3:Storage_Endo(4): 0.31 GiB read for 0.23 GiB selected; 12230 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.marker_scores - Processing D5:Storage_Endo(12): 1712 cells
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:47 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D5:Storage_Endo(12) (device cache 0.17 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D5:Storage_Endo(12): 0.35s, 4829 cells/s; unique/new/retained rows=1712/1712/0, remap/read/update=0.00/0.02/0.02s
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D5:Storage_Endo(12): compute futures=0.29s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Rank input for D5:Storage_Endo(12): 0.22 GiB read for 0.17 GiB selected; 10341 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Processing D0:Mixed: 7064 cells
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.marker_scores - Building connectivity matrix...
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.connectivity - Building connectivity for spatial2D dataset
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.connectivity - Performing slice-aware neighbor search: k_central=301, k_adjacent=0, n_adjacent_slices=0
+2026-12-16 18:29:48 INFO     gsMap.latent2gene.connectivity - Finding anchors and homogeneous neighbors (batch size: 100)...
+2026-12-16 18:29:49 INFO     gsMap.latent2gene.marker_scores - Ordering rows by spatial Morton signature...
+2026-12-16 18:29:49 INFO     gsMap.latent2gene.row_ordering_jax - Using section-separated 2D Morton order for 1 slices
+2026-12-16 18:29:49 INFO     gsMap.latent2gene.marker_scores - Using 1 bounded rank-cache window for D0:Mixed (device cache 0.68 GiB, planned in 0.00s); prefetch=False, adjacent retention=False
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.marker_scores - Completed rank-cache marker scores for D0:Mixed: 0.56s, 12615 cells/s; unique/new/retained rows=7064/7064/0, remap/read/update=0.01/0.04/0.07s
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.marker_scores - Marker pipeline waits for D0:Mixed: compute futures=0.41s, writer queue=0.00s, writer drain=0.00s; output backend=pwrite. These are host wait times, not GPU kernel durations.
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.marker_scores - Rank input for D0:Mixed: 0.79 GiB read for 0.68 GiB selected; 19460 MiB/s during cache loading (includes any page-cache hits).
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.marker_scores - Closing the marker-score writer...
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Closing writer pool...
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Waiting for remaining writes...
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Marker output fsync completed in 0.39s
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Writer pool closed
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.marker_scores - Saving updated AnnData with homogeneous spot matrices to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - MemMapDense.close() called
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Marking memmap as complete
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Flushing memmap to disk...
+2026-12-16 18:29:50 INFO     gsMap.latent2gene.memmap_io - Memmap flush complete
+2026-12-16 18:29:51 INFO     gsMap.latent2gene.memmap_io - Marked MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat as complete
+2026-12-16 18:29:51 INFO     gsMap.latent2gene.memmap_io - MemMapDense.close() called
+2026-12-16 18:29:51 INFO     gsMap.latent2gene.marker_scores - Results saved to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat
+2026-12-16 18:29:51 INFO     gsMap.latent2gene.entry_point - All outputs saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene
+2026-12-16 18:29:51 INFO     gsMap - Resource usage summary | Stage latent_to_gene
+2026-12-16 18:29:51 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 5.51 GiB
+2026-12-16 18:29:51 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 5.51 GiB
+2026-12-16 18:29:51 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 4.68 GiB
+2026-12-16 18:29:51 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=3.66 GiB; RssFile=0.52 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:29:51 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=3.66 GiB; RssFile=0.52 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:29:51 INFO     gsMap -   • Wall time: 24.02s; main-process CPU time: 438.64s; CPU utilization: 1826.3% (100% = one core); max observed processes: 1
+2026-12-16 18:29:51 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-16 18:29:51 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-16 18:29:51 INFO     gsMap - Stage latent_to_gene completed in 23.86s
+2026-12-16 18:29:51 INFO     gsMap.pipeline - Step 2 completed in 0m 24s
+2026-12-16 18:29:51 INFO     gsMap.pipeline - === Step 3: Spatial LDSC ===
+2026-12-16 18:29:51 INFO     gsMap.config - JAX configured to use GPU for computations.
+2026-12-16 18:29:51 INFO     gsMap.config -  (1 device(s) detected). Device cuda:0 will be used.
+2026-12-16 18:29:51 INFO     gsMap.config - Using default marker_score_format 'memmap'
+2026-12-16 18:29:51 INFO     gsMap.config - Using provided weights directory: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_ld/w_ld
+2026-12-16 18:29:51 INFO     gsMap - Stage spatial_ldsc started | run_id=20261216T102742.156861Z__quick_mode__GPU5090__pid1593990__c0294e95
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc_jax - Loading marker scores (format: memmap)...
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Loading metadata from /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Marker scratch /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/tmp is on the source filesystem; reading /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat directly
+2026-12-16 18:29:51 INFO     gsMap.latent2gene.memmap_io - Opened MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/marker_scores.dat in read-only mode
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Aligning AnnData observations to sequential marker-row layout
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Constructing AnnData wrapper...
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Loading common resources...
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Reading LD score annotations from /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_ld/w_ld/weights.*.l2.ldscore...
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Discovered 21 chromosome files matching /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_ld/w_ld/weights.*.l2.ldscore*
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Loaded 315000 SNPs from LD weight files
+2026-12-16 18:29:51 INFO     gsMap.spatial_ldsc.io - Loading SNP-gene weight matrix from /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_ld/wheat_v11_ldweights.h5ad...
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.io - Constructed baseline LD from SNP-gene weights. Shape: (315000, 2)
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.engine - Detected Marker scores shape: (n_spots=25533, n_genes=51808)
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.engine - Found 51808 common genes
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.engine - Spatial LDSC batch size: 100 spots/chunk (auto: GPU)
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.engine - Total chunks to process: 256
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.multitrait - Preparing 12 pending GWAS traits with 4 reader(s); at most 4 files in flight
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_Awns...
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_PH...
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_Hd...
+2026-12-16 18:29:52 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_YR_Seedling...
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Read 1040782 GWAS rows (1040782 unique); materialized 312220 reference SNPs via Arrow
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8205
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Filtered to 312196 reference SNPs with chi^2 < 80
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Read 1040812 GWAS rows (1040812 unique); materialized 312255 reference SNPs via Arrow
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Read 1041175 GWAS rows (1041175 unique); materialized 312341 reference SNPs via Arrow
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Read 1043655 GWAS rows (1043655 unique); materialized 313079 reference SNPs via Arrow
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 1.0084
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9499
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8798
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312196
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Filtered to 312255 reference SNPs with chi^2 < 80
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Filtered to 313079 reference SNPs with chi^2 < 80
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Filtered to 312340 reference SNPs with chi^2 < 80
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312340
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312255
+2026-12-16 18:29:53 INFO     gsMap.spatial_ldsc.io - Common SNPs: 313079
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 196 SNPs (0.063%) for 200 blocks of size 1560
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_GLng...
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 79 SNPs (0.025%) for 200 blocks of size 1565
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 55 SNPs (0.018%) for 200 blocks of size 1561
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 140 SNPs (0.045%) for 200 blocks of size 1561
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_GWid...
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_GW...
+2026-12-16 18:29:54 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_Gprot...
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Read 1041142 GWAS rows (1041142 unique); materialized 312307 reference SNPs via Arrow
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8675
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Filtered to 312307 reference SNPs with chi^2 < 80
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312307
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Read 1041219 GWAS rows (1041219 unique); materialized 312335 reference SNPs via Arrow
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Read 1041142 GWAS rows (1041142 unique); materialized 312307 reference SNPs via Arrow
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8670
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Read 1041142 GWAS rows (1041142 unique); materialized 312307 reference SNPs via Arrow
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8789
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8717
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Filtered to 312307 reference SNPs with chi^2 < 80
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Filtered to 312307 reference SNPs with chi^2 < 80
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Filtered to 312335 reference SNPs with chi^2 < 80
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 107 SNPs (0.034%) for 200 blocks of size 1561
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_GStarch...
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312335
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312307
+2026-12-16 18:29:55 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312307
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 135 SNPs (0.043%) for 200 blocks of size 1561
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 107 SNPs (0.034%) for 200 blocks of size 1561
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 107 SNPs (0.034%) for 200 blocks of size 1561
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Preparing data for UK_GHrd...
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Preparing data for CN_GLng...
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Preparing data for CN_GW...
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Read 1041219 GWAS rows (1041219 unique); materialized 312335 reference SNPs via Arrow
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8720
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Filtered to 312335 reference SNPs with chi^2 < 80
+2026-12-16 18:29:56 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312335
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 135 SNPs (0.043%) for 200 blocks of size 1561
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Read 1041235 GWAS rows (1041235 unique); materialized 312349 reference SNPs via Arrow
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9466
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Read 1043373 GWAS rows (1043373 unique); materialized 313034 reference SNPs via Arrow
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Filtered to 312349 reference SNPs with chi^2 < 80
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8756
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Read 1043269 GWAS rows (1043269 unique); materialized 313014 reference SNPs via Arrow
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8270
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Common SNPs: 312349
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Filtered to 313034 reference SNPs with chi^2 < 80
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Filtered to 313014 reference SNPs with chi^2 < 80
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Common SNPs: 313014
+2026-12-16 18:29:57 INFO     gsMap.spatial_ldsc.io - Common SNPs: 313034
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 149 SNPs (0.048%) for 200 blocks of size 1561
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.multitrait - Prepared GWAS traits 10/12 in 5.7s (0 failed)
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 34 SNPs (0.011%) for 200 blocks of size 1565
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 14 SNPs (0.004%) for 200 blocks of size 1565
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.multitrait - Prepared GWAS traits 12/12 in 5.9s (0 failed)
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.multitrait - Sharing 313757 union SNPs across 12 traits
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.ldscore_backend - Prepared PyTorch GPU SNP-gene sparse matrix for LD-score construction in 0.01s
+2026-12-16 18:29:58 INFO     gsMap.spatial_ldsc.multitrait - Shared regression backend: GPUMomentRegression
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 1.88
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 3
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_Awns.csv.gz
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.68
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 390
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_PH.csv.gz
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.31
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 693
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_Hd.csv.gz
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.90
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 912
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_YR_Seedling.csv.gz
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.03
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 100
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:05 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_GLng.csv.gz
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.00
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 60
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_GWid.csv.gz
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.22
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 25
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_GW.csv.gz
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 1.61
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 7
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_Gprot.csv.gz
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.10
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 14
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_GStarch.csv.gz
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.65
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 120
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:06 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_UK_GHrd.csv.gz
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.42
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 133
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_CN_GLng.csv.gz
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 25,533
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 25533)
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.67
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 366
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 1.96e-06
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/spatial_ldsc/wheat_chip1_CN_GW.csv.gz
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.progress - Shared LDSC progress: 25,533/25,533 cells × 12 traits computed; 256/256 chunks complete; throughput=34693.0 cell-traits/s (recent 34693.0); elapsed=8.8s; writes may be queued
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc.multitrait - Shared LDSC completed 25533 cells × 12 traits in 8.83s (34690.5 cell-traits/s, including setup and writing)
+2026-12-16 18:30:07 INFO     gsMap.spatial_ldsc_jax - Closing marker score resources...
+2026-12-16 18:30:07 INFO     gsMap.latent2gene.memmap_io - MemMapDense.close() called
+2026-12-16 18:30:08 INFO     gsMap - Resource usage summary | Stage spatial_ldsc
+2026-12-16 18:30:08 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 8.00 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 8.00 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 7.20 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=3.70 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • Process-tree component peaks (sums may double-count shared pages): RssAnon=3.70 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=3.66 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:08 INFO     gsMap -   • Wall time: 16.96s; main-process CPU time: 40.23s; CPU utilization: 237.3% (100% = one core); max observed processes: 2
+2026-12-16 18:30:08 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-16 18:30:08 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-16 18:30:08 INFO     gsMap - Stage spatial_ldsc completed in 16.77s
+2026-12-16 18:30:08 INFO     gsMap.pipeline - Step 3 completed in 0m 16s
+2026-12-16 18:30:08 INFO     gsMap.pipeline - === Step 4: Cauchy Combination ===
+2026-12-16 18:30:08 INFO     gsMap - Stage cauchy_combination started | run_id=20261216T102742.156861Z__quick_mode__GPU5090__pid1593990__c0294e95
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loading compact Cauchy inputs for 12 traits from /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded compact metadata for 25,533 spots and 2 columns in 0.02s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Allocating compact LDSC matrix: 12 traits x 25,533 spots, float64, 0.00 GiB
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loading LDSC traits with 4 shared-memory reader threads
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_Hd from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 1/12: UK_Hd; 1,211,003 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_PH from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 2/12: UK_PH; 975,606 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_Awns from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 3/12: UK_Awns; 613,118 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_YR_Seedling from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 4/12: UK_YR_Seedling; 600,615 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_GLng from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 5/12: UK_GLng; 921,062 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_GWid from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 6/12: UK_GWid; 597,988 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_Gprot from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 7/12: UK_Gprot; 841,771 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_GStarch from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 8/12: UK_GStarch; 1,028,327 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_GW from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 9/12: UK_GW; 714,964 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait CN_GW from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 10/12: CN_GW; 989,645 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait CN_GLng from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 11/12: CN_GLng; 878,588 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait UK_GHrd from marker-row order to canonical AnnData order by spot ID
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 12/12: UK_GHrd; 665,175 spots/s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Loaded 12 LDSC traits (306,396 values) in 0.11s
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Saving combined data to /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/cauchy_combination/wheat_chip1_combined_ldsc.parquet
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Writing combined LDSC Parquet in 250,000-row groups: /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_work/wheat_chip1/cauchy_combination/wheat_chip1_combined_ldsc.parquet
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Combined LDSC Parquet complete: 25,533 rows in 0.03s (0.00 GiB)
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Calculating Cauchy metrics with all 25,533 valid spots
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Building group indices for annotation: domain
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Calculating exact Cauchy statistics for domain with 4 shared-memory trait workers
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 1/12 for domain: UK_YR_Seedling
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 2/12 for domain: UK_Awns
+2026-12-16 18:30:08 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 3/12 for domain: UK_PH
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 4/12 for domain: UK_Hd
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 5/12 for domain: UK_GLng
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 6/12 for domain: UK_GWid
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 7/12 for domain: UK_GW
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 8/12 for domain: UK_Gprot
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 9/12 for domain: UK_GStarch
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 10/12 for domain: UK_GHrd
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 11/12 for domain: CN_GLng
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 12/12 for domain: CN_GW
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Cauchy annotation complete: domain in 0.91s
+2026-12-16 18:30:09 INFO     gsMap.cauchy_combination_test - Cauchy combination processing completed.
+2026-12-16 18:30:10 INFO     gsMap - Resource usage summary | Stage cauchy_combination
+2026-12-16 18:30:10 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 5.26 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 5.26 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 5.07 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=3.38 GiB; RssFile=0.55 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=3.38 GiB; RssFile=0.55 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Wall time: 1.80s; main-process CPU time: 1.71s; CPU utilization: 94.7% (100% = one core); max observed processes: 1
+2026-12-16 18:30:10 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-16 18:30:10 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-16 18:30:10 INFO     gsMap - Stage cauchy_combination completed in 1.62s
+2026-12-16 18:30:10 INFO     gsMap.pipeline - Step 4 completed in 0m 1s
+2026-12-16 18:30:10 INFO     gsMap.pipeline - Pipeline completed successfully in 2m 22s
+2026-12-16 18:30:10 INFO     gsMap - ✓ Pipeline completed successfully!
+2026-12-16 18:30:10 INFO     gsMap - Finished at: 2026-12-16 18:30:10
+2026-12-16 18:30:10 INFO     gsMap - Resource usage summary | Stage quick_mode
+2026-12-16 18:30:10 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 8.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 8.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 7.20 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=3.70 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Process-tree component peaks (sums may double-count shared pages): RssAnon=3.70 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=3.66 GiB; RssFile=3.01 GiB; RssShmem=1.33 GiB; VmSwap=0.00 GiB
+2026-12-16 18:30:10 INFO     gsMap -   • Wall time: 148.23s; main-process CPU time: 675.04s; CPU utilization: 455.4% (100% = one core); max observed processes: 2
+2026-12-16 18:30:10 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-16 18:30:10 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-16 18:30:10 INFO     gsMap - Stage quick_mode completed in 147.96s

@@ -1,0 +1,176 @@
+2026-12-14 16:30:52 INFO     gsMap - Stage ldscore_weight_matrix started | run_id=20261214T083052.491465Z__ldscore_weight_matrix__GPU5090__pid1436050__9687ae0e
+                                   ___  ___            
+                                   |  \/  |            
+                          __ _ ___ | .  . | __ _ _ __  
+                         / _` / __|| |\/| |/ _` | '_ \ 
+                        | (_| \__ \| |  | | (_| | |_) |
+                         \__, |___/\_|  |_/\__,_| .__/ 
+                          __/ |                 | |    
+                         |___/                  |_|
+                                Version: 2.0.0b2                                
+================================================================================
+2026-12-14 16:30:52 INFO     gsMap - Running ldscore weight matrix...
+2026-12-14 16:30:52 INFO     gsMap - Started at: 2026-12-14 16:30:52
+2026-12-14 16:30:52 INFO     gsMap.config.ldscore_config - Validating PLINK binary files based on template...
+2026-12-14 16:30:52 INFO     gsMap.config.ldscore_config - Confirmed all PLINK files exist for 5 chromosomes.
+2026-12-14 16:30:52 INFO     gsMap - Command: ldscore-weight-matrix
+2026-12-14 16:30:52 INFO     gsMap - Target Chromosomes: [1, 2, 3, 4, 5]
+2026-12-14 16:30:52 INFO     gsMap - Output Directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - LD Score Pipeline Configuration (NumPy/Scipy)
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - PLINK template: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.{chr}
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - HM3 directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Batch size (HM3): 50
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - LD window: 100.0 KB
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Broad-reference SNP-only filter: True
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Broad-reference MAC filter: MAC > 5
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Optional broad-reference MAF filter: None
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Exclude MHC from HM3 regression/weight targets: False (chr6:28510120-33480577)
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Chromosomes: [1, 2, 3, 4, 5]
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Output Directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Output Filename: tair10_ldweights
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Mode: SNP-Feature Mapping (bed)
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Loading mapping data from: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/tair10_genes.bed
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Successfully loaded BED file: 20974 features
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Columns: ['Chromosome', 'Start', 'End', 'Feature', 'Score', 'Strand']
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Processing Chromosome 1
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Loaded 20111 HM3 SNPs from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps/hm.1.snp
+2026-12-14 16:30:54 INFO     gsMap.ldscore.pipeline - Loading PLINK data from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.1
+2026-12-14 16:30:54 INFO     gsMap.ldscore.io - Loading PLINK files from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.1
+2026-12-14 16:30:55 INFO     gsMap.ldscore.io - Loaded metadata: 120665 SNPs × 1049 individuals
+2026-12-14 16:30:55 INFO     gsMap.ldscore.io - SNP-only filter before BED decoding: retained 120665; removed 0 indels/non-SNPs
+2026-12-14 16:30:55 INFO     gsMap.ldscore.io - Reading genotype matrix once for QC and standardization: 120665 SNPs
+2026-12-14 16:30:57 INFO     gsMap.ldscore.io - MAC > 5: retained 120665; removed 0
+2026-12-14 16:30:57 INFO     gsMap.ldscore.io - PlinkBEDReader initialized: 120665 SNPs × 1049 individuals in 3.01s (BED decode 1.08s; statistics 0.75s; standardize 0.15s)
+2026-12-14 16:30:57 INFO     gsMap.ldscore.pipeline - Creating SNP-feature mapping for chromosome 1...
+2026-12-14 16:30:58 INFO     gsMap.ldscore.mapping - Initial SNP-feature overlaps: 569272 pairs
+2026-12-14 16:30:58 INFO     gsMap.ldscore.mapping -   Unique SNPs in overlaps: 117615 | Unique Features in overlaps: 5532
+2026-12-14 16:30:58 INFO     gsMap.ldscore.mapping - Final SNP-feature pairs after strategy 'score': 117615
+2026-12-14 16:30:58 INFO     gsMap.ldscore.pipeline -   Features: 20975 | Matrix nnz: 120665
+2026-12-14 16:30:58 INFO     gsMap.ldscore.pipeline - Constructing batches...
+2026-12-14 16:30:58 INFO     gsMap.ldscore.batch_construction - Found 20111 HM3 SNPs in chromosome 1
+2026-12-14 16:30:58 INFO     gsMap.ldscore.batch_construction - Created 403 batches for chromosome 1
+2026-12-14 16:30:58 INFO     gsMap.ldscore.batch_construction -   Average reference block size: 1187 SNPs
+2026-12-14 16:30:58 INFO     gsMap.ldscore.pipeline - Actual HM3 SNPs found in BIM: 20111
+2026-12-14 16:30:58 INFO     gsMap.ldscore.pipeline - Fused w_ld: 20111 broad-reference columns belong to the HM3 no-MHC universe
+  Chr 1 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02 0:00:00
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - Saved fused w_ld to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.1.l2.ldscore.gz
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - Processing Chromosome 2
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - Loaded 22679 HM3 SNPs from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps/hm.2.snp
+2026-12-14 16:31:01 INFO     gsMap.ldscore.pipeline - Loading PLINK data from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.2
+2026-12-14 16:31:01 INFO     gsMap.ldscore.io - Loading PLINK files from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.2
+2026-12-14 16:31:01 INFO     gsMap.ldscore.io - Loaded metadata: 68035 SNPs × 1049 individuals
+2026-12-14 16:31:01 INFO     gsMap.ldscore.io - SNP-only filter before BED decoding: retained 68035; removed 0 indels/non-SNPs
+2026-12-14 16:31:01 INFO     gsMap.ldscore.io - Reading genotype matrix once for QC and standardization: 68035 SNPs
+2026-12-14 16:31:02 INFO     gsMap.ldscore.io - MAC > 5: retained 68035; removed 0
+2026-12-14 16:31:02 INFO     gsMap.ldscore.io - PlinkBEDReader initialized: 68035 SNPs × 1049 individuals in 1.49s (BED decode 0.60s; statistics 0.44s; standardize 0.08s)
+2026-12-14 16:31:02 INFO     gsMap.ldscore.pipeline - Creating SNP-feature mapping for chromosome 2...
+2026-12-14 16:31:02 INFO     gsMap.ldscore.mapping - Initial SNP-feature overlaps: 301356 pairs
+2026-12-14 16:31:02 INFO     gsMap.ldscore.mapping -   Unique SNPs in overlaps: 64610 | Unique Features in overlaps: 3173
+2026-12-14 16:31:02 INFO     gsMap.ldscore.mapping - Final SNP-feature pairs after strategy 'score': 64610
+2026-12-14 16:31:02 INFO     gsMap.ldscore.pipeline -   Features: 20975 | Matrix nnz: 68035
+2026-12-14 16:31:02 INFO     gsMap.ldscore.pipeline - Constructing batches...
+2026-12-14 16:31:02 INFO     gsMap.ldscore.batch_construction - Found 22679 HM3 SNPs in chromosome 2
+2026-12-14 16:31:02 INFO     gsMap.ldscore.batch_construction - Created 454 batches for chromosome 2
+2026-12-14 16:31:02 INFO     gsMap.ldscore.batch_construction -   Average reference block size: 945 SNPs
+2026-12-14 16:31:02 INFO     gsMap.ldscore.pipeline - Actual HM3 SNPs found in BIM: 22679
+2026-12-14 16:31:02 INFO     gsMap.ldscore.pipeline - Fused w_ld: 22679 broad-reference columns belong to the HM3 no-MHC universe
+  Chr 2 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02 0:00:00
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - Saved fused w_ld to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.2.l2.ldscore.gz
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - Processing Chromosome 3
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - Loaded 21447 HM3 SNPs from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps/hm.3.snp
+2026-12-14 16:31:05 INFO     gsMap.ldscore.pipeline - Loading PLINK data from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.3
+2026-12-14 16:31:05 INFO     gsMap.ldscore.io - Loading PLINK files from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.3
+2026-12-14 16:31:06 INFO     gsMap.ldscore.io - Loaded metadata: 85786 SNPs × 1049 individuals
+2026-12-14 16:31:06 INFO     gsMap.ldscore.io - SNP-only filter before BED decoding: retained 85786; removed 0 indels/non-SNPs
+2026-12-14 16:31:06 INFO     gsMap.ldscore.io - Reading genotype matrix once for QC and standardization: 85786 SNPs
+2026-12-14 16:31:07 INFO     gsMap.ldscore.io - MAC > 5: retained 85786; removed 0
+2026-12-14 16:31:07 INFO     gsMap.ldscore.io - PlinkBEDReader initialized: 85786 SNPs × 1049 individuals in 1.88s (BED decode 0.73s; statistics 0.54s; standardize 0.10s)
+2026-12-14 16:31:07 INFO     gsMap.ldscore.pipeline - Creating SNP-feature mapping for chromosome 3...
+2026-12-14 16:31:07 INFO     gsMap.ldscore.mapping - Initial SNP-feature overlaps: 422934 pairs
+2026-12-14 16:31:07 INFO     gsMap.ldscore.mapping -   Unique SNPs in overlaps: 83917 | Unique Features in overlaps: 4127
+2026-12-14 16:31:07 INFO     gsMap.ldscore.mapping - Final SNP-feature pairs after strategy 'score': 83917
+2026-12-14 16:31:07 INFO     gsMap.ldscore.pipeline -   Features: 20975 | Matrix nnz: 85786
+2026-12-14 16:31:07 INFO     gsMap.ldscore.pipeline - Constructing batches...
+2026-12-14 16:31:07 INFO     gsMap.ldscore.batch_construction - Found 21447 HM3 SNPs in chromosome 3
+2026-12-14 16:31:07 INFO     gsMap.ldscore.batch_construction - Created 429 batches for chromosome 3
+2026-12-14 16:31:07 INFO     gsMap.ldscore.batch_construction -   Average reference block size: 1068 SNPs
+2026-12-14 16:31:07 INFO     gsMap.ldscore.pipeline - Actual HM3 SNPs found in BIM: 21447
+2026-12-14 16:31:07 INFO     gsMap.ldscore.pipeline - Fused w_ld: 21447 broad-reference columns belong to the HM3 no-MHC universe
+  Chr 3 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02 0:00:00
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - Saved fused w_ld to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.3.l2.ldscore.gz
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - Processing Chromosome 4
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - Loaded 22760 HM3 SNPs from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps/hm.4.snp
+2026-12-14 16:31:10 INFO     gsMap.ldscore.pipeline - Loading PLINK data from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.4
+2026-12-14 16:31:10 INFO     gsMap.ldscore.io - Loading PLINK files from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.4
+2026-12-14 16:31:11 INFO     gsMap.ldscore.io - Loaded metadata: 68279 SNPs × 1049 individuals
+2026-12-14 16:31:11 INFO     gsMap.ldscore.io - SNP-only filter before BED decoding: retained 68279; removed 0 indels/non-SNPs
+2026-12-14 16:31:11 INFO     gsMap.ldscore.io - Reading genotype matrix once for QC and standardization: 68279 SNPs
+2026-12-14 16:31:12 INFO     gsMap.ldscore.io - MAC > 5: retained 68279; removed 0
+2026-12-14 16:31:12 INFO     gsMap.ldscore.io - PlinkBEDReader initialized: 68279 SNPs × 1049 individuals in 1.53s (BED decode 0.65s; statistics 0.44s; standardize 0.08s)
+2026-12-14 16:31:12 INFO     gsMap.ldscore.pipeline - Creating SNP-feature mapping for chromosome 4...
+2026-12-14 16:31:12 INFO     gsMap.ldscore.mapping - Initial SNP-feature overlaps: 327562 pairs
+2026-12-14 16:31:12 INFO     gsMap.ldscore.mapping -   Unique SNPs in overlaps: 67038 | Unique Features in overlaps: 3193
+2026-12-14 16:31:12 INFO     gsMap.ldscore.mapping - Final SNP-feature pairs after strategy 'score': 67038
+2026-12-14 16:31:12 INFO     gsMap.ldscore.pipeline -   Features: 20975 | Matrix nnz: 68279
+2026-12-14 16:31:12 INFO     gsMap.ldscore.pipeline - Constructing batches...
+2026-12-14 16:31:12 INFO     gsMap.ldscore.batch_construction - Found 22760 HM3 SNPs in chromosome 4
+2026-12-14 16:31:12 INFO     gsMap.ldscore.batch_construction - Created 456 batches for chromosome 4
+2026-12-14 16:31:12 INFO     gsMap.ldscore.batch_construction -   Average reference block size: 1019 SNPs
+2026-12-14 16:31:12 INFO     gsMap.ldscore.pipeline - Actual HM3 SNPs found in BIM: 22760
+2026-12-14 16:31:12 INFO     gsMap.ldscore.pipeline - Fused w_ld: 22760 broad-reference columns belong to the HM3 no-MHC universe
+  Chr 4 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02 0:00:00
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - Saved fused w_ld to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.4.l2.ldscore.gz
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - Processing Chromosome 5
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - Loaded 22041 HM3 SNPs from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/hm3_snps/hm.5.snp
+2026-12-14 16:31:15 INFO     gsMap.ldscore.pipeline - Loading PLINK data from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.5
+2026-12-14 16:31:15 INFO     gsMap.ldscore.io - Loading PLINK files from: /mnt/tank/caoxiaohan/Project1/data/arabidopsis/processed/plink/1001g_qc.5
+2026-12-14 16:31:16 INFO     gsMap.ldscore.io - Loaded metadata: 110201 SNPs × 1049 individuals
+2026-12-14 16:31:16 INFO     gsMap.ldscore.io - SNP-only filter before BED decoding: retained 110201; removed 0 indels/non-SNPs
+2026-12-14 16:31:16 INFO     gsMap.ldscore.io - Reading genotype matrix once for QC and standardization: 110201 SNPs
+2026-12-14 16:31:18 INFO     gsMap.ldscore.io - MAC > 5: retained 110201; removed 0
+2026-12-14 16:31:18 INFO     gsMap.ldscore.io - PlinkBEDReader initialized: 110201 SNPs × 1049 individuals in 2.52s (BED decode 0.93s; statistics 0.69s; standardize 0.13s)
+2026-12-14 16:31:18 INFO     gsMap.ldscore.pipeline - Creating SNP-feature mapping for chromosome 5...
+2026-12-14 16:31:18 INFO     gsMap.ldscore.mapping - Initial SNP-feature overlaps: 527929 pairs
+2026-12-14 16:31:18 INFO     gsMap.ldscore.mapping -   Unique SNPs in overlaps: 107149 | Unique Features in overlaps: 4841
+2026-12-14 16:31:18 INFO     gsMap.ldscore.mapping - Final SNP-feature pairs after strategy 'score': 107149
+2026-12-14 16:31:18 INFO     gsMap.ldscore.pipeline -   Features: 20975 | Matrix nnz: 110201
+2026-12-14 16:31:18 INFO     gsMap.ldscore.pipeline - Constructing batches...
+2026-12-14 16:31:18 INFO     gsMap.ldscore.batch_construction - Found 22041 HM3 SNPs in chromosome 5
+2026-12-14 16:31:18 INFO     gsMap.ldscore.batch_construction - Created 441 batches for chromosome 5
+2026-12-14 16:31:18 INFO     gsMap.ldscore.batch_construction -   Average reference block size: 1172 SNPs
+2026-12-14 16:31:18 INFO     gsMap.ldscore.pipeline - Actual HM3 SNPs found in BIM: 22041
+2026-12-14 16:31:18 INFO     gsMap.ldscore.pipeline - Fused w_ld: 22041 broad-reference columns belong to the HM3 no-MHC universe
+  Chr 5 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02 0:00:00
+2026-12-14 16:31:21 INFO     gsMap.ldscore.pipeline - Saved fused w_ld to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.5.l2.ldscore.gz
+2026-12-14 16:31:21 INFO     gsMap.ldscore.pipeline - 
+================================================================================
+2026-12-14 16:31:21 INFO     gsMap.ldscore.pipeline - Processing Complete. Concatenating and Saving...
+2026-12-14 16:31:21 INFO     gsMap.ldscore.pipeline - ================================================================================
+2026-12-14 16:31:21 INFO     gsMap.ldscore.pipeline - Creating AnnData object: 109038 SNPs x 20975 Features
+2026-12-14 16:31:22 INFO     gsMap.ldscore.pipeline - Successfully saved AnnData to /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/tair10_ldweights.h5ad
+2026-12-14 16:31:22 INFO     gsMap.ldscore.pipeline - Successfully saved combined SNP-Feature mapping to /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/tair10_ldweights.csv
+2026-12-14 16:31:22 INFO     gsMap - ✓ LDScore Pipeline completed successfully!
+2026-12-14 16:31:22 INFO     gsMap - Finished at: 2026-12-14 16:31:22
+2026-12-14 16:31:22 INFO     gsMap - Resource usage summary | Stage ldscore_weight_matrix
+2026-12-14 16:31:22 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 3.06 GiB
+2026-12-14 16:31:22 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 3.06 GiB
+2026-12-14 16:31:22 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 2.42 GiB
+2026-12-14 16:31:22 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=2.98 GiB; RssFile=0.08 GiB; RssShmem=0.00 GiB; VmSwap=0.00 GiB
+2026-12-14 16:31:22 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=2.98 GiB; RssFile=0.08 GiB; RssShmem=0.00 GiB; VmSwap=0.00 GiB
+2026-12-14 16:31:22 INFO     gsMap -   • Wall time: 30.21s; main-process CPU time: 890.19s; CPU utilization: 2947.1% (100% = one core); max observed processes: 1
+2026-12-14 16:31:22 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-14 16:31:22 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-14 16:31:22 INFO     gsMap - Stage ldscore_weight_matrix completed in 30.08s

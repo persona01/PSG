@@ -1,0 +1,804 @@
+2026-12-14 17:14:25 INFO     gsMap - Stage quick_mode started | run_id=20261214T091425.275085Z__quick_mode__GPU5090__pid1486750__3cdb8d30
+                                   ___  ___            
+                                   |  \/  |            
+                          __ _ ___ | .  . | __ _ _ __  
+                         / _` / __|| |\/| |/ _` | '_ \ 
+                        | (_| \__ \| |  | | (_| | |_) |
+                         \__, |___/\_|  |_/\__,_| .__/ 
+                          __/ |                 | |    
+                         |___/                  |_|
+                                Version: 2.0.0b2                                
+================================================================================
+2026-12-14 17:14:25 INFO     gsMap - Running quick mode...
+2026-12-14 17:14:25 INFO     gsMap - Started at: 2026-12-14 17:14:25
+2026-12-14 17:14:25 INFO     gsMap.config - Using h5ad_path with 1 files
+2026-12-14 17:14:25 INFO     gsMap - Starting Quick Mode Pipeline
+2026-12-14 17:14:25 INFO     gsMap - Working directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work
+2026-12-14 17:14:25 INFO     gsMap - Project directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench
+2026-12-14 17:14:31 INFO     gsMap.pipeline - Starting Quick Mode pipeline
+2026-12-14 17:14:31 INFO     gsMap.pipeline - === Step 1: Find Latent Representations ===
+2026-12-14 17:14:31 INFO     gsMap.pipeline - Find latent representations already done (verified via /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/find_latent_representations/find_latent_metadata.yaml). Skipping...
+2026-12-14 17:14:31 INFO     gsMap.pipeline - Step 1 completed in 0m 0s
+2026-12-14 17:14:31 INFO     gsMap.pipeline - === Step 2: Latent to Gene Mapping ===
+2026-12-14 17:14:31 INFO     gsMap.config - Auto-detected 1 samples from find_latent_metadata_path: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/find_latent_representations/find_latent_metadata.yaml
+2026-12-14 17:14:31 INFO     gsMap.config - Using pre-defined sample_h5ad_dict from configuration
+2026-12-14 17:14:31 INFO     gsMap.config - Loaded and validated 1 samples
+2026-12-14 17:14:31 INFO     gsMap.pipeline - Latent to gene mapping already done. Skipping...
+2026-12-14 17:14:31 INFO     gsMap.config - Auto-detected 1 samples from find_latent_metadata_path: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/find_latent_representations/find_latent_metadata.yaml
+2026-12-14 17:14:31 INFO     gsMap.config - Using pre-defined sample_h5ad_dict from configuration
+2026-12-14 17:14:31 INFO     gsMap.config - Loaded and validated 1 samples
+2026-12-14 17:14:31 INFO     gsMap.config - JAX configured to use GPU for computations.
+2026-12-14 17:14:31 INFO     gsMap.config -  (1 device(s) detected). Device cuda:0 will be used.
+2026-12-14 17:14:31 INFO     gsMap.pipeline - Step 2 completed in 0m 0s
+2026-12-14 17:14:31 INFO     gsMap.pipeline - === Step 3: Spatial LDSC ===
+2026-12-14 17:14:31 INFO     gsMap.config - JAX configured to use GPU for computations.
+2026-12-14 17:14:31 INFO     gsMap.config -  (1 device(s) detected). Device cuda:0 will be used.
+2026-12-14 17:14:31 INFO     gsMap.config - Using default marker_score_format 'memmap'
+2026-12-14 17:14:31 INFO     gsMap.config - Using provided weights directory: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld
+2026-12-14 17:14:31 INFO     gsMap - Stage spatial_ldsc started | run_id=20261214T091425.275085Z__quick_mode__GPU5090__pid1486750__3cdb8d30
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc_jax - Loading marker scores (format: memmap)...
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Loading metadata from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-14 17:14:31 INFO     gsMap.latent2gene.memmap_io - Opened MemMapDense at /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/latent_to_gene/marker_scores.dat in read-only mode
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Aligning AnnData observations to sequential marker-row layout
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Constructing AnnData wrapper...
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Loading common resources...
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Reading LD score annotations from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.*.l2.ldscore...
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Discovered 5 chromosome files matching /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/w_ld/weights.*.l2.ldscore*
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Loaded 109038 SNPs from LD weight files
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Loading SNP-gene weight matrix from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_ld/tair10_ldweights.h5ad...
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.io - Constructed baseline LD from SNP-gene weights. Shape: (109038, 2)
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.engine - Detected Marker scores shape: (n_spots=5509, n_genes=15171)
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.engine - Found 15110 common genes
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.engine - Spatial LDSC batch size: 100 spots/chunk (auto: GPU)
+2026-12-14 17:14:31 INFO     gsMap.spatial_ldsc.engine - Total chunks to process: 56
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.multitrait - Preparing 30 pending GWAS traits with 16 reader(s); at most 16 files in flight
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_00...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_01...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_02...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_03...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_04...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_05...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_06...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_07...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_08...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullA_09...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_00...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_01...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_02...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_03...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_04...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_05...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8873
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_06...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8768
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_07...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9014
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9129
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.7983
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8669
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_08...
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109033 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.7687
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8997
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109033
+2026-12-14 17:14:32 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109033 common SNPs
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8022
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.7868
+2026-12-14 17:14:32 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8586
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109035 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8432
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8594
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109035
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109035 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8830
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.7907
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8452
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109034 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8753
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109037 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109034 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Preparing data for NullB_Seed_09...
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 33 SNPs (0.030%) for 200 blocks of size 545
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8066
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109034
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109034 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109032 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109032 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109037
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109037 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_00...
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 35 SNPs (0.032%) for 200 blocks of size 545
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109034
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109034 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.7687
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_01...
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109032
+2026-12-14 17:14:33 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109032 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109032
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109032 common SNPs
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Filtered to 109034 reference SNPs with chi^2 < 80
+2026-12-14 17:14:33 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_02...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 34 SNPs (0.031%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Filtered to 109032 reference SNPs with chi^2 < 80
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_03...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109034
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109034 common SNPs
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 37 SNPs (0.034%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_04...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 32 SNPs (0.029%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.multitrait - Prepared GWAS traits 10/30 in 2.5s (0 failed)
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 34 SNPs (0.031%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109032
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109032 common SNPs
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8274
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_05...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_06...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_07...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 32 SNPs (0.029%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_08...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Preparing data for SigCoat_09...
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9107
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 34 SNPs (0.031%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Filtered to 109032 reference SNPs with chi^2 < 80
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8821
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109032
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109032 common SNPs
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 32 SNPs (0.029%) for 200 blocks of size 545
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:34 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8991
+2026-12-14 17:14:34 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8283
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 32 SNPs (0.029%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8680
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8929
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.multitrait - Prepared GWAS traits 20/30 in 3.2s (0 failed)
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8196
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8693
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Read 452966 GWAS rows (452966 unique); materialized 109038 reference SNPs via Arrow
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.9093
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Lambda GC (genomic control λ): 0.8811
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Filtered to 109038 reference SNPs with chi^2 < 80
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.io - Common SNPs: 109038
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 WARNING  gsMap.spatial_ldsc.io - WARNING: Only 109038 common SNPs
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.trait_data - Truncating SNP data: dropping 38 SNPs (0.035%) for 200 blocks of size 545
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.multitrait - Prepared GWAS traits 30/30 in 3.7s (0 failed)
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.multitrait - Sharing 109006 union SNPs across 30 traits
+2026-12-14 17:14:35 INFO     gsMap.spatial_ldsc.ldscore_backend - Prepared PyTorch GPU SNP-gene sparse matrix for LD-score construction in 0.04s
+2026-12-14 17:14:36 INFO     gsMap.spatial_ldsc.multitrait - Shared regression backend: GPUMomentRegression
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.40
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 1,211
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_00.csv.gz
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.10
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 213
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_01.csv.gz
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.57
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 46
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_02.csv.gz
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.88
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 104
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_03.csv.gz
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.73
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 842
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:40 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_04.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.33
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 771
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_05.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.52
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 500
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_06.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.09
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 93
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_07.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.68
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 249
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_08.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.17
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 15
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullA_09.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 5.45
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 725
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 1
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_00.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.89
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 572
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_01.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.76
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 1,269
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_02.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.94
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 786
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_03.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.82
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 105
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_04.csv.gz
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.42
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 112
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:41 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_05.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.00
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 467
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_06.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 1.97
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 28
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_07.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.38
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 289
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_08.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.89
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 317
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_NullB_Seed_09.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.57
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 488
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_00.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.19
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 532
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_01.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 4.18
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 920
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_02.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.29
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 53
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_03.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.08
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 176
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_04.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.68
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 172
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_05.csv.gz
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.40
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 21
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:42 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_06.csv.gz
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 1.82
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 32
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_07.csv.gz
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 3.13
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 240
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_08.csv.gz
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - STATISTICAL SUMMARY
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Total spots: 5,509
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Cell range processed: [0, 5509)
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Max -log10(p): 2.91
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ----------------------------------------------------------------------
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Nominally significant (p < 0.05): 297
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni threshold: 9.08e-06
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Bonferroni significant: 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - FDR significant (alpha=0.001): 0
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - ======================================================================
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.result_writer - Results saved to: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/spatial_ldsc/seed_bench_SigCoat_09.csv.gz
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.progress - Shared LDSC progress: 5,509/5,509 cells × 30 traits computed; 56/56 chunks complete; throughput=22172.2 cell-traits/s (recent 22172.2); elapsed=7.5s; writes may be queued
+2026-12-14 17:14:43 INFO     gsMap.spatial_ldsc.multitrait - Shared LDSC completed 5509 cells × 30 traits in 7.45s (22169.6 cell-traits/s, including setup and writing)
+2026-12-14 17:14:44 INFO     gsMap.spatial_ldsc_jax - Closing marker score resources...
+2026-12-14 17:14:44 INFO     gsMap.latent2gene.memmap_io - MemMapDense.close() called
+2026-12-14 17:14:44 INFO     gsMap - Resource usage summary | Stage spatial_ldsc
+2026-12-14 17:14:44 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 3.59 GiB
+2026-12-14 17:14:44 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 3.59 GiB
+2026-12-14 17:14:44 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 3.41 GiB
+2026-12-14 17:14:44 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=2.88 GiB; RssFile=0.65 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:44 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=2.88 GiB; RssFile=0.65 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:44 INFO     gsMap -   • Wall time: 12.93s; main-process CPU time: 35.60s; CPU utilization: 275.4% (100% = one core); max observed processes: 1
+2026-12-14 17:14:44 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-14 17:14:44 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-14 17:14:44 INFO     gsMap - Stage spatial_ldsc completed in 12.79s
+2026-12-14 17:14:44 INFO     gsMap.pipeline - Step 3 completed in 0m 12s
+2026-12-14 17:14:44 INFO     gsMap.pipeline - === Step 4: Cauchy Combination ===
+2026-12-14 17:14:44 INFO     gsMap - Stage cauchy_combination started | run_id=20261214T091425.275085Z__quick_mode__GPU5090__pid1486750__3cdb8d30
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loading compact Cauchy inputs for 30 traits from /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/latent_to_gene/concatenated_latent_adata.h5ad
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded compact metadata for 5,509 spots and 2 columns in 0.01s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Allocating compact LDSC matrix: 30 traits x 5,509 spots, float64, 0.00 GiB
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loading LDSC traits with 4 shared-memory reader threads
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_01 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 1/30: NullA_01; 660,601 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_02 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 2/30: NullA_02; 575,878 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_03 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 3/30: NullA_03; 442,027 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_04 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 4/30: NullA_04; 836,741 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_05 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 5/30: NullA_05; 906,035 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_00 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 6/30: NullA_00; 246,795 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_06 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 7/30: NullA_06; 561,461 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_07 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 8/30: NullA_07; 509,908 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_08 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 9/30: NullA_08; 596,225 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullA_09 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 10/30: NullA_09; 687,591 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_01 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 11/30: NullB_Seed_01; 847,560 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_00 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 12/30: NullB_Seed_00; 599,140 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_02 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 13/30: NullB_Seed_02; 608,859 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_03 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 14/30: NullB_Seed_03; 818,439 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_04 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 15/30: NullB_Seed_04; 806,507 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_05 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 16/30: NullB_Seed_05; 743,661 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_06 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 17/30: NullB_Seed_06; 780,051 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_07 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 18/30: NullB_Seed_07; 801,067 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_08 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 19/30: NullB_Seed_08; 902,999 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait NullB_Seed_09 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 20/30: NullB_Seed_09; 833,001 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_00 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 21/30: SigCoat_00; 700,687 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_01 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 22/30: SigCoat_01; 761,091 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_02 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 23/30: SigCoat_02; 694,952 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_03 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 24/30: SigCoat_03; 614,203 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_05 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 25/30: SigCoat_05; 792,706 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_04 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 26/30: SigCoat_04; 641,570 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_06 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 27/30: SigCoat_06; 587,902 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_08 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 28/30: SigCoat_08; 753,455 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_07 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 29/30: SigCoat_07; 619,397 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Aligned LDSC trait SigCoat_09 from marker-row order to canonical AnnData order by spot ID
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded LDSC trait 30/30: SigCoat_09; 606,685 spots/s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Loaded 30 LDSC traits (165,270 values) in 0.07s
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Saving combined data to /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/cauchy_combination/seed_bench_combined_ldsc.parquet
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Writing combined LDSC Parquet in 250,000-row groups: /mnt/tank/caoxiaohan/Project1/results/gate1_vs_gsmap/gsmap_work/seed_bench/cauchy_combination/seed_bench_combined_ldsc.parquet
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Combined LDSC Parquet complete: 5,509 rows in 0.01s (0.00 GiB)
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Calculating Cauchy metrics with all 5,509 valid spots
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Building group indices for annotation: domain
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Calculating exact Cauchy statistics for domain with 4 shared-memory trait workers
+2026-12-14 17:14:44 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 1/30 for domain: NullA_00
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 2/30 for domain: NullA_01
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 3/30 for domain: NullA_02
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 4/30 for domain: NullA_03
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 5/30 for domain: NullA_04
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 6/30 for domain: NullA_05
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 7/30 for domain: NullA_06
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 8/30 for domain: NullA_07
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 9/30 for domain: NullA_08
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 10/30 for domain: NullA_09
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 11/30 for domain: NullB_Seed_00
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 12/30 for domain: NullB_Seed_01
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 13/30 for domain: NullB_Seed_02
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 14/30 for domain: NullB_Seed_03
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 15/30 for domain: NullB_Seed_04
+2026-12-14 17:14:45 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 16/30 for domain: NullB_Seed_05
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 17/30 for domain: NullB_Seed_06
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 18/30 for domain: NullB_Seed_07
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 19/30 for domain: NullB_Seed_08
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 20/30 for domain: NullB_Seed_09
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 21/30 for domain: SigCoat_01
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 22/30 for domain: SigCoat_00
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 23/30 for domain: SigCoat_02
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 24/30 for domain: SigCoat_03
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 25/30 for domain: SigCoat_04
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 26/30 for domain: SigCoat_05
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 27/30 for domain: SigCoat_06
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 28/30 for domain: SigCoat_07
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 29/30 for domain: SigCoat_08
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Completed Cauchy trait 30/30 for domain: SigCoat_09
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Cauchy annotation complete: domain in 1.66s
+2026-12-14 17:14:46 INFO     gsMap.cauchy_combination_test - Cauchy combination processing completed.
+2026-12-14 17:14:46 INFO     gsMap - Resource usage summary | Stage cauchy_combination
+2026-12-14 17:14:46 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 3.40 GiB
+2026-12-14 17:14:46 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 3.40 GiB
+2026-12-14 17:14:46 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 3.22 GiB
+2026-12-14 17:14:46 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=2.84 GiB; RssFile=0.49 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:46 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=2.84 GiB; RssFile=0.49 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:46 INFO     gsMap -   • Wall time: 2.35s; main-process CPU time: 1.88s; CPU utilization: 80.1% (100% = one core); max observed processes: 1
+2026-12-14 17:14:46 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-14 17:14:46 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-14 17:14:46 INFO     gsMap - Stage cauchy_combination completed in 2.28s
+2026-12-14 17:14:46 INFO     gsMap.pipeline - Step 4 completed in 0m 2s
+2026-12-14 17:14:46 INFO     gsMap.pipeline - Pipeline completed successfully in 0m 15s
+2026-12-14 17:14:46 INFO     gsMap - ✓ Pipeline completed successfully!
+2026-12-14 17:14:46 INFO     gsMap - Finished at: 2026-12-14 17:14:46
+2026-12-14 17:14:47 INFO     gsMap - Resource usage summary | Stage quick_mode
+2026-12-14 17:14:47 INFO     gsMap -   • Peak memory usage (sampled main-process RSS): 3.59 GiB
+2026-12-14 17:14:47 INFO     gsMap -   • Peak process-tree RSS (sum; shared pages counted per process): 3.59 GiB
+2026-12-14 17:14:47 INFO     gsMap -   • Peak process-tree PSS (proportional shared pages, where available): 3.41 GiB
+2026-12-14 17:14:47 INFO     gsMap -   • Main-process component peaks (not additive): RssAnon=2.88 GiB; RssFile=0.65 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:47 INFO     gsMap -   • At main-process RSS peak (same status read): RssAnon=2.88 GiB; RssFile=0.65 GiB; RssShmem=0.07 GiB; VmSwap=0.00 GiB
+2026-12-14 17:14:47 INFO     gsMap -   • Wall time: 21.82s; main-process CPU time: 52.38s; CPU utilization: 240.1% (100% = one core); max observed processes: 1
+2026-12-14 17:14:47 INFO     gsMap -   • Host RAM only, not GPU VRAM; RSS sampled every 0.5s, PSS every 5.0s and at stage boundaries; short peaks may be missed; incomplete tree samples: 0
+2026-12-14 17:14:47 INFO     gsMap -   • Linux RSS counters are approximate; RssAnon excludes file mappings and shared memory, includes allocator-retained memory, and is not a minimum-RAM estimate.
+2026-12-14 17:14:47 INFO     gsMap - Stage quick_mode completed in 21.69s

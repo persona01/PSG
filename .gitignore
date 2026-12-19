@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments & temp
+envs/
+.tmp/
+cache/
+data/
+genotype/
+
+# Large bioinformatics / intermediate files
+*.dat
+*.h5ad
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.grm.*
+*.sumstats.gz
+*.vcf.gz
+*.fastq.gz
+*.bam
+*.bai
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db

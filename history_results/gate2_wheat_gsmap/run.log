@@ -1,0 +1,76 @@
+
+================ PHASE 1 (PURE CPU): PLINK2 + GCTA fastGWA-mlm ================
+Reference WatSeq panel: N = 1051 accessions (from chr1A.fam)
+Per-chr thinning complete: 1,050,000 SNPs across 21 chroms | 315,000 HM3 regression SNPs
+Merged watseq_1m (1,050,000 SNPs) and watseq_bg (254,046 SNPs) in 10.1s (exact FAM verified)
+GCTA GRM + sparse GRM (0.05) + 10 PCs built on 254,046 bg SNPs in 6.0s
+  Prepared UK_Awns         [neg_ctrl  ]: N_eff= 821, qcovar=PC1-10
+  Prepared UK_PH           [neg_ctrl  ]: N_eff= 804, qcovar=PC1-10
+  Prepared UK_Hd           [neg_ctrl  ]: N_eff= 819, qcovar=PC1-10
+  Prepared UK_YR_Seedling  [neg_ctrl  ]: N_eff= 749, qcovar=PC1-10
+  Prepared UK_GLng         [grain     ]: N_eff= 764, qcovar=PC1-10+UK_Hd
+  Prepared UK_GWid         [grain     ]: N_eff= 764, qcovar=PC1-10+UK_Hd
+  Prepared UK_GW           [grain     ]: N_eff= 764, qcovar=PC1-10+UK_Hd
+  Prepared UK_Gprot        [grain_comp]: N_eff= 740, qcovar=PC1-10+UK_Hd
+  Prepared UK_GStarch      [grain_comp]: N_eff= 740, qcovar=PC1-10+UK_Hd
+  Prepared UK_GHrd         [grain_comp]: N_eff= 781, qcovar=PC1-10+UK_Hd
+  Prepared CN_GLng         [grain     ]: N_eff= 745, qcovar=PC1-10+CN_Hd
+  Prepared CN_GW           [grain     ]: N_eff= 747, qcovar=PC1-10+CN_Hd
+
+GCTA fastGWA-mlm finished all 12 traits in 209.8s:
+  UK_Awns        : N= 819, M=1,041,175, lambda_GC=0.882, max_chi2=  148.0 (5A:698539013, P=4.72e-34)
+  UK_PH          : N= 802, M=1,040,812, lambda_GC=1.011, max_chi2=   33.5 (4B:639856337, P=7.17e-09)
+  UK_Hd          : N= 817, M=1,040,782, lambda_GC=0.822, max_chi2=  174.7 (4D:71565537, P=6.88e-40)
+  UK_YR_Seedling : N= 747, M=1,043,655, lambda_GC=0.952, max_chi2=   72.6 (4D:461306467, P=1.56e-17)
+  UK_GLng        : N= 762, M=1,041,142, lambda_GC=0.869, max_chi2=   33.5 (4D:8159789, P=7.12e-09)
+  UK_GWid        : N= 762, M=1,041,142, lambda_GC=0.881, max_chi2=   32.0 (4D:7598938, P=1.54e-08)
+  UK_GW          : N= 762, M=1,041,142, lambda_GC=0.874, max_chi2=   36.7 (4D:7598938, P=1.36e-09)
+  UK_Gprot       : N= 738, M=1,041,219, lambda_GC=0.869, max_chi2=   35.2 (1B:610186816, P=3.03e-09)
+  UK_GStarch     : N= 738, M=1,041,219, lambda_GC=0.874, max_chi2=   27.3 (1B:610186816, P=1.72e-07)
+  UK_GHrd        : N= 779, M=1,041,235, lambda_GC=0.949, max_chi2=   41.8 (5D:3688290, P=1.03e-10)
+  CN_GLng        : N= 744, M=1,043,373, lambda_GC=0.877, max_chi2=   22.6 (7B:716424354, P=1.98e-06)
+  CN_GW          : N= 746, M=1,043,269, lambda_GC=0.829, max_chi2=   24.4 (3D:433738099, P=7.63e-07)
+
+================ PHASE 2 (GPU 1): NATIVE gsMap 2.0 ON WHEAT chip1 ================
+GPU status entering Phase 2:
+0, 31614 MiB, 32607 MiB, 0 %
+1, 3312 MiB, 32607 MiB, 3 %
+
+Building chip1_v11_for_gsmap.h5ad (reproducing exact 8 chip1 PSG micro-domains on cuda)...
+  D0:Mixed                 area=27.67% (n= 7064)
+  D1:Storage_Endo(16)      area=25.30% (n= 6461)
+  D2:Storage_Endo(24)      area=12.06% (n= 3080)
+  D3:Storage_Endo(4)       area= 9.42% (n= 2404)
+  D4:Aleurone_LTP(9)       area= 6.86% (n= 1752)
+  D5:Storage_Endo(12)      area= 6.71% (n= 1712)
+  D6:Aleurone_LTP(8)       area= 6.56% (n= 1674)
+  D7:Storage_Endo(17)      area= 5.43% (n= 1386)
+Wrote /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/chip1_v11_for_gsmap.h5ad (25533 spots x 51808 v1.1 genes) in 34.4s
+Running native gsmap ldscore-weight-matrix (21 chromosomes, +-25kb, 1000 KB LD, w_ld)...
+gsmap ldscore-weight-matrix completed in 225.3s -> /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gsmap_ld/wheat_v11_ldweights.h5ad
+Running native gsmap quick-mode (start=find_latent, stop=cauchy, 12 traits, GPU 1)...
+gsmap quick-mode completed in 151.0s
+Parsed 12 Cauchy CSVs -> 96 total rows (saved to gsmap_wheat_chip1_cauchy.csv)
+
+========================================================================================================================
+NATIVE gsMap 2.0 ON WHEAT chip1 (25,533 spots, 8 domains, Bonf alpha=0.00625, Nom alpha=0.05)
+========================================================================================================================
+Trait           | Cat       | N    | lamGC | maxChi2 | min_p_cauchy | Bonf(8) | Nom | Best Domain
+------------------------------------------------------------------------------------------------------------------------
+UK_Awns         | neg_ctrl  |  821 | 0.882 |   148.0 |    9.991e-01 |  0/8    |  0  | D0:Mixed
+UK_PH           | neg_ctrl  |  804 | 1.011 |    33.5 |    7.508e-01 |  0/8    |  0  | D3:Storage_Endo(4)
+UK_Hd           | neg_ctrl  |  819 | 0.822 |   174.7 |    3.759e-01 |  0/8    |  0  | D3:Storage_Endo(4)
+UK_YR_Seedling  | neg_ctrl  |  749 | 0.952 |    72.6 |    1.759e-01 |  0/8    |  0  | D2:Storage_Endo(24)
+UK_GLng         | grain     |  764 | 0.869 |    33.5 |    8.269e-01 |  0/8    |  0  | D7:Storage_Endo(17)
+UK_GWid         | grain     |  764 | 0.881 |    32.0 |    9.585e-01 |  0/8    |  0  | D4:Aleurone_LTP(9)
+UK_GW           | grain     |  764 | 0.874 |    36.7 |    9.932e-01 |  0/8    |  0  | D3:Storage_Endo(4)
+UK_Gprot        | grain_comp |  740 | 0.869 |    35.2 |    9.862e-01 |  0/8    |  0  | D4:Aleurone_LTP(9)
+UK_GStarch      | grain_comp |  740 | 0.874 |    27.3 |    9.833e-01 |  0/8    |  0  | D7:Storage_Endo(17)
+UK_GHrd         | grain_comp |  781 | 0.949 |    41.8 |    9.541e-01 |  0/8    |  0  | D5:Storage_Endo(12)
+CN_GLng         | grain     |  745 | 0.877 |    22.6 |    7.729e-01 |  0/8    |  0  | D3:Storage_Endo(4)
+CN_GW           | grain     |  747 | 0.829 |    24.4 |    7.148e-01 |  0/8    |  0  | D3:Storage_Endo(4)
+========================================================================================================================
+Negative Controls (4 traits, 32 pairs): Bonf FPs = 0/4 traits (0/32 pairs) | Nominal FPs = 0/4 traits (0/32 pairs)
+Grain Traits      (8 traits, 64 pairs): Bonf Hits = 0/8 traits (0/64 pairs) | Nominal Hits = 0/8 traits (0/64 pairs)
+
+=== STEP 2 COMPLETE in 638.4s -> /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/wheat_gsmap_summary.json ===

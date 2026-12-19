@@ -1,0 +1,50 @@
+[
+  {
+    "raw_id": "D0",
+    "name": "D0:Mixed",
+    "n_spots": 7064,
+    "area_pct": 27.67
+  },
+  {
+    "raw_id": "D1",
+    "name": "D1:Storage_Endo(16)",
+    "n_spots": 6461,
+    "area_pct": 25.3
+  },
+  {
+    "raw_id": "D2",
+    "name": "D2:Storage_Endo(24)",
+    "n_spots": 3080,
+    "area_pct": 12.06
+  },
+  {
+    "raw_id": "D3",
+    "name": "D3:Storage_Endo(4)",
+    "n_spots": 2404,
+    "area_pct": 9.42
+  },
+  {
+    "raw_id": "D4",
+    "name": "D4:Aleurone_LTP(9)",
+    "n_spots": 1752,
+    "area_pct": 6.86
+  },
+  {
+    "raw_id": "D5",
+    "name": "D5:Storage_Endo(12)",
+    "n_spots": 1712,
+    "area_pct": 6.71
+  },
+  {
+    "raw_id": "D6",
+    "name": "D6:Aleurone_LTP(8)",
+    "n_spots": 1674,
+    "area_pct": 6.56
+  },
+  {
+    "raw_id": "D7",
+    "name": "D7:Storage_Endo(17)",
+    "n_spots": 1386,
+    "area_pct": 5.43
+  }
+]

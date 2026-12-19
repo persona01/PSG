@@ -1,0 +1,1116 @@
+{
+  "psg_version": "2.5.1",
+  "gwas_mlma_loco": [
+    {
+      "trait": "UK_Awns",
+      "n_eff": 821,
+      "n_snps": 1048818,
+      "lambda_gc": 0.9736,
+      "mean_chi2": 1.064,
+      "max_chi2": 328.82,
+      "n_chi2_gt80": 7
+    },
+    {
+      "trait": "UK_PH",
+      "n_eff": 804,
+      "n_snps": 1048719,
+      "lambda_gc": 1.0474,
+      "mean_chi2": 1.0895,
+      "max_chi2": 30.91,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_Hd",
+      "n_eff": 819,
+      "n_snps": 1048865,
+      "lambda_gc": 0.7886,
+      "mean_chi2": 1.1605,
+      "max_chi2": 124.74,
+      "n_chi2_gt80": 12
+    },
+    {
+      "trait": "UK_YR_Seedling",
+      "n_eff": 749,
+      "n_snps": 1049997,
+      "lambda_gc": 0.9674,
+      "mean_chi2": 1.1101,
+      "max_chi2": 51.99,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_GLng",
+      "n_eff": 764,
+      "n_snps": 1048751,
+      "lambda_gc": 1.0416,
+      "mean_chi2": 1.085,
+      "max_chi2": 26.75,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_GWid",
+      "n_eff": 764,
+      "n_snps": 1048751,
+      "lambda_gc": 0.954,
+      "mean_chi2": 1.036,
+      "max_chi2": 26.86,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_GW",
+      "n_eff": 764,
+      "n_snps": 1048751,
+      "lambda_gc": 0.9775,
+      "mean_chi2": 1.0354,
+      "max_chi2": 21.88,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_Gprot",
+      "n_eff": 740,
+      "n_snps": 1048497,
+      "lambda_gc": 0.8946,
+      "mean_chi2": 0.9971,
+      "max_chi2": 29.16,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_GStarch",
+      "n_eff": 740,
+      "n_snps": 1048497,
+      "lambda_gc": 0.9709,
+      "mean_chi2": 1.0132,
+      "max_chi2": 22.26,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "UK_GHrd",
+      "n_eff": 781,
+      "n_snps": 1048792,
+      "lambda_gc": 1.0399,
+      "mean_chi2": 1.0745,
+      "max_chi2": 33.46,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "CN_GLng",
+      "n_eff": 745,
+      "n_snps": 1049999,
+      "lambda_gc": 1.04,
+      "mean_chi2": 1.0801,
+      "max_chi2": 23.19,
+      "n_chi2_gt80": 0
+    },
+    {
+      "trait": "CN_GW",
+      "n_eff": 747,
+      "n_snps": 1049999,
+      "lambda_gc": 1.0047,
+      "mean_chi2": 1.0743,
+      "max_chi2": 26.82,
+      "n_chi2_gt80": 0
+    }
+  ],
+  "timing_seconds": {
+    "mlma_loco_12traits": 3951.8,
+    "ldscore_5mb": 268.3,
+    "total": 4320.6
+  },
+  "conditions": {
+    "loco_1mb_chi80": {
+      "seconds": 24.4,
+      "neg_ctrl_bonf_fp": "0/4",
+      "neg_ctrl_nom_fp": "0/4",
+      "grain_bonf_hits": "0/8",
+      "grain_nom_hits": "0/8",
+      "traits": {
+        "UK_Awns": {
+          "category": "neg_ctrl",
+          "top_domain": "D0:Mixed",
+          "min_p_cauchy": 0.9932,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.288,
+          "spot_p_min": 0.0173,
+          "n_spots_p05": 17,
+          "all_domains": {
+            "D0:Mixed": 0.9932,
+            "D3:Storage_Endo(4)": 0.99683,
+            "D5:Storage_Endo(12)": 0.9974,
+            "D2:Storage_Endo(24)": 0.99776,
+            "D7:Storage_Endo(17)": 0.99881,
+            "D6:Aleurone_LTP(8)": 0.99927,
+            "D4:Aleurone_LTP(9)": 0.9997,
+            "D1:Storage_Endo(16)": 0.99988
+          }
+        },
+        "UK_PH": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.15434,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.211,
+          "spot_p_min": 0.0003448,
+          "n_spots_p05": 1175,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.15434,
+            "D2:Storage_Endo(24)": 0.21992,
+            "D0:Mixed": 0.26107,
+            "D1:Storage_Endo(16)": 0.33043,
+            "D5:Storage_Endo(12)": 0.78052,
+            "D6:Aleurone_LTP(8)": 0.98103,
+            "D4:Aleurone_LTP(9)": 0.98621,
+            "D7:Storage_Endo(17)": 0.99043
+          }
+        },
+        "UK_Hd": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.51399,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.004,
+          "spot_p_min": 0.00029,
+          "n_spots_p05": 599,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.51399,
+            "D6:Aleurone_LTP(8)": 0.53612,
+            "D4:Aleurone_LTP(9)": 0.5856,
+            "D0:Mixed": 0.59303,
+            "D2:Storage_Endo(24)": 0.79143,
+            "D1:Storage_Endo(16)": 0.84576,
+            "D5:Storage_Endo(12)": 0.95784,
+            "D7:Storage_Endo(17)": 0.97473
+          }
+        },
+        "UK_YR_Seedling": {
+          "category": "neg_ctrl",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.21539,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.154,
+          "spot_p_min": 0.0004848,
+          "n_spots_p05": 938,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.21539,
+            "D1:Storage_Endo(16)": 0.22607,
+            "D3:Storage_Endo(4)": 0.50512,
+            "D6:Aleurone_LTP(8)": 0.9427,
+            "D5:Storage_Endo(12)": 0.95566,
+            "D7:Storage_Endo(17)": 0.96598,
+            "D4:Aleurone_LTP(9)": 0.98826,
+            "D0:Mixed": 0.98964
+          }
+        },
+        "UK_GLng": {
+          "category": "grain",
+          "top_domain": "D7:Storage_Endo(17)",
+          "min_p_cauchy": 0.9843,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.047,
+          "spot_p_min": 0.01347,
+          "n_spots_p05": 32,
+          "all_domains": {
+            "D7:Storage_Endo(17)": 0.9843,
+            "D3:Storage_Endo(4)": 0.99436,
+            "D0:Mixed": 0.9944,
+            "D4:Aleurone_LTP(9)": 0.99494,
+            "D2:Storage_Endo(24)": 0.99504,
+            "D1:Storage_Endo(16)": 0.99642,
+            "D6:Aleurone_LTP(8)": 0.99905,
+            "D5:Storage_Endo(12)": 0.99967
+          }
+        },
+        "UK_GWid": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.60741,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.229,
+          "spot_p_min": 0.002289,
+          "n_spots_p05": 224,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.60741,
+            "D4:Aleurone_LTP(9)": 0.64221,
+            "D0:Mixed": 0.87185,
+            "D3:Storage_Endo(4)": 0.91519,
+            "D7:Storage_Endo(17)": 0.9507,
+            "D1:Storage_Endo(16)": 0.98227,
+            "D5:Storage_Endo(12)": 0.9945,
+            "D2:Storage_Endo(24)": 0.99677
+          }
+        },
+        "UK_GW": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.96458,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.879,
+          "spot_p_min": 0.005727,
+          "n_spots_p05": 23,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.96458,
+            "D4:Aleurone_LTP(9)": 0.98262,
+            "D7:Storage_Endo(17)": 0.99075,
+            "D3:Storage_Endo(4)": 0.99153,
+            "D0:Mixed": 0.99439,
+            "D1:Storage_Endo(16)": 0.99774,
+            "D5:Storage_Endo(12)": 0.99879,
+            "D2:Storage_Endo(24)": 0.9996
+          }
+        },
+        "UK_Gprot": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.91868,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.512,
+          "spot_p_min": 0.01071,
+          "n_spots_p05": 45,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.91868,
+            "D6:Aleurone_LTP(8)": 0.9468,
+            "D3:Storage_Endo(4)": 0.97229,
+            "D1:Storage_Endo(16)": 0.97525,
+            "D2:Storage_Endo(24)": 0.97529,
+            "D5:Storage_Endo(12)": 0.97986,
+            "D0:Mixed": 0.98241,
+            "D7:Storage_Endo(17)": 0.99697
+          }
+        },
+        "UK_GStarch": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.90759,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.355,
+          "spot_p_min": 0.002524,
+          "n_spots_p05": 59,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.90759,
+            "D4:Aleurone_LTP(9)": 0.91935,
+            "D3:Storage_Endo(4)": 0.92265,
+            "D7:Storage_Endo(17)": 0.93631,
+            "D0:Mixed": 0.94709,
+            "D1:Storage_Endo(16)": 0.97725,
+            "D2:Storage_Endo(24)": 0.98252,
+            "D5:Storage_Endo(12)": 0.99545
+          }
+        },
+        "UK_GHrd": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.83872,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.503,
+          "spot_p_min": 0.0002347,
+          "n_spots_p05": 136,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.83872,
+            "D6:Aleurone_LTP(8)": 0.84655,
+            "D5:Storage_Endo(12)": 0.91452,
+            "D3:Storage_Endo(4)": 0.93286,
+            "D1:Storage_Endo(16)": 0.9366,
+            "D0:Mixed": 0.95782,
+            "D2:Storage_Endo(24)": 0.97473,
+            "D7:Storage_Endo(17)": 0.99569
+          }
+        },
+        "CN_GLng": {
+          "category": "grain",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.82403,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.416,
+          "spot_p_min": 0.0004357,
+          "n_spots_p05": 272,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.82403,
+            "D7:Storage_Endo(17)": 0.88291,
+            "D2:Storage_Endo(24)": 0.90776,
+            "D6:Aleurone_LTP(8)": 0.94148,
+            "D1:Storage_Endo(16)": 0.94639,
+            "D0:Mixed": 0.95019,
+            "D4:Aleurone_LTP(9)": 0.9804,
+            "D5:Storage_Endo(12)": 0.98139
+          }
+        },
+        "CN_GW": {
+          "category": "grain",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.12982,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.462,
+          "spot_p_min": 0.0004582,
+          "n_spots_p05": 1534,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.12982,
+            "D3:Storage_Endo(4)": 0.15501,
+            "D5:Storage_Endo(12)": 0.16969,
+            "D4:Aleurone_LTP(9)": 0.17358,
+            "D1:Storage_Endo(16)": 0.23432,
+            "D0:Mixed": 0.25824,
+            "D6:Aleurone_LTP(8)": 0.31875,
+            "D7:Storage_Endo(17)": 0.33402
+          }
+        }
+      }
+    },
+    "loco_1mb_chi500": {
+      "seconds": 25.1,
+      "neg_ctrl_bonf_fp": "0/4",
+      "neg_ctrl_nom_fp": "0/4",
+      "grain_bonf_hits": "0/8",
+      "grain_nom_hits": "0/8",
+      "traits": {
+        "UK_Awns": {
+          "category": "neg_ctrl",
+          "top_domain": "D0:Mixed",
+          "min_p_cauchy": 0.99168,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.268,
+          "spot_p_min": 0.01751,
+          "n_spots_p05": 19,
+          "all_domains": {
+            "D0:Mixed": 0.99168,
+            "D3:Storage_Endo(4)": 0.99653,
+            "D2:Storage_Endo(24)": 0.99706,
+            "D5:Storage_Endo(12)": 0.9971,
+            "D7:Storage_Endo(17)": 0.99875,
+            "D6:Aleurone_LTP(8)": 0.999,
+            "D4:Aleurone_LTP(9)": 0.99949,
+            "D1:Storage_Endo(16)": 0.99986
+          }
+        },
+        "UK_PH": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.15433,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.211,
+          "spot_p_min": 0.0003461,
+          "n_spots_p05": 1173,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.15433,
+            "D2:Storage_Endo(24)": 0.21966,
+            "D0:Mixed": 0.26104,
+            "D1:Storage_Endo(16)": 0.33048,
+            "D5:Storage_Endo(12)": 0.7795,
+            "D6:Aleurone_LTP(8)": 0.981,
+            "D4:Aleurone_LTP(9)": 0.98622,
+            "D7:Storage_Endo(17)": 0.99043
+          }
+        },
+        "UK_Hd": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.52339,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.009,
+          "spot_p_min": 0.0003457,
+          "n_spots_p05": 578,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.52339,
+            "D6:Aleurone_LTP(8)": 0.53921,
+            "D4:Aleurone_LTP(9)": 0.60495,
+            "D0:Mixed": 0.60656,
+            "D2:Storage_Endo(24)": 0.79636,
+            "D1:Storage_Endo(16)": 0.83161,
+            "D5:Storage_Endo(12)": 0.94339,
+            "D7:Storage_Endo(17)": 0.9781
+          }
+        },
+        "UK_YR_Seedling": {
+          "category": "neg_ctrl",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.21724,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.154,
+          "spot_p_min": 0.0004888,
+          "n_spots_p05": 935,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.21724,
+            "D1:Storage_Endo(16)": 0.22531,
+            "D3:Storage_Endo(4)": 0.50611,
+            "D6:Aleurone_LTP(8)": 0.94271,
+            "D5:Storage_Endo(12)": 0.95572,
+            "D7:Storage_Endo(17)": 0.96605,
+            "D4:Aleurone_LTP(9)": 0.9883,
+            "D0:Mixed": 0.98964
+          }
+        },
+        "UK_GLng": {
+          "category": "grain",
+          "top_domain": "D7:Storage_Endo(17)",
+          "min_p_cauchy": 0.98425,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.047,
+          "spot_p_min": 0.01343,
+          "n_spots_p05": 32,
+          "all_domains": {
+            "D7:Storage_Endo(17)": 0.98425,
+            "D3:Storage_Endo(4)": 0.99438,
+            "D0:Mixed": 0.9944,
+            "D4:Aleurone_LTP(9)": 0.99494,
+            "D2:Storage_Endo(24)": 0.99505,
+            "D1:Storage_Endo(16)": 0.99643,
+            "D6:Aleurone_LTP(8)": 0.99904,
+            "D5:Storage_Endo(12)": 0.99967
+          }
+        },
+        "UK_GWid": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.60744,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.229,
+          "spot_p_min": 0.002289,
+          "n_spots_p05": 225,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.60744,
+            "D4:Aleurone_LTP(9)": 0.64186,
+            "D0:Mixed": 0.87183,
+            "D3:Storage_Endo(4)": 0.91539,
+            "D7:Storage_Endo(17)": 0.95068,
+            "D1:Storage_Endo(16)": 0.98224,
+            "D5:Storage_Endo(12)": 0.99452,
+            "D2:Storage_Endo(24)": 0.99677
+          }
+        },
+        "UK_GW": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.96465,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.879,
+          "spot_p_min": 0.005715,
+          "n_spots_p05": 23,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.96465,
+            "D4:Aleurone_LTP(9)": 0.98257,
+            "D7:Storage_Endo(17)": 0.9907,
+            "D3:Storage_Endo(4)": 0.99149,
+            "D0:Mixed": 0.9944,
+            "D1:Storage_Endo(16)": 0.99775,
+            "D5:Storage_Endo(12)": 0.99879,
+            "D2:Storage_Endo(24)": 0.99962
+          }
+        },
+        "UK_Gprot": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.91875,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.512,
+          "spot_p_min": 0.01067,
+          "n_spots_p05": 45,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.91875,
+            "D6:Aleurone_LTP(8)": 0.94684,
+            "D3:Storage_Endo(4)": 0.9724,
+            "D2:Storage_Endo(24)": 0.97527,
+            "D1:Storage_Endo(16)": 0.97532,
+            "D5:Storage_Endo(12)": 0.9799,
+            "D0:Mixed": 0.98226,
+            "D7:Storage_Endo(17)": 0.99693
+          }
+        },
+        "UK_GStarch": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.90769,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.355,
+          "spot_p_min": 0.002524,
+          "n_spots_p05": 59,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.90769,
+            "D4:Aleurone_LTP(9)": 0.9193,
+            "D3:Storage_Endo(4)": 0.92269,
+            "D7:Storage_Endo(17)": 0.93608,
+            "D0:Mixed": 0.9472,
+            "D1:Storage_Endo(16)": 0.9773,
+            "D2:Storage_Endo(24)": 0.98252,
+            "D5:Storage_Endo(12)": 0.9954
+          }
+        },
+        "UK_GHrd": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.83875,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.503,
+          "spot_p_min": 0.0002336,
+          "n_spots_p05": 135,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.83875,
+            "D6:Aleurone_LTP(8)": 0.84656,
+            "D5:Storage_Endo(12)": 0.91451,
+            "D3:Storage_Endo(4)": 0.93292,
+            "D1:Storage_Endo(16)": 0.93657,
+            "D0:Mixed": 0.95786,
+            "D2:Storage_Endo(24)": 0.97479,
+            "D7:Storage_Endo(17)": 0.99575
+          }
+        },
+        "CN_GLng": {
+          "category": "grain",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.82405,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.416,
+          "spot_p_min": 0.0004323,
+          "n_spots_p05": 269,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.82405,
+            "D7:Storage_Endo(17)": 0.88309,
+            "D2:Storage_Endo(24)": 0.90852,
+            "D6:Aleurone_LTP(8)": 0.94154,
+            "D1:Storage_Endo(16)": 0.94637,
+            "D0:Mixed": 0.95013,
+            "D4:Aleurone_LTP(9)": 0.98054,
+            "D5:Storage_Endo(12)": 0.9814
+          }
+        },
+        "CN_GW": {
+          "category": "grain",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.12982,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.462,
+          "spot_p_min": 0.0004574,
+          "n_spots_p05": 1531,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.12982,
+            "D3:Storage_Endo(4)": 0.15499,
+            "D5:Storage_Endo(12)": 0.1697,
+            "D4:Aleurone_LTP(9)": 0.17356,
+            "D1:Storage_Endo(16)": 0.23431,
+            "D0:Mixed": 0.25823,
+            "D6:Aleurone_LTP(8)": 0.3187,
+            "D7:Storage_Endo(17)": 0.3339
+          }
+        }
+      }
+    },
+    "loco_5mb_chi80": {
+      "seconds": 24.3,
+      "neg_ctrl_bonf_fp": "0/4",
+      "neg_ctrl_nom_fp": "0/4",
+      "grain_bonf_hits": "0/8",
+      "grain_nom_hits": "0/8",
+      "traits": {
+        "UK_Awns": {
+          "category": "neg_ctrl",
+          "top_domain": "D0:Mixed",
+          "min_p_cauchy": 0.96955,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.968,
+          "spot_p_min": 0.009916,
+          "n_spots_p05": 51,
+          "all_domains": {
+            "D0:Mixed": 0.96955,
+            "D5:Storage_Endo(12)": 0.97732,
+            "D6:Aleurone_LTP(8)": 0.99093,
+            "D2:Storage_Endo(24)": 0.99542,
+            "D3:Storage_Endo(4)": 0.99813,
+            "D7:Storage_Endo(17)": 0.99838,
+            "D1:Storage_Endo(16)": 0.99862,
+            "D4:Aleurone_LTP(9)": 0.99939
+          }
+        },
+        "UK_PH": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.13527,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.271,
+          "spot_p_min": 0.0003374,
+          "n_spots_p05": 1332,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.13527,
+            "D2:Storage_Endo(24)": 0.17174,
+            "D1:Storage_Endo(16)": 0.23923,
+            "D0:Mixed": 0.24478,
+            "D5:Storage_Endo(12)": 0.77612,
+            "D6:Aleurone_LTP(8)": 0.94864,
+            "D7:Storage_Endo(17)": 0.96651,
+            "D4:Aleurone_LTP(9)": 0.97313
+          }
+        },
+        "UK_Hd": {
+          "category": "neg_ctrl",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.55482,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.164,
+          "spot_p_min": 7.115e-05,
+          "n_spots_p05": 457,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.55482,
+            "D6:Aleurone_LTP(8)": 0.67355,
+            "D3:Storage_Endo(4)": 0.83547,
+            "D0:Mixed": 0.85618,
+            "D2:Storage_Endo(24)": 0.86185,
+            "D1:Storage_Endo(16)": 0.86957,
+            "D5:Storage_Endo(12)": 0.91965,
+            "D7:Storage_Endo(17)": 0.96486
+          }
+        },
+        "UK_YR_Seedling": {
+          "category": "neg_ctrl",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.17638,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.139,
+          "spot_p_min": 0.000331,
+          "n_spots_p05": 1199,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.17638,
+            "D1:Storage_Endo(16)": 0.18079,
+            "D3:Storage_Endo(4)": 0.5679,
+            "D7:Storage_Endo(17)": 0.58424,
+            "D5:Storage_Endo(12)": 0.82928,
+            "D4:Aleurone_LTP(9)": 0.90447,
+            "D6:Aleurone_LTP(8)": 0.91193,
+            "D0:Mixed": 0.98053
+          }
+        },
+        "UK_GLng": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.98712,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.199,
+          "spot_p_min": 0.009696,
+          "n_spots_p05": 34,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.98712,
+            "D7:Storage_Endo(17)": 0.99142,
+            "D6:Aleurone_LTP(8)": 0.99701,
+            "D2:Storage_Endo(24)": 0.99725,
+            "D0:Mixed": 0.99793,
+            "D1:Storage_Endo(16)": 0.99909,
+            "D3:Storage_Endo(4)": 0.99953,
+            "D5:Storage_Endo(12)": 0.99961
+          }
+        },
+        "UK_GWid": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.55674,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.335,
+          "spot_p_min": 0.004057,
+          "n_spots_p05": 159,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.55674,
+            "D6:Aleurone_LTP(8)": 0.62371,
+            "D7:Storage_Endo(17)": 0.94682,
+            "D0:Mixed": 0.95237,
+            "D3:Storage_Endo(4)": 0.95605,
+            "D1:Storage_Endo(16)": 0.96148,
+            "D5:Storage_Endo(12)": 0.98581,
+            "D2:Storage_Endo(24)": 0.99329
+          }
+        },
+        "UK_GW": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.97052,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.073,
+          "spot_p_min": 0.02028,
+          "n_spots_p05": 20,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.97052,
+            "D4:Aleurone_LTP(9)": 0.97826,
+            "D7:Storage_Endo(17)": 0.99066,
+            "D2:Storage_Endo(24)": 0.99586,
+            "D3:Storage_Endo(4)": 0.99686,
+            "D5:Storage_Endo(12)": 0.99718,
+            "D1:Storage_Endo(16)": 0.9985,
+            "D0:Mixed": 0.99938
+          }
+        },
+        "UK_Gprot": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.77728,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.317,
+          "spot_p_min": 0.001637,
+          "n_spots_p05": 108,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.77728,
+            "D4:Aleurone_LTP(9)": 0.84157,
+            "D3:Storage_Endo(4)": 0.87385,
+            "D1:Storage_Endo(16)": 0.90479,
+            "D0:Mixed": 0.92436,
+            "D2:Storage_Endo(24)": 0.94663,
+            "D5:Storage_Endo(12)": 0.97753,
+            "D7:Storage_Endo(17)": 0.98415
+          }
+        },
+        "UK_GStarch": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.40065,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.008,
+          "spot_p_min": 0.0004867,
+          "n_spots_p05": 277,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.40065,
+            "D6:Aleurone_LTP(8)": 0.44214,
+            "D3:Storage_Endo(4)": 0.56145,
+            "D0:Mixed": 0.71873,
+            "D2:Storage_Endo(24)": 0.89157,
+            "D1:Storage_Endo(16)": 0.89194,
+            "D7:Storage_Endo(17)": 0.92952,
+            "D5:Storage_Endo(12)": 0.96589
+          }
+        },
+        "UK_GHrd": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.85737,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.545,
+          "spot_p_min": 0.0006817,
+          "n_spots_p05": 156,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.85737,
+            "D4:Aleurone_LTP(9)": 0.9022,
+            "D5:Storage_Endo(12)": 0.91106,
+            "D1:Storage_Endo(16)": 0.92777,
+            "D3:Storage_Endo(4)": 0.93518,
+            "D0:Mixed": 0.97453,
+            "D2:Storage_Endo(24)": 0.98692,
+            "D7:Storage_Endo(17)": 0.99832
+          }
+        },
+        "CN_GLng": {
+          "category": "grain",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.88742,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.428,
+          "spot_p_min": 0.0002675,
+          "n_spots_p05": 255,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.88742,
+            "D2:Storage_Endo(24)": 0.89437,
+            "D7:Storage_Endo(17)": 0.91374,
+            "D4:Aleurone_LTP(9)": 0.92481,
+            "D6:Aleurone_LTP(8)": 0.92849,
+            "D1:Storage_Endo(16)": 0.95418,
+            "D0:Mixed": 0.97859,
+            "D5:Storage_Endo(12)": 0.98378
+          }
+        },
+        "CN_GW": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.12076,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.395,
+          "spot_p_min": 5.072e-05,
+          "n_spots_p05": 1616,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.12076,
+            "D2:Storage_Endo(24)": 0.1297,
+            "D5:Storage_Endo(12)": 0.15487,
+            "D3:Storage_Endo(4)": 0.20342,
+            "D1:Storage_Endo(16)": 0.20938,
+            "D6:Aleurone_LTP(8)": 0.29012,
+            "D7:Storage_Endo(17)": 0.36199,
+            "D0:Mixed": 0.39563
+          }
+        }
+      }
+    },
+    "loco_5mb_chi500": {
+      "seconds": 23.5,
+      "neg_ctrl_bonf_fp": "0/4",
+      "neg_ctrl_nom_fp": "0/4",
+      "grain_bonf_hits": "0/8",
+      "grain_nom_hits": "0/8",
+      "traits": {
+        "UK_Awns": {
+          "category": "neg_ctrl",
+          "top_domain": "D0:Mixed",
+          "min_p_cauchy": 0.96549,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.964,
+          "spot_p_min": 0.01039,
+          "n_spots_p05": 54,
+          "all_domains": {
+            "D0:Mixed": 0.96549,
+            "D5:Storage_Endo(12)": 0.97535,
+            "D6:Aleurone_LTP(8)": 0.99027,
+            "D2:Storage_Endo(24)": 0.99466,
+            "D3:Storage_Endo(4)": 0.9981,
+            "D7:Storage_Endo(17)": 0.99861,
+            "D1:Storage_Endo(16)": 0.99874,
+            "D4:Aleurone_LTP(9)": 0.99907
+          }
+        },
+        "UK_PH": {
+          "category": "neg_ctrl",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.13527,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.271,
+          "spot_p_min": 0.0003374,
+          "n_spots_p05": 1332,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.13527,
+            "D2:Storage_Endo(24)": 0.17175,
+            "D1:Storage_Endo(16)": 0.23923,
+            "D0:Mixed": 0.24478,
+            "D5:Storage_Endo(12)": 0.77618,
+            "D6:Aleurone_LTP(8)": 0.94863,
+            "D7:Storage_Endo(17)": 0.96651,
+            "D4:Aleurone_LTP(9)": 0.97313
+          }
+        },
+        "UK_Hd": {
+          "category": "neg_ctrl",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.57376,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.175,
+          "spot_p_min": 7.929e-05,
+          "n_spots_p05": 447,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.57376,
+            "D6:Aleurone_LTP(8)": 0.6809,
+            "D3:Storage_Endo(4)": 0.84565,
+            "D0:Mixed": 0.86354,
+            "D2:Storage_Endo(24)": 0.86791,
+            "D1:Storage_Endo(16)": 0.87821,
+            "D5:Storage_Endo(12)": 0.91783,
+            "D7:Storage_Endo(17)": 0.96407
+          }
+        },
+        "UK_YR_Seedling": {
+          "category": "neg_ctrl",
+          "top_domain": "D2:Storage_Endo(24)",
+          "min_p_cauchy": 0.17638,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.14,
+          "spot_p_min": 0.000331,
+          "n_spots_p05": 1199,
+          "all_domains": {
+            "D2:Storage_Endo(24)": 0.17638,
+            "D1:Storage_Endo(16)": 0.1808,
+            "D3:Storage_Endo(4)": 0.5679,
+            "D7:Storage_Endo(17)": 0.58511,
+            "D5:Storage_Endo(12)": 0.82927,
+            "D4:Aleurone_LTP(9)": 0.90447,
+            "D6:Aleurone_LTP(8)": 0.91194,
+            "D0:Mixed": 0.98053
+          }
+        },
+        "UK_GLng": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.98713,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.198,
+          "spot_p_min": 0.009696,
+          "n_spots_p05": 34,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.98713,
+            "D7:Storage_Endo(17)": 0.99142,
+            "D6:Aleurone_LTP(8)": 0.99701,
+            "D2:Storage_Endo(24)": 0.99725,
+            "D0:Mixed": 0.99793,
+            "D1:Storage_Endo(16)": 0.99909,
+            "D3:Storage_Endo(4)": 0.99953,
+            "D5:Storage_Endo(12)": 0.99961
+          }
+        },
+        "UK_GWid": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.55674,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.335,
+          "spot_p_min": 0.004057,
+          "n_spots_p05": 159,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.55674,
+            "D6:Aleurone_LTP(8)": 0.62372,
+            "D7:Storage_Endo(17)": 0.94682,
+            "D0:Mixed": 0.95237,
+            "D3:Storage_Endo(4)": 0.95605,
+            "D1:Storage_Endo(16)": 0.96147,
+            "D5:Storage_Endo(12)": 0.98581,
+            "D2:Storage_Endo(24)": 0.99329
+          }
+        },
+        "UK_GW": {
+          "category": "grain",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.97053,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -1.073,
+          "spot_p_min": 0.02026,
+          "n_spots_p05": 20,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.97053,
+            "D4:Aleurone_LTP(9)": 0.97826,
+            "D7:Storage_Endo(17)": 0.99066,
+            "D2:Storage_Endo(24)": 0.99586,
+            "D3:Storage_Endo(4)": 0.99686,
+            "D5:Storage_Endo(12)": 0.99718,
+            "D1:Storage_Endo(16)": 0.9985,
+            "D0:Mixed": 0.99938
+          }
+        },
+        "UK_Gprot": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.77728,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.317,
+          "spot_p_min": 0.001637,
+          "n_spots_p05": 108,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.77728,
+            "D4:Aleurone_LTP(9)": 0.84157,
+            "D3:Storage_Endo(4)": 0.87385,
+            "D1:Storage_Endo(16)": 0.90479,
+            "D0:Mixed": 0.92436,
+            "D2:Storage_Endo(24)": 0.94663,
+            "D5:Storage_Endo(12)": 0.97753,
+            "D7:Storage_Endo(17)": 0.98415
+          }
+        },
+        "UK_GStarch": {
+          "category": "grain_comp",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.40066,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.008,
+          "spot_p_min": 0.0004867,
+          "n_spots_p05": 277,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.40066,
+            "D6:Aleurone_LTP(8)": 0.44215,
+            "D3:Storage_Endo(4)": 0.56146,
+            "D0:Mixed": 0.71875,
+            "D2:Storage_Endo(24)": 0.89156,
+            "D1:Storage_Endo(16)": 0.89194,
+            "D7:Storage_Endo(17)": 0.92951,
+            "D5:Storage_Endo(12)": 0.96594
+          }
+        },
+        "UK_GHrd": {
+          "category": "grain_comp",
+          "top_domain": "D6:Aleurone_LTP(8)",
+          "min_p_cauchy": 0.85736,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.545,
+          "spot_p_min": 0.0006817,
+          "n_spots_p05": 156,
+          "all_domains": {
+            "D6:Aleurone_LTP(8)": 0.85736,
+            "D4:Aleurone_LTP(9)": 0.90222,
+            "D5:Storage_Endo(12)": 0.91104,
+            "D1:Storage_Endo(16)": 0.92777,
+            "D3:Storage_Endo(4)": 0.93518,
+            "D0:Mixed": 0.97452,
+            "D2:Storage_Endo(24)": 0.98692,
+            "D7:Storage_Endo(17)": 0.99832
+          }
+        },
+        "CN_GLng": {
+          "category": "grain",
+          "top_domain": "D3:Storage_Endo(4)",
+          "min_p_cauchy": 0.88742,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": -0.428,
+          "spot_p_min": 0.0002675,
+          "n_spots_p05": 255,
+          "all_domains": {
+            "D3:Storage_Endo(4)": 0.88742,
+            "D2:Storage_Endo(24)": 0.89437,
+            "D7:Storage_Endo(17)": 0.91374,
+            "D4:Aleurone_LTP(9)": 0.92481,
+            "D6:Aleurone_LTP(8)": 0.9285,
+            "D1:Storage_Endo(16)": 0.95418,
+            "D0:Mixed": 0.97859,
+            "D5:Storage_Endo(12)": 0.98378
+          }
+        },
+        "CN_GW": {
+          "category": "grain",
+          "top_domain": "D4:Aleurone_LTP(9)",
+          "min_p_cauchy": 0.12076,
+          "n_bonf": 0,
+          "n_nom": 0,
+          "spot_z_med": 0.395,
+          "spot_p_min": 5.072e-05,
+          "n_spots_p05": 1616,
+          "all_domains": {
+            "D4:Aleurone_LTP(9)": 0.12076,
+            "D2:Storage_Endo(24)": 0.1297,
+            "D5:Storage_Endo(12)": 0.15487,
+            "D3:Storage_Endo(4)": 0.20342,
+            "D1:Storage_Endo(16)": 0.20938,
+            "D6:Aleurone_LTP(8)": 0.29012,
+            "D7:Storage_Endo(17)": 0.36199,
+            "D0:Mixed": 0.39482
+          }
+        }
+      }
+    }
+  }
+}

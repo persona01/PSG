@@ -1,0 +1,554 @@
+*******************************************************************
+* Genome-wide Complex Trait Analysis (GCTA)
+* version v1.95.4 Linux
+* Built at Oct 13 2026 11:15:53, by GCC 8.4
+* (C) 2010-present, Yang Lab, Westlake University
+* Please report bugs to Jian Yang <jian.yang@westlake.edu.cn>
+*******************************************************************
+Analysis started at 13:20:00 CST on Sat Dec 19 2026.
+Hostname: GPU5090
+
+Accepted options:
+--bfile /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m
+--mlma-loco 
+--autosome-num 21
+--pheno /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.phen
+--qcovar /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.qcovar
+--thread-num 8
+--out /mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap_fair/mlma_loco/loco_UK_Awns
+
+Note: the program will be running on 8 threads.
+
+Reading PLINK FAM file from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.fam].
+1051 individuals to be included from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.fam].
+Reading PLINK BIM file from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.bim].
+1050000 SNPs to be included from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.bim].
+Reading PLINK BED file from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.bed] in SNP-major format ...
+Genotype data for 1051 individuals and 1050000 SNPs to be included from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/plink/watseq_1m.bed].
+Reading phenotypes from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.phen].
+Non-missing phenotypes of 821 individuals are included from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.phen].
+Reading quantitative covariate(s) from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.qcovar].
+10 quantitative covariate(s) of 821 individuals are included from [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap/gcta/phenos/UK_Awns.qcovar].
+821 individuals are in common in these files.
+
+Calculating allele frequencies ...
+
+Calculating the genetic relationship matrix for each of the 21 chromosomes ... 
+Chr 1:
+50000 SNPs on chromosome 1 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 2:
+50000 SNPs on chromosome 2 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 3:
+50000 SNPs on chromosome 3 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 4:
+50000 SNPs on chromosome 4 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 5:
+50000 SNPs on chromosome 5 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 6:
+50000 SNPs on chromosome 6 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 7:
+50000 SNPs on chromosome 7 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 8:
+50000 SNPs on chromosome 8 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 9:
+50000 SNPs on chromosome 9 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 10:
+50000 SNPs on chromosome 10 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 11:
+50000 SNPs on chromosome 11 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 12:
+50000 SNPs on chromosome 12 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 13:
+50000 SNPs on chromosome 13 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 14:
+50000 SNPs on chromosome 14 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 15:
+50000 SNPs on chromosome 15 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 16:
+50000 SNPs on chromosome 16 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 17:
+50000 SNPs on chromosome 17 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 18:
+50000 SNPs on chromosome 18 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 19:
+50000 SNPs on chromosome 19 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 20:
+50000 SNPs on chromosome 20 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+Chr 21:
+50000 SNPs on chromosome 21 are included in the analysis.
+Recoding genotypes (individual major mode) ...
+
+Calculating the genetic relationship matrix (GRM) ... 
+10 quantitative variable(s) included as covariate(s).
+
+Performing MLM association analyses (leave-one-chromosome-out) ...
+
+-----------------------------------
+#Chr 1:
+50000 SNPs on chromosome 1 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Calculating prior values of variance components by EM-REML ...
+Updated prior values: 0.0860543 0.0717111
+logL: 417.299
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	500.06	0.10334	0.00364	
+2	570.09	0.09638	0.00497	
+3	581.46	0.09159	0.00625	
+4	588.27	0.08816	0.00745	
+5	592.25	0.08566	0.00851	
+6	594.50	0.08383	0.00940	
+7	595.71	0.08252	0.01011	
+8	596.35	0.08159	0.01065	
+9	596.66	0.07953	0.01191	
+10	596.95	0.07954	0.01198	
+11	596.96	0.07954	0.01198	
+12	596.96	0.07954	0.01198	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 2:
+50000 SNPs on chromosome 2 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.07954 0.01198
+logL: 597.38489
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	597.41	0.08032	0.01174	
+2	597.42	0.08100	0.01154	
+3	597.43	0.08098	0.01155	
+4	597.43	0.08098	0.01155	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 3:
+50000 SNPs on chromosome 3 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08098 0.01155
+logL: 601.38689
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	601.40	0.08048	0.01151	
+2	601.40	0.08004	0.01148	
+3	601.41	0.08004	0.01148	
+4	601.41	0.08004	0.01148	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 4:
+50000 SNPs on chromosome 4 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08004 0.01148
+logL: 596.02861
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	596.05	0.07986	0.01173	
+2	596.06	0.07970	0.01196	
+3	596.06	0.07971	0.01195	
+4	596.06	0.07971	0.01195	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 5:
+50000 SNPs on chromosome 5 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.07971 0.01195
+logL: 600.28559
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	600.30	0.08003	0.01174	
+2	600.30	0.08030	0.01155	
+3	600.31	0.08029	0.01156	
+4	600.31	0.08029	0.01156	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 6:
+50000 SNPs on chromosome 6 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08029 0.01156
+logL: 598.62495
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	598.63	0.08059	0.01154	
+2	598.63	0.08086	0.01153	
+3	598.63	0.08086	0.01153	
+4	598.63	0.08086	0.01153	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 7:
+50000 SNPs on chromosome 7 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08086 0.01153
+logL: 603.36056
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	603.38	0.08063	0.01132	
+2	603.39	0.08042	0.01115	
+3	603.40	0.08041	0.01116	
+4	603.40	0.08041	0.01116	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 8:
+50000 SNPs on chromosome 8 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08041 0.01116
+logL: 597.91635
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	597.93	0.08060	0.01135	
+2	597.94	0.08077	0.01151	
+3	597.95	0.08078	0.01151	
+4	597.95	0.08078	0.01151	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 9:
+50000 SNPs on chromosome 9 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08078 0.01151
+logL: 600.46183
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	600.46	0.08073	0.01148	
+2	600.46	0.08068	0.01146	
+3	600.46	0.08068	0.01146	
+4	600.46	0.08068	0.01146	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 10:
+50000 SNPs on chromosome 10 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08068 0.01146
+logL: 600.89885
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	600.91	0.08014	0.01142	
+2	600.92	0.07967	0.01137	
+3	600.93	0.07968	0.01137	
+4	600.93	0.07968	0.01137	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 11:
+50000 SNPs on chromosome 11 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.07968 0.01137
+logL: 602.95056
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	602.95	0.07966	0.01133	
+2	602.95	0.07964	0.01129	
+3	602.95	0.07964	0.01129	
+4	602.95	0.07964	0.01129	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 12:
+50000 SNPs on chromosome 12 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.07964 0.01129
+logL: 598.87051
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	598.90	0.08023	0.01140	
+2	598.91	0.08076	0.01150	
+3	598.92	0.08076	0.01151	
+4	598.92	0.08076	0.01151	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 13:
+50000 SNPs on chromosome 13 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08076 0.01151
+logL: 594.44430
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	594.46	0.08122	0.01158	
+2	594.46	0.08162	0.01165	
+3	594.47	0.08162	0.01165	
+4	594.47	0.08162	0.01165	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 14:
+50000 SNPs on chromosome 14 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08162 0.01165
+logL: 601.04536
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	601.08	0.08078	0.01158	
+2	601.09	0.08005	0.01152	
+3	601.11	0.08006	0.01152	
+4	601.11	0.08006	0.01152	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 15:
+50000 SNPs on chromosome 15 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08006 0.01152
+logL: 597.02659
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	597.05	0.08070	0.01160	
+2	597.06	0.08127	0.01168	
+3	597.07	0.08127	0.01168	
+4	597.07	0.08127	0.01168	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 16:
+50000 SNPs on chromosome 16 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08127 0.01168
+logL: 596.63029
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	596.64	0.08118	0.01152	
+2	596.64	0.08110	0.01139	
+3	596.65	0.08109	0.01139	
+4	596.65	0.08109	0.01139	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 17:
+50000 SNPs on chromosome 17 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08109 0.01139
+logL: 597.91101
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	597.91	0.08111	0.01139	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 18:
+50000 SNPs on chromosome 18 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08111 0.01139
+logL: 600.72121
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	600.72	0.08078	0.01142	
+2	600.73	0.08049	0.01145	
+3	600.73	0.08049	0.01145	
+4	600.73	0.08049	0.01145	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 19:
+50000 SNPs on chromosome 19 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08049 0.01145
+logL: 600.63990
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	600.64	0.08024	0.01146	
+2	600.64	0.08001	0.01146	
+3	600.64	0.08001	0.01146	
+4	600.64	0.08001	0.01146	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 20:
+50000 SNPs on chromosome 20 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08001 0.01146
+logL: 599.95499
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	599.96	0.08021	0.01142	
+2	599.96	0.08038	0.01138	
+3	599.96	0.08037	0.01138	
+4	599.96	0.08037	0.01138	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+-----------------------------------
+#Chr 21:
+50000 SNPs on chromosome 21 are included in the analysis.
+
+Performing  REML analysis ... (Note: may take hours depending on sample size).
+821 observations, 11 fixed effect(s), and 2 variance component(s)(including residual variance).
+Prior values of variance components: 0.08037 0.01138
+logL: 599.24948
+Running AI-REML algorithm ...
+Iter.	logL	V(G)	V(e)	
+1	599.26	0.08083	0.01139	
+2	599.26	0.08123	0.01141	
+3	599.27	0.08123	0.01141	
+4	599.27	0.08123	0.01141	
+Log-likelihood ratio converged.
+
+Running association tests for 50000 SNPs ...
+-----------------------------------
+
+Saving the results of the mixed linear model association analyses of 1050000 SNPs to [/mnt/tank/caoxiaohan/Project1/results/gate2_wheat_gsmap_fair/mlma_loco/loco_UK_Awns.loco.mlma] ...
+
+Analysis finished at 13:43:58 CST on Sat Dec 19 2026
+Overall computational time: 23 minutes 58 sec.

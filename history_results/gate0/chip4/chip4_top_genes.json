@@ -1,0 +1,1466 @@
+{
+ "0": [
+  {
+   "LOC": "LOC123113644",
+   "v1.1": "TraesCS5B02G434100",
+   "weight": 0.004343451000750065,
+   "desc": "cupincin"
+  },
+  {
+   "LOC": "LOC123123158",
+   "v1.1": "TraesCS5D02G440000",
+   "weight": 0.004304532893002033,
+   "desc": "cupincin"
+  },
+  {
+   "LOC": "LOC123105370",
+   "v1.1": "TraesCS5A02G432100",
+   "weight": 0.00415642186999321,
+   "desc": "cupincin"
+  },
+  {
+   "LOC": "LOC123104604",
+   "v1.1": "TraesCS5A02G329000",
+   "weight": 0.004086215514689684,
+   "desc": "defensin-like protein 2"
+  },
+  {
+   "LOC": "LOC123072695",
+   "v1.1": "TraesCS3B02G578000",
+   "weight": 0.003993382677435875,
+   "desc": "cationic peroxidase SPC4"
+  },
+  {
+   "LOC": "LOC123125277",
+   "v1.1": "TraesCS5D02G334900",
+   "weight": 0.003946859855204821,
+   "desc": "defensin-like protein 2"
+  },
+  {
+   "LOC": "LOC123151479",
+   "v1.1": "TraesCS7A02G131287",
+   "weight": 0.003945366013795137,
+   "desc": "36.4 kDa proline-rich protein"
+  },
+  {
+   "LOC": "LOC123095639",
+   "v1.1": "TraesCS4D02G016100",
+   "weight": 0.0037114375736564398,
+   "desc": "63 kDa globulin-like protein"
+  },
+  {
+   "LOC": "LOC123112873",
+   "v1.1": "TraesCS5B02G329100",
+   "weight": 0.0037065453361719847,
+   "desc": "defensin-like protein 1"
+  },
+  {
+   "LOC": "LOC123167803",
+   "v1.1": "TraesCS7D02G130605",
+   "weight": 0.0036920616403222084,
+   "desc": "36.4 kDa proline-rich protein"
+  },
+  {
+   "LOC": "LOC123156397",
+   "v1.1": "TraesCS7B02G031800",
+   "weight": 0.003628514474257827,
+   "desc": "36.4 kDa proline-rich protein"
+  },
+  {
+   "LOC": "LOC123090601",
+   "v1.1": "TraesCS4B02G017600",
+   "weight": 0.0035897090565413237,
+   "desc": "63 kDa globulin-like protein"
+  },
+  {
+   "LOC": "LOC123179824",
+   "v1.1": "TraesCS1D02G012000",
+   "weight": 0.0035487853456288576,
+   "desc": "defensin Tm-AMP-D1.2"
+  },
+  {
+   "LOC": "LOC123112874",
+   "v1.1": "",
+   "weight": 0.003547928063198924,
+   "desc": "uncharacterized LOC123112874"
+  },
+  {
+   "LOC": "LOC123114246",
+   "v1.1": "TraesCS5B02G527100",
+   "weight": 0.003547272179275751,
+   "desc": "LRR receptor-like serine/threonine-protein kinase FLS2"
+  },
+  {
+   "LOC": "LOC123075844",
+   "v1.1": "TraesCS3D02G517000",
+   "weight": 0.0035161138512194157,
+   "desc": "cationic peroxidase SPC4"
+  },
+  {
+   "LOC": "LOC123068628",
+   "v1.1": "",
+   "weight": 0.003444639267399907,
+   "desc": "metallothionein-like protein type 2"
+  },
+  {
+   "LOC": "LOC123042090",
+   "v1.1": "",
+   "weight": 0.0033666205126792192,
+   "desc": "uncharacterized LOC123042090"
+  },
+  {
+   "LOC": "LOC123104584",
+   "v1.1": "TraesCS1B02G042200",
+   "weight": 0.0033275922760367393,
+   "desc": "metallothionein-like protein 2C"
+  },
+  {
+   "LOC": "LOC123095638",
+   "v1.1": "TraesCS4D02G016000",
+   "weight": 0.003288618288934231,
+   "desc": "63 kDa globulin-like protein"
+  }
+ ],
+ "1": [
+  {
+   "LOC": "LOC123131796",
+   "v1.1": "TraesCS6A02G049700",
+   "weight": 0.007411620579659939,
+   "desc": "alpha/beta-gliadin-like"
+  },
+  {
+   "LOC": "LOC123104557",
+   "v1.1": "",
+   "weight": 0.007203041110187769,
+   "desc": "gamma-gliadin-like"
+  },
+  {
+   "LOC": "LOC123143245",
+   "v1.1": "",
+   "weight": 0.007183812092989683,
+   "desc": "alpha/beta-gliadin MM1-like"
+  },
+  {
+   "LOC": "LOC543212",
+   "v1.1": "",
+   "weight": 0.006989947985857725,
+   "desc": "alpha/beta-gliadin A-III-like"
+  },
+  {
+   "LOC": "LOC123135664",
+   "v1.1": "",
+   "weight": 0.006958465091884136,
+   "desc": "alpha/beta-gliadin clone PW1215-like"
+  },
+  {
+   "LOC": "LOC123135667",
+   "v1.1": "TraesCS6B02G065800",
+   "weight": 0.006866819225251675,
+   "desc": "alpha/beta-gliadin clone PW8142"
+  },
+  {
+   "LOC": "LOC123131795",
+   "v1.1": "",
+   "weight": 0.006830924656242132,
+   "desc": "alpha/beta-gliadin A-I-like"
+  },
+  {
+   "LOC": "LOC123143242",
+   "v1.1": "",
+   "weight": 0.00677852239459753,
+   "desc": "alpha/beta-gliadin A-IV-like"
+  },
+  {
+   "LOC": "LOC123131792",
+   "v1.1": "TraesCS6A02G049100",
+   "weight": 0.006771494168788195,
+   "desc": "alpha/beta-gliadin-like"
+  },
+  {
+   "LOC": "LOC123131789",
+   "v1.1": "TraesCS6A02G048900",
+   "weight": 0.006746702827513218,
+   "desc": "alpha/beta-gliadin clone PW1215-like"
+  },
+  {
+   "LOC": "LOC100146095",
+   "v1.1": "TraesCS1D02G067100",
+   "weight": 0.00674413563683629,
+   "desc": "glutelin type-B 1"
+  },
+  {
+   "LOC": "LOC100270653",
+   "v1.1": "",
+   "weight": 0.006724636070430279,
+   "desc": "1,4-alpha-glucan-branching enzyme, chloroplastic/amyloplastic"
+  },
+  {
+   "LOC": "LOC543115",
+   "v1.1": "TraesCS5A02G490200",
+   "weight": 0.006720585748553276,
+   "desc": "calcium-dependent protein kinase 7"
+  },
+  {
+   "LOC": "LOC123179782",
+   "v1.1": "",
+   "weight": 0.006697457283735275,
+   "desc": "gamma-gliadin-like"
+  },
+  {
+   "LOC": "LOC123143241",
+   "v1.1": "",
+   "weight": 0.006665207911282778,
+   "desc": "alpha/beta-gliadin MM1-like"
+  },
+  {
+   "LOC": "LOC123135670",
+   "v1.1": "",
+   "weight": 0.006664573214948177,
+   "desc": "alpha/beta-gliadin A-III-like"
+  },
+  {
+   "LOC": "LOC543210",
+   "v1.1": "",
+   "weight": 0.0066246227361261845,
+   "desc": "alpha/beta-gliadin A-II-like"
+  },
+  {
+   "LOC": "LOC543098",
+   "v1.1": "",
+   "weight": 0.0065134321339428425,
+   "desc": "glutenin, high molecular weight subunit 12-like"
+  },
+  {
+   "LOC": "LOC123131794",
+   "v1.1": "TraesCS6A02G049400",
+   "weight": 0.0065050204284489155,
+   "desc": "alpha/beta-gliadin-like"
+  },
+  {
+   "LOC": "LOC100049021",
+   "v1.1": "TraesCS6A02G049800",
+   "weight": 0.006452860776335001,
+   "desc": "alpha/beta-gliadin-like"
+  }
+ ],
+ "2": [
+  {
+   "LOC": "LOC123066279",
+   "v1.1": "TraesCS3B02G480100",
+   "weight": 0.008857376873493195,
+   "desc": "uncharacterized LOC123066279"
+  },
+  {
+   "LOC": "LOC123088596",
+   "v1.1": "TraesCS1A02G062700",
+   "weight": 0.008599954657256603,
+   "desc": "uncharacterized LOC123088596"
+  },
+  {
+   "LOC": "LOC123075333",
+   "v1.1": "TraesCS3D02G438300",
+   "weight": 0.00834706798195839,
+   "desc": "uncharacterized LOC123075333"
+  },
+  {
+   "LOC": "LOC123059134",
+   "v1.1": "TraesCS3A02G451600",
+   "weight": 0.008262532763183117,
+   "desc": "major pollen allergen Art v 1-like"
+  },
+  {
+   "LOC": "LOC123086971",
+   "v1.1": "TraesCS1B02G080800",
+   "weight": 0.008161421865224838,
+   "desc": "uncharacterized LOC123086971"
+  },
+  {
+   "LOC": "LOC123088769",
+   "v1.1": "TraesCS1A02G062900",
+   "weight": 0.008056030608713627,
+   "desc": "uncharacterized LOC123088769"
+  },
+  {
+   "LOC": "LOC123086999",
+   "v1.1": "TraesCS1B02G081000",
+   "weight": 0.007872221060097218,
+   "desc": "uncharacterized LOC123086999"
+  },
+  {
+   "LOC": "LOC123087008",
+   "v1.1": "TraesCS1B02G081200",
+   "weight": 0.007753339130431414,
+   "desc": "uncharacterized LOC123087008"
+  },
+  {
+   "LOC": "LOC123075408",
+   "v1.1": "TraesCS3D02G447400",
+   "weight": 0.007473177742213011,
+   "desc": "uncharacterized LOC123075408"
+  },
+  {
+   "LOC": "LOC123163836",
+   "v1.1": "TraesCS7D02G447800",
+   "weight": 0.007454527076333761,
+   "desc": "uncharacterized LOC123163836"
+  },
+  {
+   "LOC": "LOC100146094",
+   "v1.1": "TraesCS1B02G081300",
+   "weight": 0.007358534261584282,
+   "desc": "uncharacterized LOC100146094"
+  },
+  {
+   "LOC": "LOC123141330",
+   "v1.1": "TraesCS6D02G138200",
+   "weight": 0.007332423236221075,
+   "desc": "protein SRG1"
+  },
+  {
+   "LOC": "LOC123164866",
+   "v1.1": "TraesCS1D02G063900",
+   "weight": 0.007277174387127161,
+   "desc": "uncharacterized LOC123164866"
+  },
+  {
+   "LOC": "LOC123088428",
+   "v1.1": "TraesCS1A02G062500",
+   "weight": 0.0072405580431222916,
+   "desc": "uncharacterized LOC123088428"
+  },
+  {
+   "LOC": "LOC123059168",
+   "v1.1": "TraesCS3A02G454700",
+   "weight": 0.007232516072690487,
+   "desc": "uncharacterized LOC123059168"
+  },
+  {
+   "LOC": "LOC123072429",
+   "v1.1": "TraesCS3B02G530500",
+   "weight": 0.007213527336716652,
+   "desc": "glucan endo-1,3-beta-glucosidase GIV"
+  },
+  {
+   "LOC": "LOC123088519",
+   "v1.1": "TraesCS1A02G062600",
+   "weight": 0.00714397057890892,
+   "desc": "uncharacterized LOC123088519"
+  },
+  {
+   "LOC": "LOC123125086",
+   "v1.1": "TraesCS5D02G290600",
+   "weight": 0.007047033403068781,
+   "desc": "protein SRG1"
+  },
+  {
+   "LOC": "LOC123164816",
+   "v1.1": "TraesCS1D02G063500",
+   "weight": 0.006795485969632864,
+   "desc": "uncharacterized LOC123164816"
+  },
+  {
+   "LOC": "LOC123075409",
+   "v1.1": "TraesCS3D02G447500",
+   "weight": 0.006745724007487297,
+   "desc": "uncharacterized LOC123075409"
+  }
+ ],
+ "3": [
+  {
+   "LOC": "LOC123133246",
+   "v1.1": "",
+   "weight": 0.01779881864786148,
+   "desc": "glycine-rich cell wall structural protein"
+  },
+  {
+   "LOC": "LOC123140770",
+   "v1.1": "",
+   "weight": 0.016903672367334366,
+   "desc": "glycine-rich cell wall structural protein"
+  },
+  {
+   "LOC": "LOC123140772",
+   "v1.1": "",
+   "weight": 0.016849346458911896,
+   "desc": "glycine-rich cell wall structural protein-like"
+  },
+  {
+   "LOC": "LOC606364",
+   "v1.1": "TraesCS5B02G146000",
+   "weight": 0.01683914288878441,
+   "desc": "non-specific lipid-transfer protein-like"
+  },
+  {
+   "LOC": "LOC542997",
+   "v1.1": "",
+   "weight": 0.01649523340165615,
+   "desc": "xylanase inhibitor protein 1-like"
+  },
+  {
+   "LOC": "LOC123108591",
+   "v1.1": "TraesCS5A02G554300",
+   "weight": 0.015734311193227768,
+   "desc": "non-specific lipid-transfer protein 2P-like"
+  },
+  {
+   "LOC": "LOC123100464",
+   "v1.1": "TraesCS4D02G321200",
+   "weight": 0.015202000737190247,
+   "desc": "defensin Ec-AMP-D2-like"
+  },
+  {
+   "LOC": "LOC123099242",
+   "v1.1": "",
+   "weight": 0.01507010031491518,
+   "desc": "non-specific lipid-transfer protein 2P-like"
+  },
+  {
+   "LOC": "LOC123149767",
+   "v1.1": "TraesCS7A02G548100",
+   "weight": 0.015054672956466675,
+   "desc": "26 kDa endochitinase 2"
+  },
+  {
+   "LOC": "LOC123100798",
+   "v1.1": "",
+   "weight": 0.014772986061871052,
+   "desc": "non-specific lipid-transfer protein 2P-like"
+  },
+  {
+   "LOC": "LOC123089827",
+   "v1.1": "TraesCS4B02G393300",
+   "weight": 0.0143346032127738,
+   "desc": "non-specific lipid-transfer protein 2G"
+  },
+  {
+   "LOC": "LOC123089828",
+   "v1.1": "TraesCS4B02G393400",
+   "weight": 0.012777327559888363,
+   "desc": "non-specific lipid-transfer protein 2P-like"
+  },
+  {
+   "LOC": "LOC123164258",
+   "v1.1": "TraesCS7D02G534700",
+   "weight": 0.011750565841794014,
+   "desc": "basic endochitinase C"
+  },
+  {
+   "LOC": "LOC123117712",
+   "v1.1": "TraesCS5B02G531200",
+   "weight": 0.011731239035725594,
+   "desc": "non-specific lipid-transfer protein 2P-like"
+  },
+  {
+   "LOC": "LOC123041664",
+   "v1.1": "TraesCS2B02G392500",
+   "weight": 0.011599484831094742,
+   "desc": "endogenous alpha-amylase/subtilisin inhibitor"
+  },
+  {
+   "LOC": "LOC123161966",
+   "v1.1": "TraesCS7B02G417700",
+   "weight": 0.011580360122025013,
+   "desc": "alpha-amylase/trypsin inhibitor"
+  },
+  {
+   "LOC": "LOC123140935",
+   "v1.1": "TraesCS6D02G057400",
+   "weight": 0.011467673815786839,
+   "desc": "uncharacterized LOC123140935"
+  },
+  {
+   "LOC": "LOC123135204",
+   "v1.1": "",
+   "weight": 0.011400530114769936,
+   "desc": "antimicrobial peptides"
+  },
+  {
+   "LOC": "LOC123142229",
+   "v1.1": "",
+   "weight": 0.01083895843476057,
+   "desc": "antimicrobial peptides"
+  },
+  {
+   "LOC": "LOC606307",
+   "v1.1": "TraesCS3B02G514800",
+   "weight": 0.009142384864389896,
+   "desc": "chitinase CLP"
+  }
+ ],
+ "4": [
+  {
+   "LOC": "LOC123044079",
+   "v1.1": "TraesCS2B02G178400",
+   "weight": 0.004347768146544695,
+   "desc": "suppressor of disruption of TFIIS"
+  },
+  {
+   "LOC": "LOC123167101",
+   "v1.1": "TraesCS7D02G170200",
+   "weight": 0.0042503210715949535,
+   "desc": "WAT1-related protein At1g44800"
+  },
+  {
+   "LOC": "LOC123187832",
+   "v1.1": "TraesCS2A02G153300",
+   "weight": 0.004229764454066753,
+   "desc": "uncharacterized LOC123187832"
+  },
+  {
+   "LOC": "LOC101290665",
+   "v1.1": "TraesCS3B02G166100",
+   "weight": 0.004058835096657276,
+   "desc": "gibberellin 2-beta-dioxygenase 3"
+  },
+  {
+   "LOC": "LOC123051952",
+   "v1.1": "TraesCS2D02G158600",
+   "weight": 0.003945689648389816,
+   "desc": "suppressor of disruption of TFIIS"
+  },
+  {
+   "LOC": "LOC123160011",
+   "v1.1": "TraesCS7B02G073900",
+   "weight": 0.0038959716912359,
+   "desc": "WAT1-related protein At1g44800"
+  },
+  {
+   "LOC": "LOC123058564",
+   "v1.1": "TraesCS3A02G288600",
+   "weight": 0.0036722798831760883,
+   "desc": "uncharacterized LOC123058564"
+  },
+  {
+   "LOC": "LOC123160408",
+   "v1.1": "TraesCS7B02G160000",
+   "weight": 0.003576232586055994,
+   "desc": "bidirectional sugar transporter SWEET11"
+  },
+  {
+   "LOC": "LOC543402",
+   "v1.1": "TraesCS6A02G253300",
+   "weight": 0.003490930888801813,
+   "desc": "dehydrin COR410-like"
+  },
+  {
+   "LOC": "LOC123121904",
+   "v1.1": "",
+   "weight": 0.003428083611652255,
+   "desc": "predicted GPI-anchored protein 58"
+  },
+  {
+   "LOC": "LOC543250",
+   "v1.1": "TraesCS6B02G273400",
+   "weight": 0.0033777919597923756,
+   "desc": "dehydrin COR410-like"
+  },
+  {
+   "LOC": "LOC123104148",
+   "v1.1": "TraesCS5A02G262500",
+   "weight": 0.003313747700303793,
+   "desc": "induced stolen tip protein TUB8"
+  },
+  {
+   "LOC": "LOC123151074",
+   "v1.1": "",
+   "weight": 0.0032653422094881535,
+   "desc": "skin secretory protein xP2"
+  },
+  {
+   "LOC": "LOC100037544",
+   "v1.1": "TraesCS6D02G234700",
+   "weight": 0.003263437654823065,
+   "desc": ""
+  },
+  {
+   "LOC": "LOC123075628",
+   "v1.1": "TraesCS3D02G484000",
+   "weight": 0.003255523042753339,
+   "desc": "cysteine-rich and transmembrane domain-containing protein WIH2"
+  },
+  {
+   "LOC": "LOC123065669",
+   "v1.1": "TraesCS3B02G323400",
+   "weight": 0.003166194073855877,
+   "desc": "uncharacterized LOC123065669"
+  },
+  {
+   "LOC": "LOC123063462",
+   "v1.1": "TraesCS3A02G489100",
+   "weight": 0.003152347868308425,
+   "desc": "cysteine-rich and transmembrane domain-containing protein WIH1"
+  },
+  {
+   "LOC": "LOC123121903",
+   "v1.1": "",
+   "weight": 0.0031228133011609316,
+   "desc": "induced stolen tip protein TUB8"
+  },
+  {
+   "LOC": "LOC123151031",
+   "v1.1": "TraesCS7A02G169100",
+   "weight": 0.0031071119010448456,
+   "desc": "WAT1-related protein At1g44800"
+  },
+  {
+   "LOC": "LOC100137001",
+   "v1.1": "TraesCS5B02G286100",
+   "weight": 0.0030968300998210907,
+   "desc": "MADS-box transcription factor 8"
+  }
+ ],
+ "5": [
+  {
+   "LOC": "LOC123135763",
+   "v1.1": "TraesCS6B02G078200",
+   "weight": 0.004006128292530775,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123064940",
+   "v1.1": "TraesCS1A02G360000",
+   "weight": 0.003841998055577278,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123187377",
+   "v1.1": "TraesCS1A02G038100",
+   "weight": 0.0038004983216524124,
+   "desc": "histone H2A.2.2-like"
+  },
+  {
+   "LOC": "LOC123142768",
+   "v1.1": "TraesCS1B02G378400",
+   "weight": 0.0035114018246531487,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123129777",
+   "v1.1": "TraesCS1B02G245000",
+   "weight": 0.003423177869990468,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123057731",
+   "v1.1": "TraesCS1A02G274300",
+   "weight": 0.003400146961212158,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123082124",
+   "v1.1": "TraesCS4A02G203700",
+   "weight": 0.0032770237885415554,
+   "desc": "TPD1 protein homolog 1B-like"
+  },
+  {
+   "LOC": "LOC123182809",
+   "v1.1": "TraesCS1D02G364600",
+   "weight": 0.00325220450758934,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123121772",
+   "v1.1": "TraesCS5D02G252700",
+   "weight": 0.003132735611870885,
+   "desc": "histone H2A-like"
+  },
+  {
+   "LOC": "LOC123077165",
+   "v1.1": "TraesCS3D02G075900",
+   "weight": 0.0030936608090996742,
+   "desc": "histone H2B.4-like"
+  },
+  {
+   "LOC": "LOC123135563",
+   "v1.1": "TraesCS6B02G049100",
+   "weight": 0.0030746639240533113,
+   "desc": "histone H2B.2-like"
+  },
+  {
+   "LOC": "LOC123060157",
+   "v1.1": "",
+   "weight": 0.0030344545375555754,
+   "desc": "histone H2B.4-like"
+  },
+  {
+   "LOC": "LOC123136230",
+   "v1.1": "TraesCS1B02G297200",
+   "weight": 0.003004031255841255,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123182823",
+   "v1.1": "TraesCS1D02G366400",
+   "weight": 0.002927444176748395,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123182165",
+   "v1.1": "TraesCS1D02G274300",
+   "weight": 0.0029265526682138443,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123180015",
+   "v1.1": "TraesCS1D02G039800",
+   "weight": 0.0028108132537454367,
+   "desc": "histone H2A.2.2-like"
+  },
+  {
+   "LOC": "LOC123187371",
+   "v1.1": "TraesCS1A02G038200",
+   "weight": 0.0028047936502844095,
+   "desc": "histone H2A.2.1-like"
+  },
+  {
+   "LOC": "LOC123122512",
+   "v1.1": "TraesCS5D02G354700",
+   "weight": 0.0028010038658976555,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123113721",
+   "v1.1": "TraesCS5B02G448500",
+   "weight": 0.0027921278961002827,
+   "desc": "histone H1-like"
+  },
+  {
+   "LOC": "LOC123180017",
+   "v1.1": "TraesCS1D02G039900",
+   "weight": 0.002761323470622301,
+   "desc": "histone H2A.2.1"
+  }
+ ],
+ "6": [
+  {
+   "LOC": "LOC123089408",
+   "v1.1": "TraesCS4B02G324100",
+   "weight": 0.0073653776198625565,
+   "desc": "defensin Ec-AMP-D2-like"
+  },
+  {
+   "LOC": "LOC123075313",
+   "v1.1": "TraesCS3D02G435300",
+   "weight": 0.006877313833683729,
+   "desc": "defensin Tk-AMP-D3"
+  },
+  {
+   "LOC": "LOC123141766",
+   "v1.1": "TraesCS6D02G276300",
+   "weight": 0.006352661643177271,
+   "desc": "uncharacterized LOC123141766"
+  },
+  {
+   "LOC": "LOC123190474",
+   "v1.1": "TraesCS2A02G466800",
+   "weight": 0.005452680867165327,
+   "desc": "probable nucleoredoxin 1-2"
+  },
+  {
+   "LOC": "LOC123105798",
+   "v1.1": "TraesCS5A02G496600",
+   "weight": 0.004939164500683546,
+   "desc": "defensin Ec-AMP-D2"
+  },
+  {
+   "LOC": "LOC123054624",
+   "v1.1": "TraesCS2D02G466800",
+   "weight": 0.004735264461487532,
+   "desc": "probable nucleoredoxin 1-2"
+  },
+  {
+   "LOC": "LOC123059077",
+   "v1.1": "",
+   "weight": 0.004632971249520779,
+   "desc": "defensin-like protein"
+  },
+  {
+   "LOC": "LOC123063611",
+   "v1.1": "TraesCS3A02G517100",
+   "weight": 0.004246483091264963,
+   "desc": "wheatwin-1"
+  },
+  {
+   "LOC": "LOC123095878",
+   "v1.1": "TraesCS4D02G047400",
+   "weight": 0.004059439059346914,
+   "desc": "glutamine synthetase cytosolic isozyme 1-3"
+  },
+  {
+   "LOC": "LOC123054464",
+   "v1.1": "TraesCS2D02G442500",
+   "weight": 0.0039186314679682255,
+   "desc": "late embryogenesis abundant protein At5g17165"
+  },
+  {
+   "LOC": "LOC123147162",
+   "v1.1": "TraesCS7A02G548000",
+   "weight": 0.003904442535713315,
+   "desc": "26 kDa endochitinase 1-like"
+  },
+  {
+   "LOC": "LOC123164258",
+   "v1.1": "TraesCS7D02G534700",
+   "weight": 0.0036966383922845125,
+   "desc": "basic endochitinase C"
+  },
+  {
+   "LOC": "LOC123143391",
+   "v1.1": "TraesCS6D02G066700",
+   "weight": 0.003633277490735054,
+   "desc": "peptidyl-prolyl cis-trans isomerase"
+  },
+  {
+   "LOC": "LOC123122480",
+   "v1.1": "TraesCS1B02G183100",
+   "weight": 0.0036325776018202305,
+   "desc": "uncharacterized LOC123122480"
+  },
+  {
+   "LOC": "LOC123131889",
+   "v1.1": "TraesCS6A02G068900",
+   "weight": 0.003547047730535269,
+   "desc": "peptidyl-prolyl cis-trans isomerase"
+  },
+  {
+   "LOC": "LOC123046595",
+   "v1.1": "TraesCS2B02G464400",
+   "weight": 0.0035173918586224318,
+   "desc": "late embryogenesis abundant protein At5g17165"
+  },
+  {
+   "LOC": "LOC123046770",
+   "v1.1": "TraesCS2B02G489600",
+   "weight": 0.003496068762615323,
+   "desc": "probable nucleoredoxin 1-2"
+  },
+  {
+   "LOC": "LOC123185371",
+   "v1.1": "TraesCS2A02G267200",
+   "weight": 0.003236024407669902,
+   "desc": "phytosulfokines 4"
+  },
+  {
+   "LOC": "LOC123189922",
+   "v1.1": "TraesCS2A02G386700",
+   "weight": 0.0032088023144751787,
+   "desc": "vacuolar-processing enzyme beta-isozyme 1"
+  },
+  {
+   "LOC": "LOC123130930",
+   "v1.1": "TraesCS6A02G295800",
+   "weight": 0.003185975831001997,
+   "desc": "uncharacterized LOC123130930"
+  }
+ ],
+ "7": [
+  {
+   "LOC": "LOC123165426",
+   "v1.1": "TraesCS7D02G161500",
+   "weight": 0.004267569165676832,
+   "desc": "3-oxoacyl-[acyl-carrier-protein] synthase I, chloroplastic"
+  },
+  {
+   "LOC": "LOC123087698",
+   "v1.1": "TraesCS4A02G345900",
+   "weight": 0.003847796469926834,
+   "desc": "phytosulfokine receptor 2"
+  },
+  {
+   "LOC": "LOC123182563",
+   "v1.1": "TraesCS1D02G329000",
+   "weight": 0.003608889412134886,
+   "desc": "NADH dehydrogenase [ubiquinone] flavoprotein 2, mitochondrial"
+  },
+  {
+   "LOC": "LOC123138201",
+   "v1.1": "TraesCS6B02G332300",
+   "weight": 0.0033571007661521435,
+   "desc": "membrane-anchored ubiquitin-fold protein 3"
+  },
+  {
+   "LOC": "LOC123111760",
+   "v1.1": "TraesCS5B02G186900",
+   "weight": 0.0033334665931761265,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123117893",
+   "v1.1": "TraesCS5B02G566500",
+   "weight": 0.003321523079648614,
+   "desc": "membrane protein PM19L"
+  },
+  {
+   "LOC": "LOC123142306",
+   "v1.1": "TraesCS1B02G374200",
+   "weight": 0.003233022056519985,
+   "desc": "mitochondrial outer membrane protein porin 2"
+  },
+  {
+   "LOC": "LOC123041006",
+   "v1.1": "TraesCS2B02G200500",
+   "weight": 0.0031807580962777138,
+   "desc": "protein EGG APPARATUS-1"
+  },
+  {
+   "LOC": "LOC123065145",
+   "v1.1": "TraesCS1A02G361600",
+   "weight": 0.003177716163918376,
+   "desc": "histone H2B.2-like"
+  },
+  {
+   "LOC": "LOC123181475",
+   "v1.1": "TraesCS1D02G197900",
+   "weight": 0.0031680460087955,
+   "desc": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 10-B"
+  },
+  {
+   "LOC": "LOC123097181",
+   "v1.1": "TraesCS1B02G376400",
+   "weight": 0.003114275634288788,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123067141",
+   "v1.1": "TraesCS1A02G381200",
+   "weight": 0.003017307724803686,
+   "desc": "ER membrane protein complex subunit 6"
+  },
+  {
+   "LOC": "LOC123137160",
+   "v1.1": "TraesCS6B02G225600",
+   "weight": 0.003012556815519929,
+   "desc": "60S ribosomal protein L6"
+  },
+  {
+   "LOC": "LOC123044272",
+   "v1.1": "TraesCS2B02G201900",
+   "weight": 0.0030077388510107994,
+   "desc": "cytochrome P450 78A5"
+  },
+  {
+   "LOC": "LOC123106994",
+   "v1.1": "TraesCS5A02G189800",
+   "weight": 0.003004441037774086,
+   "desc": "succinate dehydrogenase [ubiquinone] iron-sulfur subunit 2, mitochondrial"
+  },
+  {
+   "LOC": "LOC123165042",
+   "v1.1": "TraesCS7D02G375500",
+   "weight": 0.002996172057464719,
+   "desc": "26S proteasome regulatory subunit S10B homolog B"
+  },
+  {
+   "LOC": "LOC123052549",
+   "v1.1": "TraesCS2D02G228600",
+   "weight": 0.0029922951944172382,
+   "desc": "reactive Intermediate Deaminase A, chloroplastic"
+  },
+  {
+   "LOC": "LOC123114246",
+   "v1.1": "TraesCS5B02G527100",
+   "weight": 0.002908018184825778,
+   "desc": "LRR receptor-like serine/threonine-protein kinase FLS2"
+  },
+  {
+   "LOC": "LOC123099579",
+   "v1.1": "TraesCS4D02G076400",
+   "weight": 0.002871258184313774,
+   "desc": "peamaclein"
+  },
+  {
+   "LOC": "LOC123156283",
+   "v1.1": "TraesCS7B02G436500",
+   "weight": 0.0028261339757591486,
+   "desc": "ESCRT-related protein CHMP1"
+  }
+ ],
+ "8": [
+  {
+   "LOC": "LOC123147162",
+   "v1.1": "TraesCS7A02G548000",
+   "weight": 0.008330916054546833,
+   "desc": "26 kDa endochitinase 1-like"
+  },
+  {
+   "LOC": "LOC123158887",
+   "v1.1": "TraesCS7B02G471500",
+   "weight": 0.007494495715945959,
+   "desc": "basic endochitinase A"
+  },
+  {
+   "LOC": "LOC123048416",
+   "v1.1": "TraesCS2D02G057000",
+   "weight": 0.0069083115085959435,
+   "desc": "xylanase inhibitor protein 1"
+  },
+  {
+   "LOC": "LOC123164258",
+   "v1.1": "TraesCS7D02G534700",
+   "weight": 0.004875443410128355,
+   "desc": "basic endochitinase C"
+  },
+  {
+   "LOC": "LOC123097885",
+   "v1.1": "TraesCS4D02G206600",
+   "weight": 0.0046964664943516254,
+   "desc": "heat shock cognate 70 kDa protein"
+  },
+  {
+   "LOC": "LOC123136300",
+   "v1.1": "TraesCS1B02G297900",
+   "weight": 0.00466625951230526,
+   "desc": "nuclear transcription factor Y subunit B-3"
+  },
+  {
+   "LOC": "LOC123044439",
+   "v1.1": "TraesCS2B02G219900",
+   "weight": 0.004649822600185871,
+   "desc": "probable cysteine protease RD19D"
+  },
+  {
+   "LOC": "LOC123129951",
+   "v1.1": "TraesCS6A02G017900",
+   "weight": 0.004545973613858223,
+   "desc": "7-deoxyloganetin glucosyltransferase-like"
+  },
+  {
+   "LOC": "LOC123143006",
+   "v1.1": "TraesCS6D02G020700",
+   "weight": 0.004454676061868668,
+   "desc": "nitrate reductase [NADH]"
+  },
+  {
+   "LOC": "LOC100049029",
+   "v1.1": "TraesCS4D02G119700",
+   "weight": 0.004421050660312176,
+   "desc": "WRKY transcription factor 55"
+  },
+  {
+   "LOC": "LOC123105037",
+   "v1.1": "TraesCS5A02G389400",
+   "weight": 0.004362279083579779,
+   "desc": "universal stress protein YxiE"
+  },
+  {
+   "LOC": "LOC123164256",
+   "v1.1": "",
+   "weight": 0.004272485617548227,
+   "desc": "basic endochitinase A"
+  },
+  {
+   "LOC": "LOC123085252",
+   "v1.1": "TraesCS4A02G078000",
+   "weight": 0.0042436555959284306,
+   "desc": "cytochrome P450 90B2"
+  },
+  {
+   "LOC": "LOC123099038",
+   "v1.1": "",
+   "weight": 0.0041938344947993755,
+   "desc": "subtilisin-like protease 4"
+  },
+  {
+   "LOC": "LOC123099640",
+   "v1.1": "TraesCS4D02G094100",
+   "weight": 0.004146641120314598,
+   "desc": "heavy metal-associated isoprenylated plant protein 7"
+  },
+  {
+   "LOC": "LOC123085462",
+   "v1.1": "TraesCS4A02G098600",
+   "weight": 0.004137574229389429,
+   "desc": "heat shock cognate 70 kDa protein"
+  },
+  {
+   "LOC": "LOC123135422",
+   "v1.1": "TraesCS6B02G024900",
+   "weight": 0.004126461688429117,
+   "desc": "nitrate reductase [NADH]"
+  },
+  {
+   "LOC": "LOC123121462",
+   "v1.1": "TraesCS5D02G210000",
+   "weight": 0.004124845843762159,
+   "desc": "alpha,alpha-trehalose-phosphate synthase [UDP-forming] 6"
+  },
+  {
+   "LOC": "LOC123059400",
+   "v1.1": "TraesCS1A02G288500",
+   "weight": 0.004113120958209038,
+   "desc": "nuclear transcription factor Y subunit B-3"
+  },
+  {
+   "LOC": "LOC123163744",
+   "v1.1": "TraesCS7D02G286900",
+   "weight": 0.004106230568140745,
+   "desc": "transmembrane ascorbate ferrireductase 2"
+  }
+ ],
+ "9": [
+  {
+   "LOC": "LOC123189593",
+   "v1.1": "",
+   "weight": 0.003071495331823826,
+   "desc": "uncharacterized LOC123189593"
+  },
+  {
+   "LOC": "LOC123131817",
+   "v1.1": "TraesCS6A02G055000",
+   "weight": 0.003031171625480056,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123137802",
+   "v1.1": "TraesCS6B02G288000",
+   "weight": 0.0029946283902972937,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123148743",
+   "v1.1": "TraesCS7A02G427600",
+   "weight": 0.002950219204649329,
+   "desc": "probable xyloglucan endotransglucosylase/hydrolase protein 23"
+  },
+  {
+   "LOC": "LOC123142897",
+   "v1.1": "TraesCS1B02G380200",
+   "weight": 0.002926524495705962,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123114970",
+   "v1.1": "",
+   "weight": 0.002911593532189727,
+   "desc": "uncharacterized LOC123114970"
+  },
+  {
+   "LOC": "LOC123181788",
+   "v1.1": "TraesCS1D02G233200",
+   "weight": 0.0027393826749175787,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123131819",
+   "v1.1": "TraesCS6A02G055200",
+   "weight": 0.00273321196436882,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123131838",
+   "v1.1": "TraesCS6A02G059000",
+   "weight": 0.0026685188058763742,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123095814",
+   "v1.1": "TraesCS4D02G038500",
+   "weight": 0.002640343736857176,
+   "desc": "beta-glucosidase 7"
+  },
+  {
+   "LOC": "LOC123085479",
+   "v1.1": "TraesCS4A02G100300",
+   "weight": 0.0025957373436540365,
+   "desc": "histone H2A-like"
+  },
+  {
+   "LOC": "LOC123093219",
+   "v1.1": "",
+   "weight": 0.002554844366386533,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123164889",
+   "v1.1": "",
+   "weight": 0.0025499144103378057,
+   "desc": "auxin-responsive protein IAA21"
+  },
+  {
+   "LOC": "LOC123125642",
+   "v1.1": "TraesCS5D02G423700",
+   "weight": 0.002541197929531336,
+   "desc": "uncharacterized LOC123125642"
+  },
+  {
+   "LOC": "LOC123182823",
+   "v1.1": "TraesCS1D02G366400",
+   "weight": 0.0024607034865766764,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123092566",
+   "v1.1": "TraesCS4B02G204100",
+   "weight": 0.0024586236104369164,
+   "desc": "histone H2A"
+  },
+  {
+   "LOC": "LOC123053767",
+   "v1.1": "TraesCS2D02G350700",
+   "weight": 0.002432064851745963,
+   "desc": "uncharacterized LOC123053767"
+  },
+  {
+   "LOC": "LOC123182165",
+   "v1.1": "TraesCS1D02G274300",
+   "weight": 0.002422941382974386,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123077766",
+   "v1.1": "TraesCS3D02G150300",
+   "weight": 0.0023972056806087494,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123143298",
+   "v1.1": "",
+   "weight": 0.0023404560051858425,
+   "desc": "histone H4"
+  }
+ ],
+ "10": [
+  {
+   "LOC": "LOC123127567",
+   "v1.1": "",
+   "weight": 0.005533957853913307,
+   "desc": "small nuclear ribonucleoprotein SmD1a"
+  },
+  {
+   "LOC": "LOC123091976",
+   "v1.1": "TraesCS4B02G154700",
+   "weight": 0.005296413321048021,
+   "desc": "40S ribosomal protein S21"
+  },
+  {
+   "LOC": "LOC123180289",
+   "v1.1": "TraesCS1D02G074500",
+   "weight": 0.004920674953609705,
+   "desc": "glutamate--cysteine ligase B, chloroplastic"
+  },
+  {
+   "LOC": "LOC123190419",
+   "v1.1": "TraesCS2A02G457300",
+   "weight": 0.0049201068468391895,
+   "desc": "probable prefoldin subunit 2"
+  },
+  {
+   "LOC": "LOC123157007",
+   "v1.1": "TraesCS7B02G112000",
+   "weight": 0.004879139829427004,
+   "desc": "ribonucleoside-diphosphate reductase small chain"
+  },
+  {
+   "LOC": "LOC123098771",
+   "v1.1": "",
+   "weight": 0.004736187402158976,
+   "desc": "cyclin-dependent kinases regulatory subunit 1"
+  },
+  {
+   "LOC": "LOC123138023",
+   "v1.1": "TraesCS6B02G310600",
+   "weight": 0.00465670321136713,
+   "desc": "ADP,ATP carrier protein 1, mitochondrial-like"
+  },
+  {
+   "LOC": "LOC123188847",
+   "v1.1": "TraesCS2A02G260700",
+   "weight": 0.00458923215046525,
+   "desc": "60S ribosomal protein L13a-1"
+  },
+  {
+   "LOC": "LOC123085497",
+   "v1.1": "TraesCS4A02G103000",
+   "weight": 0.004575368482619524,
+   "desc": "calcium-transporting ATPase 4, endoplasmic reticulum-type"
+  },
+  {
+   "LOC": "LOC123044272",
+   "v1.1": "TraesCS2B02G201900",
+   "weight": 0.004456876777112484,
+   "desc": "cytochrome P450 78A5"
+  },
+  {
+   "LOC": "LOC123079465",
+   "v1.1": "TraesCS3D02G325100",
+   "weight": 0.004421562887728214,
+   "desc": "cysteine proteinase inhibitor"
+  },
+  {
+   "LOC": "LOC123102469",
+   "v1.1": "TraesCS5A02G077500",
+   "weight": 0.004240818787366152,
+   "desc": "uncharacterized LOC123102469"
+  },
+  {
+   "LOC": "LOC123122343",
+   "v1.1": "TraesCS5D02G331100",
+   "weight": 0.0040975953452289104,
+   "desc": "triosephosphate isomerase, chloroplastic"
+  },
+  {
+   "LOC": "LOC100415870",
+   "v1.1": "TraesCS3A02G254600",
+   "weight": 0.004094409756362438,
+   "desc": "dehydrin Rab25"
+  },
+  {
+   "LOC": "LOC123155666",
+   "v1.1": "TraesCS7B02G218000",
+   "weight": 0.0040637534111738205,
+   "desc": "polyadenylate-binding protein-interacting protein 12"
+  },
+  {
+   "LOC": "LOC123065167",
+   "v1.1": "TraesCS1A02G361900",
+   "weight": 0.003912319894880056,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123084836",
+   "v1.1": "",
+   "weight": 0.003903452306985855,
+   "desc": "translation initiation factor IF-2-like"
+  },
+  {
+   "LOC": "LOC123083067",
+   "v1.1": "TraesCS4A02G402000",
+   "weight": 0.003884135279804468,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123091296",
+   "v1.1": "TraesCS4B02G096600",
+   "weight": 0.003867311170324683,
+   "desc": "transmembrane 9 superfamily member 1"
+  },
+  {
+   "LOC": "LOC123122278",
+   "v1.1": "TraesCS5D02G323400",
+   "weight": 0.0038263495080173016,
+   "desc": "B-box zinc finger protein 18"
+  }
+ ],
+ "11": [
+  {
+   "LOC": "LOC123135763",
+   "v1.1": "TraesCS6B02G078200",
+   "weight": 0.0025944714434444904,
+   "desc": "histone H4"
+  },
+  {
+   "LOC": "LOC123180017",
+   "v1.1": "TraesCS1D02G039900",
+   "weight": 0.0024769045412540436,
+   "desc": "histone H2A.2.1"
+  },
+  {
+   "LOC": "LOC123133534",
+   "v1.1": "TraesCS6B02G091800",
+   "weight": 0.002254664432257414,
+   "desc": "protein EGG APPARATUS-1"
+  },
+  {
+   "LOC": "LOC123157216",
+   "v1.1": "TraesCS7B02G201400",
+   "weight": 0.002096485812216997,
+   "desc": "60S ribosomal protein L34"
+  },
+  {
+   "LOC": "LOC123110695",
+   "v1.1": "TraesCS5B02G088100",
+   "weight": 0.0020931081380695105,
+   "desc": "uncharacterized LOC123110695"
+  },
+  {
+   "LOC": "LOC123120898",
+   "v1.1": "TraesCS5D02G174600",
+   "weight": 0.002087497618049383,
+   "desc": "40S ribosomal protein S19"
+  },
+  {
+   "LOC": "LOC123097498",
+   "v1.1": "TraesCS4D02G167600",
+   "weight": 0.0020731138065457344,
+   "desc": "40S ribosomal protein S21"
+  },
+  {
+   "LOC": "LOC123189145",
+   "v1.1": "TraesCS2A02G294000",
+   "weight": 0.0020287325605750084,
+   "desc": "60S acidic ribosomal protein P2A"
+  },
+  {
+   "LOC": "LOC123060632",
+   "v1.1": "TraesCS3A02G134000",
+   "weight": 0.002021042164415121,
+   "desc": "histone H3.2"
+  },
+  {
+   "LOC": "LOC123119705",
+   "v1.1": "TraesCS5D02G094300",
+   "weight": 0.0019658326636999846,
+   "desc": "uncharacterized LOC123119705"
+  },
+  {
+   "LOC": "LOC123187377",
+   "v1.1": "TraesCS1A02G038100",
+   "weight": 0.0019092074362561107,
+   "desc": "histone H2A.2.2-like"
+  },
+  {
+   "LOC": "LOC606309",
+   "v1.1": "TraesCS5D02G451300",
+   "weight": 0.0018962989561259747,
+   "desc": "histone H1-like"
+  },
+  {
+   "LOC": "LOC123103374",
+   "v1.1": "TraesCS5A02G170200",
+   "weight": 0.0018477190751582384,
+   "desc": "40S ribosomal protein S19"
+  },
+  {
+   "LOC": "LOC123165465",
+   "v1.1": "TraesCS7D02G296300",
+   "weight": 0.0018462453735992312,
+   "desc": "60S ribosomal protein L34"
+  },
+  {
+   "LOC": "LOC123128954",
+   "v1.1": "TraesCS6A02G386000",
+   "weight": 0.001835652394220233,
+   "desc": "60S ribosomal protein L37-2"
+  },
+  {
+   "LOC": "LOC123114970",
+   "v1.1": "",
+   "weight": 0.0018339604139328003,
+   "desc": "uncharacterized LOC123114970"
+  },
+  {
+   "LOC": "LOC123123493",
+   "v1.1": "TraesCS5D02G492900",
+   "weight": 0.0018315279157832265,
+   "desc": "heat shock cognate 70 kDa protein 2"
+  },
+  {
+   "LOC": "LOC123105279",
+   "v1.1": "TraesCS1B02G049100",
+   "weight": 0.0018048518104478717,
+   "desc": "histone H2A.2.1-like"
+  },
+  {
+   "LOC": "LOC123159544",
+   "v1.1": "TraesCS7B02G088700",
+   "weight": 0.0017948305467143655,
+   "desc": "17.4 kDa class I heat shock protein"
+  },
+  {
+   "LOC": "LOC123113001",
+   "v1.1": "TraesCS5B02G349900",
+   "weight": 0.001766722067259252,
+   "desc": "histone H4"
+  }
+ ]
+}

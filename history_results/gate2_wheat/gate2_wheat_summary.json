@@ -1,0 +1,4484 @@
+{
+  "psg_version": "2.5.0",
+  "n_bank_genes": 76179,
+  "n_active_bank_genes": 75606,
+  "traits": {
+    "UK_Awns": {
+      "chip1": {
+        "n_samples": 821,
+        "null_h2_bg": 0.3712,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5A02G542800",
+            "z": 27.94,
+            "pve": 0.7271
+          },
+          {
+            "gene": "TraesCS6B02G258000",
+            "z": 10.76,
+            "pve": 0.0441
+          },
+          {
+            "gene": "TraesCS7D02G528900",
+            "z": 11.21,
+            "pve": 0.0314
+          },
+          {
+            "gene": "TraesCS2A02G076800",
+            "z": 8.91,
+            "pve": 0.0225
+          },
+          {
+            "gene": "TraesCS3B02G331600",
+            "z": 8.61,
+            "pve": 0.0184
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -1.053,
+            "z_lin": -1.109,
+            "z_quad": -0.871,
+            "p_nom": 0.8571,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": 0.217,
+            "z_lin": -0.313,
+            "z_quad": 0.72,
+            "p_nom": 0.3846,
+            "p_fwer": 0.9021,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -1.261,
+            "z_lin": -1.748,
+            "z_quad": -0.623,
+            "p_nom": 0.9031,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.487,
+            "z_lin": -0.203,
+            "z_quad": -0.718,
+            "p_nom": 0.6553,
+            "p_fwer": 0.994,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -1.236,
+            "z_lin": -1.348,
+            "z_quad": -0.991,
+            "p_nom": 0.9091,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -0.858,
+            "z_lin": -0.494,
+            "z_quad": -1.128,
+            "p_nom": 0.8182,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.379,
+            "z_lin": -0.843,
+            "z_quad": 0.132,
+            "p_nom": 0.6224,
+            "p_fwer": 0.986,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -1.44,
+            "z_lin": -1.857,
+            "z_quad": -0.851,
+            "p_nom": 0.9311,
+            "p_fwer": 1.0,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 821,
+        "null_h2_bg": 0.3712,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5A02G542800",
+            "z": 27.94,
+            "pve": 0.7271
+          },
+          {
+            "gene": "TraesCS6B02G258000",
+            "z": 10.76,
+            "pve": 0.0441
+          },
+          {
+            "gene": "TraesCS7D02G528900",
+            "z": 11.21,
+            "pve": 0.0314
+          },
+          {
+            "gene": "TraesCS2A02G076800",
+            "z": 8.91,
+            "pve": 0.0225
+          },
+          {
+            "gene": "TraesCS3B02G331600",
+            "z": 8.61,
+            "pve": 0.0184
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.917,
+            "z_lin": 0.737,
+            "z_quad": 0.986,
+            "p_nom": 0.1848,
+            "p_fwer": 0.6823,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -1.452,
+            "z_lin": -1.621,
+            "z_quad": -1.122,
+            "p_nom": 0.9391,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.125,
+            "z_lin": -0.69,
+            "z_quad": 0.457,
+            "p_nom": 0.5015,
+            "p_fwer": 0.972,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.311,
+            "z_lin": -0.364,
+            "z_quad": -0.222,
+            "p_nom": 0.5974,
+            "p_fwer": 0.989,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -1.207,
+            "z_lin": -1.355,
+            "z_quad": -0.918,
+            "p_nom": 0.8981,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -1.242,
+            "z_lin": -1.8,
+            "z_quad": -0.542,
+            "p_nom": 0.9081,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.212,
+            "z_lin": 0.342,
+            "z_quad": 0.058,
+            "p_nom": 0.3836,
+            "p_fwer": 0.9181,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -0.673,
+            "z_lin": -0.365,
+            "z_quad": -0.906,
+            "p_nom": 0.7403,
+            "p_fwer": 0.998,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 821,
+        "null_h2_bg": 0.3712,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5A02G542800",
+            "z": 27.94,
+            "pve": 0.7271
+          },
+          {
+            "gene": "TraesCS6B02G258000",
+            "z": 10.76,
+            "pve": 0.0441
+          },
+          {
+            "gene": "TraesCS7D02G528900",
+            "z": 11.21,
+            "pve": 0.0314
+          },
+          {
+            "gene": "TraesCS2A02G076800",
+            "z": 8.91,
+            "pve": 0.0225
+          },
+          {
+            "gene": "TraesCS3B02G331600",
+            "z": 8.61,
+            "pve": 0.0184
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.251,
+            "z_lin": 0.57,
+            "z_quad": -0.095,
+            "p_nom": 0.3467,
+            "p_fwer": 0.8931,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 0.418,
+            "z_lin": -0.006,
+            "z_quad": 0.792,
+            "p_nom": 0.3077,
+            "p_fwer": 0.8402,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -1.31,
+            "z_lin": -1.53,
+            "z_quad": -0.933,
+            "p_nom": 0.9301,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.185,
+            "z_lin": 0.358,
+            "z_quad": -0.008,
+            "p_nom": 0.3886,
+            "p_fwer": 0.9151,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.27,
+            "z_lin": 0.113,
+            "z_quad": -0.625,
+            "p_nom": 0.5375,
+            "p_fwer": 0.981,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 0.269,
+            "z_lin": -0.146,
+            "z_quad": 0.655,
+            "p_nom": 0.3716,
+            "p_fwer": 0.8901,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 1.634,
+            "z_lin": 1.78,
+            "z_quad": 1.285,
+            "p_nom": 0.0579,
+            "p_fwer": 0.3037,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 1.556,
+            "z_lin": 1.787,
+            "z_quad": 1.137,
+            "p_nom": 0.0709,
+            "p_fwer": 0.3367,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_PH": {
+      "chip1": {
+        "n_samples": 804,
+        "null_h2_bg": 0.7801,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.644,
+            "z_lin": 0.551,
+            "z_quad": 0.662,
+            "p_nom": 0.2498,
+            "p_fwer": 0.7333,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": 0.613,
+            "z_lin": 0.935,
+            "z_quad": 0.216,
+            "p_nom": 0.2697,
+            "p_fwer": 0.7483,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.301,
+            "z_lin": 0.544,
+            "z_quad": 0.02,
+            "p_nom": 0.3686,
+            "p_fwer": 0.8651,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -1.561,
+            "z_lin": -1.597,
+            "z_quad": -1.332,
+            "p_nom": 0.968,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.32,
+            "z_lin": -0.523,
+            "z_quad": -0.077,
+            "p_nom": 0.6144,
+            "p_fwer": 0.975,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -1.247,
+            "z_lin": -1.196,
+            "z_quad": -1.137,
+            "p_nom": 0.9161,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.502,
+            "z_lin": -0.519,
+            "z_quad": -0.425,
+            "p_nom": 0.6563,
+            "p_fwer": 0.992,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": 0.539,
+            "z_lin": 0.538,
+            "z_quad": 0.473,
+            "p_nom": 0.2857,
+            "p_fwer": 0.7822,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 804,
+        "null_h2_bg": 0.7801,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 1.279,
+            "z_lin": 0.383,
+            "z_quad": 1.991,
+            "p_nom": 0.1039,
+            "p_fwer": 0.4785,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.326,
+            "z_lin": 0.551,
+            "z_quad": 0.062,
+            "p_nom": 0.3417,
+            "p_fwer": 0.8901,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 0.396,
+            "z_lin": 0.762,
+            "z_quad": -0.02,
+            "p_nom": 0.3107,
+            "p_fwer": 0.8741,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.284,
+            "z_lin": -0.057,
+            "z_quad": 0.592,
+            "p_nom": 0.3686,
+            "p_fwer": 0.8971,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -0.001,
+            "z_lin": 0.149,
+            "z_quad": -0.15,
+            "p_nom": 0.4795,
+            "p_fwer": 0.9461,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -0.225,
+            "z_lin": -0.366,
+            "z_quad": -0.055,
+            "p_nom": 0.5724,
+            "p_fwer": 0.981,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -0.095,
+            "z_lin": 0.026,
+            "z_quad": -0.205,
+            "p_nom": 0.5085,
+            "p_fwer": 0.961,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -1.307,
+            "z_lin": -1.262,
+            "z_quad": -1.181,
+            "p_nom": 0.9251,
+            "p_fwer": 1.0,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 804,
+        "null_h2_bg": 0.7801,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": -0.206,
+            "z_lin": -0.256,
+            "z_quad": -0.131,
+            "p_nom": 0.5415,
+            "p_fwer": 0.979,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 0.92,
+            "z_lin": 1.233,
+            "z_quad": 0.489,
+            "p_nom": 0.1768,
+            "p_fwer": 0.6693,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.61,
+            "z_lin": -1.044,
+            "z_quad": -0.091,
+            "p_nom": 0.7023,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.998,
+            "z_lin": 1.187,
+            "z_quad": 0.689,
+            "p_nom": 0.1668,
+            "p_fwer": 0.6314,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.588,
+            "z_lin": -0.312,
+            "z_quad": -0.792,
+            "p_nom": 0.6953,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 0.448,
+            "z_lin": 0.482,
+            "z_quad": 0.356,
+            "p_nom": 0.3057,
+            "p_fwer": 0.8392,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": -0.151,
+            "z_lin": -0.548,
+            "z_quad": 0.263,
+            "p_nom": 0.5215,
+            "p_fwer": 0.977,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": -0.244,
+            "z_lin": -0.617,
+            "z_quad": 0.157,
+            "p_nom": 0.5524,
+            "p_fwer": 0.983,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "CN_PH": {
+      "chip1": {
+        "n_samples": 620,
+        "null_h2_bg": 0.5434,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 1.051,
+            "z_lin": 1.223,
+            "z_quad": 0.75,
+            "p_nom": 0.1479,
+            "p_fwer": 0.5864,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.237,
+            "z_lin": -0.356,
+            "z_quad": -0.086,
+            "p_nom": 0.5594,
+            "p_fwer": 0.981,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.588,
+            "z_lin": 0.615,
+            "z_quad": 0.479,
+            "p_nom": 0.2577,
+            "p_fwer": 0.7742,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.31,
+            "z_lin": -0.787,
+            "z_quad": 0.208,
+            "p_nom": 0.5694,
+            "p_fwer": 0.987,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": 1.143,
+            "z_lin": 1.297,
+            "z_quad": 0.817,
+            "p_nom": 0.1279,
+            "p_fwer": 0.5475,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 0.09,
+            "z_lin": -0.346,
+            "z_quad": 0.513,
+            "p_nom": 0.4396,
+            "p_fwer": 0.9351,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.675,
+            "z_lin": -0.44,
+            "z_quad": -0.82,
+            "p_nom": 0.7502,
+            "p_fwer": 0.995,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.497,
+            "z_lin": -0.676,
+            "z_quad": -0.248,
+            "p_nom": 0.6643,
+            "p_fwer": 0.992,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 620,
+        "null_h2_bg": 0.5434,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 1.687,
+            "z_lin": 1.687,
+            "z_quad": 1.443,
+            "p_nom": 0.0529,
+            "p_fwer": 0.3027,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.734,
+            "z_lin": 0.801,
+            "z_quad": 0.569,
+            "p_nom": 0.2108,
+            "p_fwer": 0.7612,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.13,
+            "z_lin": -0.212,
+            "z_quad": -0.032,
+            "p_nom": 0.5125,
+            "p_fwer": 0.983,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.861,
+            "z_lin": 1.284,
+            "z_quad": 0.338,
+            "p_nom": 0.1738,
+            "p_fwer": 0.6933,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 1.784,
+            "z_lin": 2.384,
+            "z_quad": 0.924,
+            "p_nom": 0.0509,
+            "p_fwer": 0.2657,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 0.988,
+            "z_lin": 1.416,
+            "z_quad": 0.428,
+            "p_nom": 0.1568,
+            "p_fwer": 0.6304,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.793,
+            "z_lin": 0.816,
+            "z_quad": 0.657,
+            "p_nom": 0.2098,
+            "p_fwer": 0.7213,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -0.499,
+            "z_lin": -1.024,
+            "z_quad": 0.092,
+            "p_nom": 0.6703,
+            "p_fwer": 0.998,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 620,
+        "null_h2_bg": 0.5434,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.916,
+            "z_lin": 0.703,
+            "z_quad": 0.999,
+            "p_nom": 0.1718,
+            "p_fwer": 0.6693,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.682,
+            "z_lin": -0.933,
+            "z_quad": -0.342,
+            "p_nom": 0.7413,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.466,
+            "z_lin": 0.735,
+            "z_quad": 0.131,
+            "p_nom": 0.2907,
+            "p_fwer": 0.8591,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.788,
+            "z_lin": 1.13,
+            "z_quad": 0.332,
+            "p_nom": 0.2078,
+            "p_fwer": 0.7333,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.494,
+            "z_lin": -1.174,
+            "z_quad": 0.254,
+            "p_nom": 0.6633,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.042,
+            "z_lin": -0.593,
+            "z_quad": 0.515,
+            "p_nom": 0.4925,
+            "p_fwer": 0.971,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.354,
+            "z_lin": 0.147,
+            "z_quad": 0.514,
+            "p_nom": 0.3497,
+            "p_fwer": 0.8841,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.275,
+            "z_lin": 0.15,
+            "z_quad": 0.365,
+            "p_nom": 0.3706,
+            "p_fwer": 0.9041,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_Hd": {
+      "chip1": {
+        "n_samples": 819,
+        "null_h2_bg": 0.5302,
+        "major_peaks": [
+          {
+            "gene": "TraesCS7D02G034500",
+            "z": 21.64,
+            "pve": 0.3983
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.439,
+            "z_lin": 0.598,
+            "z_quad": 0.223,
+            "p_nom": 0.3177,
+            "p_fwer": 0.8202,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.962,
+            "z_lin": -0.911,
+            "z_quad": -0.916,
+            "p_nom": 0.8392,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -1.501,
+            "z_lin": -1.463,
+            "z_quad": -1.382,
+            "p_nom": 0.9461,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 1.472,
+            "z_lin": 1.393,
+            "z_quad": 1.364,
+            "p_nom": 0.0799,
+            "p_fwer": 0.3606,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": 0.644,
+            "z_lin": 1.048,
+            "z_quad": 0.153,
+            "p_nom": 0.2557,
+            "p_fwer": 0.7373,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 0.875,
+            "z_lin": 0.947,
+            "z_quad": 0.695,
+            "p_nom": 0.1898,
+            "p_fwer": 0.6214,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.996,
+            "z_lin": -0.975,
+            "z_quad": -0.881,
+            "p_nom": 0.8402,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.148,
+            "z_lin": -0.056,
+            "z_quad": -0.224,
+            "p_nom": 0.5504,
+            "p_fwer": 0.966,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 819,
+        "null_h2_bg": 0.5302,
+        "major_peaks": [
+          {
+            "gene": "TraesCS7D02G034500",
+            "z": 21.64,
+            "pve": 0.3983
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.261,
+            "z_lin": 0.481,
+            "z_quad": 0.008,
+            "p_nom": 0.3766,
+            "p_fwer": 0.9011,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.965,
+            "z_lin": 1.092,
+            "z_quad": 0.701,
+            "p_nom": 0.1598,
+            "p_fwer": 0.6464,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.884,
+            "z_lin": -0.845,
+            "z_quad": -0.838,
+            "p_nom": 0.8152,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 1.071,
+            "z_lin": 0.964,
+            "z_quad": 1.039,
+            "p_nom": 0.1419,
+            "p_fwer": 0.5794,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 1.137,
+            "z_lin": 1.273,
+            "z_quad": 0.854,
+            "p_nom": 0.1349,
+            "p_fwer": 0.5465,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -1.035,
+            "z_lin": -1.104,
+            "z_quad": -0.822,
+            "p_nom": 0.8511,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.853,
+            "z_lin": 0.874,
+            "z_quad": 0.712,
+            "p_nom": 0.1988,
+            "p_fwer": 0.6903,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 1.011,
+            "z_lin": 1.01,
+            "z_quad": 0.893,
+            "p_nom": 0.1558,
+            "p_fwer": 0.6174,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 819,
+        "null_h2_bg": 0.5302,
+        "major_peaks": [
+          {
+            "gene": "TraesCS7D02G034500",
+            "z": 21.64,
+            "pve": 0.3983
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 1.398,
+            "z_lin": 1.625,
+            "z_quad": 0.956,
+            "p_nom": 0.0959,
+            "p_fwer": 0.4156,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -1.192,
+            "z_lin": -1.247,
+            "z_quad": -1.022,
+            "p_nom": 0.8951,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.356,
+            "z_lin": -0.305,
+            "z_quad": -0.367,
+            "p_nom": 0.5974,
+            "p_fwer": 0.988,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.908,
+            "z_lin": 0.524,
+            "z_quad": 1.174,
+            "p_nom": 0.1658,
+            "p_fwer": 0.6314,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.014,
+            "z_lin": -0.03,
+            "z_quad": 0.003,
+            "p_nom": 0.4605,
+            "p_fwer": 0.966,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.774,
+            "z_lin": -0.856,
+            "z_quad": -0.607,
+            "p_nom": 0.7762,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 1.117,
+            "z_lin": 1.274,
+            "z_quad": 0.809,
+            "p_nom": 0.1289,
+            "p_fwer": 0.5305,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 1.259,
+            "z_lin": 1.354,
+            "z_quad": 0.994,
+            "p_nom": 0.1039,
+            "p_fwer": 0.4715,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "CN_Hd": {
+      "chip1": {
+        "n_samples": 847,
+        "null_h2_bg": 0.4702,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.137,
+            "z_lin": 0.208,
+            "z_quad": -0.467,
+            "p_nom": 0.5285,
+            "p_fwer": 0.964,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.116,
+            "z_lin": -0.055,
+            "z_quad": -0.162,
+            "p_nom": 0.5225,
+            "p_fwer": 0.961,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -0.214,
+            "z_lin": -0.042,
+            "z_quad": -0.359,
+            "p_nom": 0.5564,
+            "p_fwer": 0.982,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 0.253,
+            "z_lin": 0.106,
+            "z_quad": 0.366,
+            "p_nom": 0.3816,
+            "p_fwer": 0.8891,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": 0.207,
+            "z_lin": -0.213,
+            "z_quad": 0.602,
+            "p_nom": 0.4006,
+            "p_fwer": 0.8991,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 0.233,
+            "z_lin": 0.129,
+            "z_quad": 0.309,
+            "p_nom": 0.3846,
+            "p_fwer": 0.8921,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.095,
+            "z_lin": 0.42,
+            "z_quad": -0.598,
+            "p_nom": 0.4905,
+            "p_fwer": 0.958,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -1.148,
+            "z_lin": -1.187,
+            "z_quad": -0.978,
+            "p_nom": 0.8761,
+            "p_fwer": 1.0,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 847,
+        "null_h2_bg": 0.4702,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.067,
+            "z_lin": 0.133,
+            "z_quad": -0.007,
+            "p_nom": 0.4625,
+            "p_fwer": 0.958,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.382,
+            "z_lin": -0.257,
+            "z_quad": -0.464,
+            "p_nom": 0.6364,
+            "p_fwer": 0.992,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 0.086,
+            "z_lin": 0.137,
+            "z_quad": 0.024,
+            "p_nom": 0.4186,
+            "p_fwer": 0.955,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.198,
+            "z_lin": -0.008,
+            "z_quad": -0.366,
+            "p_nom": 0.5295,
+            "p_fwer": 0.981,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -0.45,
+            "z_lin": -0.496,
+            "z_quad": -0.344,
+            "p_nom": 0.6593,
+            "p_fwer": 0.994,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -0.164,
+            "z_lin": -0.12,
+            "z_quad": -0.188,
+            "p_nom": 0.5305,
+            "p_fwer": 0.979,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -0.255,
+            "z_lin": -0.352,
+            "z_quad": -0.127,
+            "p_nom": 0.5654,
+            "p_fwer": 0.985,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 0.362,
+            "z_lin": 0.347,
+            "z_quad": 0.331,
+            "p_nom": 0.3467,
+            "p_fwer": 0.8901,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 847,
+        "null_h2_bg": 0.4702,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.112,
+            "z_lin": 0.376,
+            "z_quad": -0.163,
+            "p_nom": 0.3976,
+            "p_fwer": 0.9421,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 0.574,
+            "z_lin": 0.524,
+            "z_quad": 0.554,
+            "p_nom": 0.2498,
+            "p_fwer": 0.7982,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.798,
+            "z_lin": -1.042,
+            "z_quad": -0.46,
+            "p_nom": 0.7762,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": -0.53,
+            "z_lin": -1.077,
+            "z_quad": 0.087,
+            "p_nom": 0.6923,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 0.689,
+            "z_lin": 0.633,
+            "z_quad": 0.656,
+            "p_nom": 0.2418,
+            "p_fwer": 0.7542,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 0.021,
+            "z_lin": 0.018,
+            "z_quad": 0.022,
+            "p_nom": 0.4675,
+            "p_fwer": 0.962,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.134,
+            "z_lin": 0.576,
+            "z_quad": -0.323,
+            "p_nom": 0.4246,
+            "p_fwer": 0.9411,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": -0.103,
+            "z_lin": 0.396,
+            "z_quad": -0.592,
+            "p_nom": 0.5105,
+            "p_fwer": 0.975,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_YR_Seedling": {
+      "chip1": {
+        "n_samples": 749,
+        "null_h2_bg": 0.8603,
+        "major_peaks": [
+          {
+            "gene": "TraesCS4D02G290100",
+            "z": 11.86,
+            "pve": 0.1855
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.066,
+            "z_lin": 0.428,
+            "z_quad": -0.305,
+            "p_nom": 0.4436,
+            "p_fwer": 0.9371,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.278,
+            "z_lin": -0.12,
+            "z_quad": -0.405,
+            "p_nom": 0.5824,
+            "p_fwer": 0.979,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.184,
+            "z_lin": 0.352,
+            "z_quad": -0.003,
+            "p_nom": 0.3736,
+            "p_fwer": 0.9111,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.664,
+            "z_lin": -1.219,
+            "z_quad": -0.036,
+            "p_nom": 0.7423,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.603,
+            "z_lin": -0.722,
+            "z_quad": -0.401,
+            "p_nom": 0.7183,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -0.362,
+            "z_lin": -0.904,
+            "z_quad": 0.224,
+            "p_nom": 0.6134,
+            "p_fwer": 0.983,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.637,
+            "z_lin": -0.657,
+            "z_quad": -0.536,
+            "p_nom": 0.7313,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.345,
+            "z_lin": -0.031,
+            "z_quad": -0.62,
+            "p_nom": 0.6194,
+            "p_fwer": 0.983,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 749,
+        "null_h2_bg": 0.8603,
+        "major_peaks": [
+          {
+            "gene": "TraesCS4D02G290100",
+            "z": 11.86,
+            "pve": 0.1855
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.28,
+            "z_lin": 0.399,
+            "z_quad": 0.122,
+            "p_nom": 0.3776,
+            "p_fwer": 0.9061,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.041,
+            "z_lin": 0.71,
+            "z_quad": -0.633,
+            "p_nom": 0.4476,
+            "p_fwer": 0.951,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 0.172,
+            "z_lin": 0.37,
+            "z_quad": -0.045,
+            "p_nom": 0.3806,
+            "p_fwer": 0.9281,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.124,
+            "z_lin": 0.204,
+            "z_quad": -0.437,
+            "p_nom": 0.5315,
+            "p_fwer": 0.973,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 0.198,
+            "z_lin": -0.421,
+            "z_quad": 0.791,
+            "p_nom": 0.4076,
+            "p_fwer": 0.9231,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 0.787,
+            "z_lin": 0.836,
+            "z_quad": 0.646,
+            "p_nom": 0.2168,
+            "p_fwer": 0.7063,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -0.885,
+            "z_lin": -0.336,
+            "z_quad": -1.317,
+            "p_nom": 0.8152,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -0.578,
+            "z_lin": -1.062,
+            "z_quad": -0.03,
+            "p_nom": 0.7043,
+            "p_fwer": 0.997,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 749,
+        "null_h2_bg": 0.8603,
+        "major_peaks": [
+          {
+            "gene": "TraesCS4D02G290100",
+            "z": 11.86,
+            "pve": 0.1855
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.437,
+            "z_lin": 0.852,
+            "z_quad": -0.04,
+            "p_nom": 0.2927,
+            "p_fwer": 0.8641,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.013,
+            "z_lin": 0.326,
+            "z_quad": -0.351,
+            "p_nom": 0.4565,
+            "p_fwer": 0.965,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.803,
+            "z_lin": 0.234,
+            "z_quad": 1.264,
+            "p_nom": 0.1958,
+            "p_fwer": 0.7043,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.157,
+            "z_lin": -0.221,
+            "z_quad": 0.515,
+            "p_nom": 0.4146,
+            "p_fwer": 0.9381,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -1.46,
+            "z_lin": -1.702,
+            "z_quad": -1.036,
+            "p_nom": 0.9491,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.446,
+            "z_lin": -0.097,
+            "z_quad": -0.74,
+            "p_nom": 0.6444,
+            "p_fwer": 0.994,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": -0.076,
+            "z_lin": 0.086,
+            "z_quad": -0.227,
+            "p_nom": 0.5065,
+            "p_fwer": 0.972,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.223,
+            "z_lin": 0.26,
+            "z_quad": 0.156,
+            "p_nom": 0.3886,
+            "p_fwer": 0.9211,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_GLng": {
+      "chip1": {
+        "n_samples": 764,
+        "null_h2_bg": 0.8079,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.024,
+            "z_lin": -0.071,
+            "z_quad": 0.115,
+            "p_nom": 0.4755,
+            "p_fwer": 0.9421,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.087,
+            "z_lin": -0.045,
+            "z_quad": -0.116,
+            "p_nom": 0.4985,
+            "p_fwer": 0.96,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.023,
+            "z_lin": 0.082,
+            "z_quad": -0.039,
+            "p_nom": 0.4655,
+            "p_fwer": 0.9421,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 1.134,
+            "z_lin": 1.218,
+            "z_quad": 0.889,
+            "p_nom": 0.1349,
+            "p_fwer": 0.5235,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.623,
+            "z_lin": -0.67,
+            "z_quad": -0.499,
+            "p_nom": 0.7283,
+            "p_fwer": 0.996,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 1.016,
+            "z_lin": 1.199,
+            "z_quad": 0.694,
+            "p_nom": 0.1568,
+            "p_fwer": 0.5834,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": 0.583,
+            "z_lin": 0.442,
+            "z_quad": 0.653,
+            "p_nom": 0.2288,
+            "p_fwer": 0.7652,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.494,
+            "z_lin": -0.274,
+            "z_quad": -0.648,
+            "p_nom": 0.6693,
+            "p_fwer": 0.993,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 764,
+        "null_h2_bg": 0.8079,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.038,
+            "z_lin": 0.33,
+            "z_quad": -0.26,
+            "p_nom": 0.4615,
+            "p_fwer": 0.967,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.419,
+            "z_lin": -0.277,
+            "z_quad": -0.504,
+            "p_nom": 0.6344,
+            "p_fwer": 0.995,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.11,
+            "z_lin": 0.138,
+            "z_quad": -0.342,
+            "p_nom": 0.5025,
+            "p_fwer": 0.982,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.17,
+            "z_lin": -0.443,
+            "z_quad": 0.125,
+            "p_nom": 0.5385,
+            "p_fwer": 0.985,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -0.004,
+            "z_lin": 0.337,
+            "z_quad": -0.345,
+            "p_nom": 0.4685,
+            "p_fwer": 0.973,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 0.3,
+            "z_lin": 0.356,
+            "z_quad": 0.206,
+            "p_nom": 0.3407,
+            "p_fwer": 0.9201,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -1.378,
+            "z_lin": -1.785,
+            "z_quad": -0.782,
+            "p_nom": 0.9281,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 1.136,
+            "z_lin": 1.012,
+            "z_quad": 1.106,
+            "p_nom": 0.1239,
+            "p_fwer": 0.5465,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 764,
+        "null_h2_bg": 0.8079,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.245,
+            "z_lin": 0.318,
+            "z_quad": 0.14,
+            "p_nom": 0.3586,
+            "p_fwer": 0.9041,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 0.393,
+            "z_lin": 0.378,
+            "z_quad": 0.353,
+            "p_nom": 0.3227,
+            "p_fwer": 0.8551,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 1.55,
+            "z_lin": 1.166,
+            "z_quad": 1.724,
+            "p_nom": 0.0689,
+            "p_fwer": 0.3556,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": -0.143,
+            "z_lin": 0.266,
+            "z_quad": -0.535,
+            "p_nom": 0.5345,
+            "p_fwer": 0.981,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 1.062,
+            "z_lin": 0.71,
+            "z_quad": 1.266,
+            "p_nom": 0.1459,
+            "p_fwer": 0.5894,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 1.031,
+            "z_lin": 0.99,
+            "z_quad": 0.918,
+            "p_nom": 0.1568,
+            "p_fwer": 0.6084,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.832,
+            "z_lin": 0.795,
+            "z_quad": 0.756,
+            "p_nom": 0.1878,
+            "p_fwer": 0.6823,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.726,
+            "z_lin": 0.607,
+            "z_quad": 0.745,
+            "p_nom": 0.2228,
+            "p_fwer": 0.7453,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_GWid": {
+      "chip1": {
+        "n_samples": 764,
+        "null_h2_bg": 0.5597,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.386,
+            "z_lin": -0.204,
+            "z_quad": -0.511,
+            "p_nom": 0.6384,
+            "p_fwer": 0.988,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": 0.331,
+            "z_lin": 0.345,
+            "z_quad": 0.272,
+            "p_nom": 0.3606,
+            "p_fwer": 0.8781,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.049,
+            "z_lin": 0.068,
+            "z_quad": 0.024,
+            "p_nom": 0.4545,
+            "p_fwer": 0.9311,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 1.348,
+            "z_lin": 1.235,
+            "z_quad": 1.282,
+            "p_nom": 0.0959,
+            "p_fwer": 0.4366,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.642,
+            "z_lin": -0.586,
+            "z_quad": -0.615,
+            "p_nom": 0.7193,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 0.789,
+            "z_lin": 0.774,
+            "z_quad": 0.692,
+            "p_nom": 0.2148,
+            "p_fwer": 0.7063,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.106,
+            "z_lin": 0.009,
+            "z_quad": -0.209,
+            "p_nom": 0.4975,
+            "p_fwer": 0.962,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -1.536,
+            "z_lin": -1.209,
+            "z_quad": -1.643,
+            "p_nom": 0.9381,
+            "p_fwer": 1.0,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 764,
+        "null_h2_bg": 0.5597,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.385,
+            "z_lin": -0.013,
+            "z_quad": 0.726,
+            "p_nom": 0.3197,
+            "p_fwer": 0.8881,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.679,
+            "z_lin": -0.895,
+            "z_quad": -0.36,
+            "p_nom": 0.7502,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 0.034,
+            "z_lin": -0.115,
+            "z_quad": 0.177,
+            "p_nom": 0.4515,
+            "p_fwer": 0.961,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.579,
+            "z_lin": -0.117,
+            "z_quad": -0.953,
+            "p_nom": 0.7043,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 0.118,
+            "z_lin": 0.051,
+            "z_quad": 0.169,
+            "p_nom": 0.4286,
+            "p_fwer": 0.953,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -0.52,
+            "z_lin": -0.134,
+            "z_quad": -0.839,
+            "p_nom": 0.6693,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.38,
+            "z_lin": 0.338,
+            "z_quad": 0.369,
+            "p_nom": 0.3187,
+            "p_fwer": 0.8901,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 1.834,
+            "z_lin": 1.603,
+            "z_quad": 1.833,
+            "p_nom": 0.047,
+            "p_fwer": 0.2567,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 764,
+        "null_h2_bg": 0.5597,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": -0.7,
+            "z_lin": -0.428,
+            "z_quad": -0.868,
+            "p_nom": 0.7532,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.24,
+            "z_lin": -0.081,
+            "z_quad": -0.366,
+            "p_nom": 0.5564,
+            "p_fwer": 0.987,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.774,
+            "z_lin": 0.528,
+            "z_quad": 0.913,
+            "p_nom": 0.2058,
+            "p_fwer": 0.7502,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.568,
+            "z_lin": 0.494,
+            "z_quad": 0.558,
+            "p_nom": 0.2597,
+            "p_fwer": 0.8302,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 0.047,
+            "z_lin": 0.394,
+            "z_quad": -0.305,
+            "p_nom": 0.4436,
+            "p_fwer": 0.963,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.166,
+            "z_lin": 0.015,
+            "z_quad": -0.325,
+            "p_nom": 0.5365,
+            "p_fwer": 0.985,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": -0.223,
+            "z_lin": 0.235,
+            "z_quad": -0.65,
+            "p_nom": 0.5445,
+            "p_fwer": 0.987,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.025,
+            "z_lin": 0.475,
+            "z_quad": -0.429,
+            "p_nom": 0.4635,
+            "p_fwer": 0.966,
+            "sig": false
+          }
+        ],
+        "sig_spots": 1
+      }
+    },
+    "UK_GW": {
+      "chip1": {
+        "n_samples": 764,
+        "null_h2_bg": 0.6232,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.118,
+            "z_lin": 0.557,
+            "z_quad": -0.336,
+            "p_nom": 0.4306,
+            "p_fwer": 0.9201,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.607,
+            "z_lin": -0.642,
+            "z_quad": -0.496,
+            "p_nom": 0.7133,
+            "p_fwer": 0.991,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -1.486,
+            "z_lin": -1.533,
+            "z_quad": -1.242,
+            "p_nom": 0.9451,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.203,
+            "z_lin": -0.093,
+            "z_quad": -0.286,
+            "p_nom": 0.5485,
+            "p_fwer": 0.972,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.492,
+            "z_lin": -0.194,
+            "z_quad": -0.725,
+            "p_nom": 0.6733,
+            "p_fwer": 0.987,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 0.108,
+            "z_lin": 0.102,
+            "z_quad": 0.1,
+            "p_nom": 0.4176,
+            "p_fwer": 0.9201,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.041,
+            "z_lin": -0.078,
+            "z_quad": -0.0,
+            "p_nom": 0.4755,
+            "p_fwer": 0.9461,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -1.119,
+            "z_lin": -0.391,
+            "z_quad": -1.709,
+            "p_nom": 0.8681,
+            "p_fwer": 1.0,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 764,
+        "null_h2_bg": 0.6232,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.379,
+            "z_lin": -0.265,
+            "z_quad": 0.972,
+            "p_nom": 0.3167,
+            "p_fwer": 0.8881,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.121,
+            "z_lin": 0.525,
+            "z_quad": -0.299,
+            "p_nom": 0.4176,
+            "p_fwer": 0.9431,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -1.023,
+            "z_lin": -1.245,
+            "z_quad": -0.674,
+            "p_nom": 0.8631,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.181,
+            "z_lin": 0.711,
+            "z_quad": -0.374,
+            "p_nom": 0.4086,
+            "p_fwer": 0.9361,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -1.264,
+            "z_lin": -1.151,
+            "z_quad": -1.196,
+            "p_nom": 0.9071,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -0.853,
+            "z_lin": -0.633,
+            "z_quad": -0.972,
+            "p_nom": 0.8012,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.846,
+            "z_lin": 1.135,
+            "z_quad": 0.441,
+            "p_nom": 0.1968,
+            "p_fwer": 0.6933,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 0.252,
+            "z_lin": 0.344,
+            "z_quad": 0.127,
+            "p_nom": 0.3626,
+            "p_fwer": 0.9161,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 764,
+        "null_h2_bg": 0.6232,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.205,
+            "z_lin": 0.455,
+            "z_quad": -0.075,
+            "p_nom": 0.3846,
+            "p_fwer": 0.9221,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -1.118,
+            "z_lin": -1.115,
+            "z_quad": -0.985,
+            "p_nom": 0.8871,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.129,
+            "z_lin": 0.02,
+            "z_quad": 0.22,
+            "p_nom": 0.3916,
+            "p_fwer": 0.9361,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": -0.877,
+            "z_lin": -0.682,
+            "z_quad": -0.958,
+            "p_nom": 0.8092,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.733,
+            "z_lin": -0.534,
+            "z_quad": -0.837,
+            "p_nom": 0.7652,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.567,
+            "z_lin": -0.427,
+            "z_quad": -0.64,
+            "p_nom": 0.6843,
+            "p_fwer": 0.996,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.658,
+            "z_lin": 0.869,
+            "z_quad": 0.362,
+            "p_nom": 0.2498,
+            "p_fwer": 0.7742,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.844,
+            "z_lin": 0.783,
+            "z_quad": 0.794,
+            "p_nom": 0.2068,
+            "p_fwer": 0.6963,
+            "sig": false
+          }
+        ],
+        "sig_spots": 1
+      }
+    },
+    "CN_GLng": {
+      "chip1": {
+        "n_samples": 745,
+        "null_h2_bg": 0.6542,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.124,
+            "z_lin": 0.175,
+            "z_quad": -0.407,
+            "p_nom": 0.5215,
+            "p_fwer": 0.967,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.674,
+            "z_lin": -0.811,
+            "z_quad": -0.438,
+            "p_nom": 0.7473,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -0.926,
+            "z_lin": -0.911,
+            "z_quad": -0.795,
+            "p_nom": 0.8302,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 1.428,
+            "z_lin": 1.65,
+            "z_quad": 1.022,
+            "p_nom": 0.0829,
+            "p_fwer": 0.3786,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": 0.282,
+            "z_lin": 0.257,
+            "z_quad": 0.271,
+            "p_nom": 0.3806,
+            "p_fwer": 0.8891,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 2.216,
+            "z_lin": 2.27,
+            "z_quad": 1.883,
+            "p_nom": 0.022,
+            "p_fwer": 0.1279,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.694,
+            "z_lin": -0.776,
+            "z_quad": -0.518,
+            "p_nom": 0.7423,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.169,
+            "z_lin": 0.147,
+            "z_quad": -0.462,
+            "p_nom": 0.5365,
+            "p_fwer": 0.974,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 745,
+        "null_h2_bg": 0.6542,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 1.957,
+            "z_lin": 1.094,
+            "z_quad": 2.547,
+            "p_nom": 0.031,
+            "p_fwer": 0.2058,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.54,
+            "z_lin": -0.461,
+            "z_quad": -0.551,
+            "p_nom": 0.6953,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.584,
+            "z_lin": -0.712,
+            "z_quad": -0.37,
+            "p_nom": 0.6983,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -0.34,
+            "z_lin": -0.255,
+            "z_quad": -0.384,
+            "p_nom": 0.6044,
+            "p_fwer": 0.991,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 1.053,
+            "z_lin": 1.658,
+            "z_quad": 0.307,
+            "p_nom": 0.1479,
+            "p_fwer": 0.6094,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -0.782,
+            "z_lin": -0.554,
+            "z_quad": -0.892,
+            "p_nom": 0.7752,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -0.896,
+            "z_lin": -0.906,
+            "z_quad": -0.779,
+            "p_nom": 0.8152,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 1.616,
+            "z_lin": 1.604,
+            "z_quad": 1.42,
+            "p_nom": 0.0609,
+            "p_fwer": 0.3137,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 745,
+        "null_h2_bg": 0.6542,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.581,
+            "z_lin": 0.687,
+            "z_quad": 0.395,
+            "p_nom": 0.2617,
+            "p_fwer": 0.8072,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.63,
+            "z_lin": -0.818,
+            "z_quad": -0.348,
+            "p_nom": 0.7343,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.493,
+            "z_lin": 0.764,
+            "z_quad": 0.15,
+            "p_nom": 0.2837,
+            "p_fwer": 0.8382,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 1.0,
+            "z_lin": 1.386,
+            "z_quad": 0.48,
+            "p_nom": 0.1479,
+            "p_fwer": 0.6084,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 1.191,
+            "z_lin": 1.27,
+            "z_quad": 0.947,
+            "p_nom": 0.1209,
+            "p_fwer": 0.5145,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.576,
+            "z_lin": -0.721,
+            "z_quad": -0.347,
+            "p_nom": 0.7083,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.274,
+            "z_lin": 0.536,
+            "z_quad": -0.026,
+            "p_nom": 0.3776,
+            "p_fwer": 0.9051,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.958,
+            "z_lin": 0.944,
+            "z_quad": 0.844,
+            "p_nom": 0.1518,
+            "p_fwer": 0.6254,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "CN_GWid": {
+      "chip1": {
+        "n_samples": 745,
+        "null_h2_bg": 0.59,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.809,
+            "z_lin": -0.86,
+            "z_quad": -0.653,
+            "p_nom": 0.7772,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.956,
+            "z_lin": -1.468,
+            "z_quad": -0.319,
+            "p_nom": 0.8272,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -0.684,
+            "z_lin": -1.137,
+            "z_quad": -0.139,
+            "p_nom": 0.7562,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 0.264,
+            "z_lin": 0.445,
+            "z_quad": 0.042,
+            "p_nom": 0.3487,
+            "p_fwer": 0.8961,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.915,
+            "z_lin": -0.864,
+            "z_quad": -0.836,
+            "p_nom": 0.8122,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -0.975,
+            "z_lin": -0.898,
+            "z_quad": -0.894,
+            "p_nom": 0.8392,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -0.118,
+            "z_lin": -0.512,
+            "z_quad": 0.29,
+            "p_nom": 0.5095,
+            "p_fwer": 0.973,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": 0.642,
+            "z_lin": 0.487,
+            "z_quad": 0.712,
+            "p_nom": 0.2478,
+            "p_fwer": 0.7622,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 745,
+        "null_h2_bg": 0.59,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": -0.335,
+            "z_lin": -0.252,
+            "z_quad": -0.367,
+            "p_nom": 0.6104,
+            "p_fwer": 0.996,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.735,
+            "z_lin": -0.921,
+            "z_quad": -0.456,
+            "p_nom": 0.7622,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -1.195,
+            "z_lin": -1.772,
+            "z_quad": -0.459,
+            "p_nom": 0.9061,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -1.095,
+            "z_lin": -1.466,
+            "z_quad": -0.588,
+            "p_nom": 0.8721,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 1.623,
+            "z_lin": 1.368,
+            "z_quad": 1.655,
+            "p_nom": 0.0659,
+            "p_fwer": 0.3277,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 0.165,
+            "z_lin": -0.42,
+            "z_quad": 0.727,
+            "p_nom": 0.4126,
+            "p_fwer": 0.9471,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -1.159,
+            "z_lin": -1.259,
+            "z_quad": -0.911,
+            "p_nom": 0.8811,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 0.889,
+            "z_lin": 0.854,
+            "z_quad": 0.786,
+            "p_nom": 0.1848,
+            "p_fwer": 0.6893,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 745,
+        "null_h2_bg": 0.59,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.884,
+            "z_lin": 1.017,
+            "z_quad": 0.628,
+            "p_nom": 0.1708,
+            "p_fwer": 0.6643,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.93,
+            "z_lin": -1.477,
+            "z_quad": -0.265,
+            "p_nom": 0.8342,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.2,
+            "z_lin": -0.406,
+            "z_quad": 0.033,
+            "p_nom": 0.5504,
+            "p_fwer": 0.986,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.234,
+            "z_lin": 0.202,
+            "z_quad": 0.234,
+            "p_nom": 0.3636,
+            "p_fwer": 0.9171,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.082,
+            "z_lin": -0.074,
+            "z_quad": -0.077,
+            "p_nom": 0.4985,
+            "p_fwer": 0.977,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.236,
+            "z_lin": -0.475,
+            "z_quad": 0.037,
+            "p_nom": 0.5724,
+            "p_fwer": 0.989,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 1.64,
+            "z_lin": 1.563,
+            "z_quad": 1.49,
+            "p_nom": 0.0629,
+            "p_fwer": 0.3157,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 1.183,
+            "z_lin": 0.99,
+            "z_quad": 1.21,
+            "p_nom": 0.1189,
+            "p_fwer": 0.5165,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "CN_GW": {
+      "chip1": {
+        "n_samples": 747,
+        "null_h2_bg": 0.5854,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.689,
+            "z_lin": -0.719,
+            "z_quad": -0.568,
+            "p_nom": 0.7433,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.676,
+            "z_lin": -0.099,
+            "z_quad": -1.164,
+            "p_nom": 0.7403,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -1.152,
+            "z_lin": -0.61,
+            "z_quad": -1.538,
+            "p_nom": 0.8861,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.315,
+            "z_lin": -0.202,
+            "z_quad": -0.379,
+            "p_nom": 0.5834,
+            "p_fwer": 0.988,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.671,
+            "z_lin": -0.743,
+            "z_quad": -0.5,
+            "p_nom": 0.7463,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -0.549,
+            "z_lin": -0.527,
+            "z_quad": -0.488,
+            "p_nom": 0.7033,
+            "p_fwer": 0.992,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": -1.446,
+            "z_lin": -1.78,
+            "z_quad": -0.898,
+            "p_nom": 0.9391,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": 0.309,
+            "z_lin": 0.884,
+            "z_quad": -0.31,
+            "p_nom": 0.3686,
+            "p_fwer": 0.8871,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 747,
+        "null_h2_bg": 0.5854,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": -0.273,
+            "z_lin": -0.34,
+            "z_quad": -0.165,
+            "p_nom": 0.5934,
+            "p_fwer": 0.989,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.786,
+            "z_lin": -0.997,
+            "z_quad": -0.466,
+            "p_nom": 0.7812,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.801,
+            "z_lin": -0.322,
+            "z_quad": -1.175,
+            "p_nom": 0.7882,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": -1.175,
+            "z_lin": -1.512,
+            "z_quad": -0.673,
+            "p_nom": 0.9051,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 0.893,
+            "z_lin": 0.957,
+            "z_quad": 0.694,
+            "p_nom": 0.1868,
+            "p_fwer": 0.6863,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": -1.12,
+            "z_lin": -1.2,
+            "z_quad": -0.873,
+            "p_nom": 0.8751,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": -1.216,
+            "z_lin": -1.276,
+            "z_quad": -1.003,
+            "p_nom": 0.8921,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -0.2,
+            "z_lin": -0.263,
+            "z_quad": -0.106,
+            "p_nom": 0.5475,
+            "p_fwer": 0.986,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 747,
+        "null_h2_bg": 0.5854,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.158,
+            "z_lin": -0.056,
+            "z_quad": 0.354,
+            "p_nom": 0.3826,
+            "p_fwer": 0.9301,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.181,
+            "z_lin": 0.422,
+            "z_quad": -0.761,
+            "p_nom": 0.5085,
+            "p_fwer": 0.975,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.271,
+            "z_lin": -0.215,
+            "z_quad": -0.285,
+            "p_nom": 0.5834,
+            "p_fwer": 0.985,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.187,
+            "z_lin": 0.751,
+            "z_quad": -0.403,
+            "p_nom": 0.4016,
+            "p_fwer": 0.9271,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -1.2,
+            "z_lin": -1.373,
+            "z_quad": -0.859,
+            "p_nom": 0.8881,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.173,
+            "z_lin": 0.406,
+            "z_quad": -0.729,
+            "p_nom": 0.5325,
+            "p_fwer": 0.974,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 0.432,
+            "z_lin": 0.047,
+            "z_quad": 0.762,
+            "p_nom": 0.3087,
+            "p_fwer": 0.8521,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.798,
+            "z_lin": 0.153,
+            "z_quad": 1.338,
+            "p_nom": 0.2018,
+            "p_fwer": 0.7173,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_Gprot": {
+      "chip1": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4303,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.078,
+            "z_lin": 0.042,
+            "z_quad": -0.189,
+            "p_nom": 0.5105,
+            "p_fwer": 0.96,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": -0.939,
+            "z_lin": -1.099,
+            "z_quad": -0.67,
+            "p_nom": 0.8382,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": -0.383,
+            "z_lin": -0.334,
+            "z_quad": -0.385,
+            "p_nom": 0.6434,
+            "p_fwer": 0.983,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 0.967,
+            "z_lin": 1.081,
+            "z_quad": 0.74,
+            "p_nom": 0.1538,
+            "p_fwer": 0.6064,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.191,
+            "z_lin": 0.215,
+            "z_quad": -0.574,
+            "p_nom": 0.5674,
+            "p_fwer": 0.972,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 1.297,
+            "z_lin": 1.584,
+            "z_quad": 0.865,
+            "p_nom": 0.1039,
+            "p_fwer": 0.4326,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": 0.343,
+            "z_lin": 0.162,
+            "z_quad": 0.481,
+            "p_nom": 0.3387,
+            "p_fwer": 0.8641,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": 0.694,
+            "z_lin": 0.255,
+            "z_quad": 1.054,
+            "p_nom": 0.2358,
+            "p_fwer": 0.7193,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4303,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.828,
+            "z_lin": 0.815,
+            "z_quad": 0.733,
+            "p_nom": 0.1818,
+            "p_fwer": 0.7163,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.628,
+            "z_lin": 0.791,
+            "z_quad": 0.392,
+            "p_nom": 0.2517,
+            "p_fwer": 0.8082,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": -0.819,
+            "z_lin": -0.772,
+            "z_quad": -0.765,
+            "p_nom": 0.8102,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.154,
+            "z_lin": -0.189,
+            "z_quad": 0.478,
+            "p_nom": 0.4246,
+            "p_fwer": 0.9371,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -0.37,
+            "z_lin": 0.194,
+            "z_quad": -0.887,
+            "p_nom": 0.6184,
+            "p_fwer": 0.991,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 1.287,
+            "z_lin": 0.853,
+            "z_quad": 1.549,
+            "p_nom": 0.1109,
+            "p_fwer": 0.4955,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.277,
+            "z_lin": 0.123,
+            "z_quad": 0.398,
+            "p_nom": 0.3536,
+            "p_fwer": 0.9101,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 0.902,
+            "z_lin": 1.031,
+            "z_quad": 0.672,
+            "p_nom": 0.1688,
+            "p_fwer": 0.6803,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4303,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.513,
+            "z_lin": 0.401,
+            "z_quad": 0.568,
+            "p_nom": 0.2557,
+            "p_fwer": 0.8042,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": -0.637,
+            "z_lin": -0.711,
+            "z_quad": -0.487,
+            "p_nom": 0.7323,
+            "p_fwer": 0.999,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.117,
+            "z_lin": 0.473,
+            "z_quad": -0.254,
+            "p_nom": 0.4126,
+            "p_fwer": 0.9231,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": 0.257,
+            "z_lin": 0.682,
+            "z_quad": -0.2,
+            "p_nom": 0.3487,
+            "p_fwer": 0.8861,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 1.456,
+            "z_lin": 1.686,
+            "z_quad": 1.049,
+            "p_nom": 0.0919,
+            "p_fwer": 0.4006,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": -0.358,
+            "z_lin": -0.505,
+            "z_quad": -0.167,
+            "p_nom": 0.6074,
+            "p_fwer": 0.993,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": -0.072,
+            "z_lin": -0.264,
+            "z_quad": 0.13,
+            "p_nom": 0.4845,
+            "p_fwer": 0.963,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 0.187,
+            "z_lin": -0.175,
+            "z_quad": 0.525,
+            "p_nom": 0.3906,
+            "p_fwer": 0.9121,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_GStarch": {
+      "chip1": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4928,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": 0.124,
+            "z_lin": 0.213,
+            "z_quad": 0.02,
+            "p_nom": 0.4356,
+            "p_fwer": 0.9141,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": 0.143,
+            "z_lin": 0.09,
+            "z_quad": 0.178,
+            "p_nom": 0.4026,
+            "p_fwer": 0.9121,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.862,
+            "z_lin": 0.742,
+            "z_quad": 0.867,
+            "p_nom": 0.1898,
+            "p_fwer": 0.6583,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": 1.31,
+            "z_lin": 1.45,
+            "z_quad": 1.009,
+            "p_nom": 0.1069,
+            "p_fwer": 0.4545,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": -0.134,
+            "z_lin": 0.44,
+            "z_quad": -0.69,
+            "p_nom": 0.5285,
+            "p_fwer": 0.961,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": 1.695,
+            "z_lin": 2.049,
+            "z_quad": 1.131,
+            "p_nom": 0.0519,
+            "p_fwer": 0.2857,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": 1.123,
+            "z_lin": 0.876,
+            "z_quad": 1.232,
+            "p_nom": 0.1299,
+            "p_fwer": 0.5425,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": 1.043,
+            "z_lin": 0.362,
+            "z_quad": 1.596,
+            "p_nom": 0.1518,
+            "p_fwer": 0.5824,
+            "sig": false
+          }
+        ],
+        "sig_spots": 1
+      },
+      "chip2": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4928,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": 0.909,
+            "z_lin": 1.257,
+            "z_quad": 0.437,
+            "p_nom": 0.1818,
+            "p_fwer": 0.6733,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": 0.45,
+            "z_lin": 0.479,
+            "z_quad": 0.364,
+            "p_nom": 0.3137,
+            "p_fwer": 0.8591,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 0.39,
+            "z_lin": 0.536,
+            "z_quad": 0.192,
+            "p_nom": 0.3087,
+            "p_fwer": 0.8761,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.204,
+            "z_lin": -0.04,
+            "z_quad": 0.423,
+            "p_nom": 0.3906,
+            "p_fwer": 0.9181,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": -0.5,
+            "z_lin": -0.04,
+            "z_quad": -0.898,
+            "p_nom": 0.6683,
+            "p_fwer": 0.998,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 1.633,
+            "z_lin": 1.179,
+            "z_quad": 1.873,
+            "p_nom": 0.0639,
+            "p_fwer": 0.3277,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.536,
+            "z_lin": 0.475,
+            "z_quad": 0.529,
+            "p_nom": 0.2817,
+            "p_fwer": 0.8342,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": 1.107,
+            "z_lin": 1.374,
+            "z_quad": 0.703,
+            "p_nom": 0.1389,
+            "p_fwer": 0.5744,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 740,
+        "null_h2_bg": 0.4928,
+        "major_peaks": [],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": -0.017,
+            "z_lin": -0.195,
+            "z_quad": 0.162,
+            "p_nom": 0.4456,
+            "p_fwer": 0.9431,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 0.474,
+            "z_lin": 0.441,
+            "z_quad": 0.443,
+            "p_nom": 0.2737,
+            "p_fwer": 0.8342,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": -0.271,
+            "z_lin": -0.041,
+            "z_quad": -0.465,
+            "p_nom": 0.5744,
+            "p_fwer": 0.979,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": -0.2,
+            "z_lin": 0.076,
+            "z_quad": -0.45,
+            "p_nom": 0.5445,
+            "p_fwer": 0.972,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": 1.425,
+            "z_lin": 1.861,
+            "z_quad": 0.793,
+            "p_nom": 0.0859,
+            "p_fwer": 0.4046,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 0.447,
+            "z_lin": 0.455,
+            "z_quad": 0.381,
+            "p_nom": 0.3137,
+            "p_fwer": 0.8422,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": -0.565,
+            "z_lin": -0.998,
+            "z_quad": -0.062,
+            "p_nom": 0.6933,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": -0.43,
+            "z_lin": -0.998,
+            "z_quad": 0.188,
+            "p_nom": 0.6494,
+            "p_fwer": 0.992,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    },
+    "UK_GHrd": {
+      "chip1": {
+        "n_samples": 781,
+        "null_h2_bg": 0.7527,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5D02G004400",
+            "z": 8.93,
+            "pve": 0.315
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.92,
+            "z_omni": -0.106,
+            "z_lin": -0.481,
+            "z_quad": 0.282,
+            "p_nom": 0.5385,
+            "p_fwer": 0.955,
+            "sig": false
+          },
+          {
+            "name": "D1:Mixed",
+            "area_pct": 19.82,
+            "z_omni": 0.355,
+            "z_lin": 0.27,
+            "z_quad": 0.395,
+            "p_nom": 0.3417,
+            "p_fwer": 0.8711,
+            "sig": false
+          },
+          {
+            "name": "D2:Embryo_LEA(3)",
+            "area_pct": 13.72,
+            "z_omni": 0.507,
+            "z_lin": 0.177,
+            "z_quad": 0.774,
+            "p_nom": 0.2907,
+            "p_fwer": 0.8242,
+            "sig": false
+          },
+          {
+            "name": "D3:Aleurone_LTP(9)",
+            "area_pct": 10.69,
+            "z_omni": -0.389,
+            "z_lin": -0.664,
+            "z_quad": -0.066,
+            "p_nom": 0.6304,
+            "p_fwer": 0.99,
+            "sig": false
+          },
+          {
+            "name": "D4:Storage_Endo(10)",
+            "area_pct": 10.63,
+            "z_omni": 0.483,
+            "z_lin": 0.711,
+            "z_quad": 0.18,
+            "p_nom": 0.3087,
+            "p_fwer": 0.8282,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(14)",
+            "area_pct": 8.31,
+            "z_omni": -0.655,
+            "z_lin": -0.666,
+            "z_quad": -0.554,
+            "p_nom": 0.7373,
+            "p_fwer": 0.996,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(13)",
+            "area_pct": 7.34,
+            "z_omni": 0.203,
+            "z_lin": -0.246,
+            "z_quad": 0.625,
+            "p_nom": 0.3746,
+            "p_fwer": 0.9141,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(12)",
+            "area_pct": 4.57,
+            "z_omni": -0.671,
+            "z_lin": -0.561,
+            "z_quad": -0.698,
+            "p_nom": 0.7373,
+            "p_fwer": 0.996,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip2": {
+        "n_samples": 781,
+        "null_h2_bg": 0.7527,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5D02G004400",
+            "z": 8.93,
+            "pve": 0.315
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(20)",
+            "area_pct": 24.29,
+            "z_omni": -0.39,
+            "z_lin": 0.064,
+            "z_quad": -0.788,
+            "p_nom": 0.6394,
+            "p_fwer": 0.995,
+            "sig": false
+          },
+          {
+            "name": "D1:Storage_Endo(15)",
+            "area_pct": 15.43,
+            "z_omni": -0.811,
+            "z_lin": -1.003,
+            "z_quad": -0.516,
+            "p_nom": 0.7872,
+            "p_fwer": 1.0,
+            "sig": false
+          },
+          {
+            "name": "D2:Mixed",
+            "area_pct": 13.22,
+            "z_omni": 1.143,
+            "z_lin": 1.066,
+            "z_quad": 1.071,
+            "p_nom": 0.1239,
+            "p_fwer": 0.5475,
+            "sig": false
+          },
+          {
+            "name": "D3:Storage_Endo(16)",
+            "area_pct": 12.28,
+            "z_omni": 0.415,
+            "z_lin": 0.056,
+            "z_quad": 0.72,
+            "p_nom": 0.3347,
+            "p_fwer": 0.8771,
+            "sig": false
+          },
+          {
+            "name": "D4:NP_PCD(4)",
+            "area_pct": 9.96,
+            "z_omni": 1.322,
+            "z_lin": 1.24,
+            "z_quad": 1.234,
+            "p_nom": 0.0999,
+            "p_fwer": 0.4625,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(4)",
+            "area_pct": 9.03,
+            "z_omni": 0.01,
+            "z_lin": -0.337,
+            "z_quad": 0.356,
+            "p_nom": 0.4765,
+            "p_fwer": 0.961,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(3)",
+            "area_pct": 8.97,
+            "z_omni": 0.513,
+            "z_lin": 0.34,
+            "z_quad": 0.619,
+            "p_nom": 0.2777,
+            "p_fwer": 0.8412,
+            "sig": false
+          },
+          {
+            "name": "D7:Aleurone_LTP(9)",
+            "area_pct": 6.83,
+            "z_omni": -0.63,
+            "z_lin": -0.736,
+            "z_quad": -0.45,
+            "p_nom": 0.7313,
+            "p_fwer": 0.998,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      },
+      "chip4": {
+        "n_samples": 781,
+        "null_h2_bg": 0.7527,
+        "major_peaks": [
+          {
+            "gene": "TraesCS5D02G004400",
+            "z": 8.93,
+            "pve": 0.315
+          }
+        ],
+        "domains": [
+          {
+            "name": "D0:Storage_Endo(27)",
+            "area_pct": 30.57,
+            "z_omni": 0.466,
+            "z_lin": 0.115,
+            "z_quad": 0.75,
+            "p_nom": 0.2797,
+            "p_fwer": 0.8412,
+            "sig": false
+          },
+          {
+            "name": "D1:Embryo_LEA(2)",
+            "area_pct": 21.47,
+            "z_omni": 1.128,
+            "z_lin": 1.13,
+            "z_quad": 0.973,
+            "p_nom": 0.1269,
+            "p_fwer": 0.5514,
+            "sig": false
+          },
+          {
+            "name": "D2:Aleurone_LTP(5)",
+            "area_pct": 15.25,
+            "z_omni": 0.452,
+            "z_lin": 0.18,
+            "z_quad": 0.659,
+            "p_nom": 0.2797,
+            "p_fwer": 0.8452,
+            "sig": false
+          },
+          {
+            "name": "D3:ETC_Sugar(3)",
+            "area_pct": 10.29,
+            "z_omni": -0.141,
+            "z_lin": 0.023,
+            "z_quad": -0.29,
+            "p_nom": 0.5335,
+            "p_fwer": 0.983,
+            "sig": false
+          },
+          {
+            "name": "D4:Aleurone_LTP(6)",
+            "area_pct": 6.54,
+            "z_omni": -0.6,
+            "z_lin": -0.641,
+            "z_quad": -0.483,
+            "p_nom": 0.7103,
+            "p_fwer": 0.997,
+            "sig": false
+          },
+          {
+            "name": "D5:Storage_Endo(11)",
+            "area_pct": 5.99,
+            "z_omni": 0.78,
+            "z_lin": 0.453,
+            "z_quad": 1.009,
+            "p_nom": 0.2138,
+            "p_fwer": 0.7163,
+            "sig": false
+          },
+          {
+            "name": "D6:Storage_Endo(31)",
+            "area_pct": 4.97,
+            "z_omni": 1.258,
+            "z_lin": 0.667,
+            "z_quad": 1.695,
+            "p_nom": 0.1139,
+            "p_fwer": 0.4805,
+            "sig": false
+          },
+          {
+            "name": "D7:Storage_Endo(28)",
+            "area_pct": 4.91,
+            "z_omni": 1.726,
+            "z_lin": 1.014,
+            "z_quad": 2.209,
+            "p_nom": 0.0549,
+            "p_fwer": 0.2937,
+            "sig": false
+          }
+        ],
+        "sig_spots": 0
+      }
+    }
+  },
+  "gfblup": {
+    "UK_GW": {
+      "n": 764,
+      "r_gblup": 0.5549,
+      "r_gfblup": 0.5433,
+      "delta_r": -0.0116,
+      "partial_r_gblup": 0.2695,
+      "partial_r_gfblup": 0.2437,
+      "delta_partial_r": -0.0258,
+      "p_paired": 0.9197
+    },
+    "UK_GWid": {
+      "n": 764,
+      "r_gblup": 0.4481,
+      "r_gfblup": 0.4321,
+      "delta_r": -0.0159,
+      "partial_r_gblup": 0.1225,
+      "partial_r_gfblup": 0.0729,
+      "delta_partial_r": -0.0496,
+      "p_paired": 0.9772
+    },
+    "UK_GLng": {
+      "n": 764,
+      "r_gblup": 0.5896,
+      "r_gfblup": 0.5833,
+      "delta_r": -0.0063,
+      "partial_r_gblup": 0.3243,
+      "partial_r_gfblup": 0.3127,
+      "delta_partial_r": -0.0116,
+      "p_paired": 0.6623
+    },
+    "UK_Gprot": {
+      "n": 740,
+      "r_gblup": 0.187,
+      "r_gfblup": 0.1798,
+      "delta_r": -0.0072,
+      "partial_r_gblup": 0.0003,
+      "partial_r_gfblup": -0.0222,
+      "delta_partial_r": -0.0225,
+      "p_paired": 0.8985
+    },
+    "UK_GStarch": {
+      "n": 740,
+      "r_gblup": 0.2322,
+      "r_gfblup": 0.2232,
+      "delta_r": -0.009,
+      "partial_r_gblup": 0.0631,
+      "partial_r_gfblup": 0.0382,
+      "delta_partial_r": -0.0249,
+      "p_paired": 0.9608
+    },
+    "CN_GW": {
+      "n": 747,
+      "r_gblup": 0.6481,
+      "r_gfblup": 0.6434,
+      "delta_r": -0.0046,
+      "partial_r_gblup": 0.3936,
+      "partial_r_gfblup": 0.3821,
+      "delta_partial_r": -0.0115,
+      "p_paired": 0.7591
+    },
+    "CN_GWid": {
+      "n": 745,
+      "r_gblup": 0.5967,
+      "r_gfblup": 0.596,
+      "delta_r": -0.0007,
+      "partial_r_gblup": 0.3664,
+      "partial_r_gfblup": 0.3613,
+      "delta_partial_r": -0.005,
+      "p_paired": 0.3053
+    },
+    "CN_GLng": {
+      "n": 745,
+      "r_gblup": 0.6457,
+      "r_gfblup": 0.6386,
+      "delta_r": -0.0071,
+      "partial_r_gblup": 0.3918,
+      "partial_r_gfblup": 0.3704,
+      "delta_partial_r": -0.0214,
+      "p_paired": 0.8991
+    }
+  },
+  "bivariate": {
+    "UK_GLng_vs_UK_GWid": {
+      "n_overlap": 769,
+      "null_rg_bg": 0.41,
+      "domains": [
+        {
+          "name": "D0:Storage_Endo(20)",
+          "rg": null,
+          "co_param_z": -0.12,
+          "co_param_p": 0.8862
+        },
+        {
+          "name": "D1:Mixed",
+          "rg": 0.632,
+          "co_param_z": 0.23,
+          "co_param_p": 0.8204
+        },
+        {
+          "name": "D2:Embryo_LEA(3)",
+          "rg": null,
+          "co_param_z": -0.5,
+          "co_param_p": 0.5868
+        },
+        {
+          "name": "D3:Aleurone_LTP(9)",
+          "rg": null,
+          "co_param_z": 0.83,
+          "co_param_p": 0.3932
+        },
+        {
+          "name": "D4:Storage_Endo(10)",
+          "rg": null,
+          "co_param_z": -1.24,
+          "co_param_p": 0.2116
+        },
+        {
+          "name": "D5:Storage_Endo(14)",
+          "rg": 0.909,
+          "co_param_z": 0.9,
+          "co_param_p": 0.3713
+        },
+        {
+          "name": "D6:Storage_Endo(13)",
+          "rg": -0.431,
+          "co_param_z": -0.54,
+          "co_param_p": 0.5808
+        },
+        {
+          "name": "D7:Storage_Endo(12)",
+          "rg": null,
+          "co_param_z": -0.18,
+          "co_param_p": 0.8683
+        }
+      ]
+    },
+    "UK_GW_vs_UK_GWid": {
+      "n_overlap": 769,
+      "null_rg_bg": 0.805,
+      "domains": [
+        {
+          "name": "D0:Storage_Endo(20)",
+          "rg": 0.745,
+          "co_param_z": -0.87,
+          "co_param_p": 0.3693
+        },
+        {
+          "name": "D1:Mixed",
+          "rg": 0.767,
+          "co_param_z": -0.23,
+          "co_param_p": 0.8523
+        },
+        {
+          "name": "D2:Embryo_LEA(3)",
+          "rg": null,
+          "co_param_z": -0.72,
+          "co_param_p": 0.475
+        },
+        {
+          "name": "D3:Aleurone_LTP(9)",
+          "rg": null,
+          "co_param_z": -0.55,
+          "co_param_p": 0.5848
+        },
+        {
+          "name": "D4:Storage_Endo(10)",
+          "rg": null,
+          "co_param_z": -1.11,
+          "co_param_p": 0.2555
+        },
+        {
+          "name": "D5:Storage_Endo(14)",
+          "rg": null,
+          "co_param_z": -0.6,
+          "co_param_p": 0.5529
+        },
+        {
+          "name": "D6:Storage_Endo(13)",
+          "rg": 0.823,
+          "co_param_z": -0.05,
+          "co_param_p": 0.9601
+        },
+        {
+          "name": "D7:Storage_Endo(12)",
+          "rg": 0.7,
+          "co_param_z": -0.56,
+          "co_param_p": 0.5749
+        }
+      ]
+    },
+    "UK_GW_vs_UK_GLng": {
+      "n_overlap": 769,
+      "null_rg_bg": 0.648,
+      "domains": [
+        {
+          "name": "D0:Storage_Endo(20)",
+          "rg": 0.821,
+          "co_param_z": 0.09,
+          "co_param_p": 0.9162
+        },
+        {
+          "name": "D1:Mixed",
+          "rg": 0.914,
+          "co_param_z": -0.47,
+          "co_param_p": 0.6607
+        },
+        {
+          "name": "D2:Embryo_LEA(3)",
+          "rg": null,
+          "co_param_z": -1.21,
+          "co_param_p": 0.2355
+        },
+        {
+          "name": "D3:Aleurone_LTP(9)",
+          "rg": null,
+          "co_param_z": 0.0,
+          "co_param_p": 1.0
+        },
+        {
+          "name": "D4:Storage_Endo(10)",
+          "rg": null,
+          "co_param_z": -1.04,
+          "co_param_p": 0.2754
+        },
+        {
+          "name": "D5:Storage_Endo(14)",
+          "rg": 0.82,
+          "co_param_z": 0.04,
+          "co_param_p": 0.976
+        },
+        {
+          "name": "D6:Storage_Endo(13)",
+          "rg": 0.035,
+          "co_param_z": 0.17,
+          "co_param_p": 0.8343
+        },
+        {
+          "name": "D7:Storage_Endo(12)",
+          "rg": null,
+          "co_param_z": -0.36,
+          "co_param_p": 0.7226
+        }
+      ]
+    },
+    "UK_Gprot_vs_UK_GStarch": {
+      "n_overlap": 745,
+      "null_rg_bg": -0.905,
+      "domains": [
+        {
+          "name": "D0:Storage_Endo(20)",
+          "rg": null,
+          "co_param_z": -0.07,
+          "co_param_p": 0.9381
+        },
+        {
+          "name": "D1:Mixed",
+          "rg": -0.862,
+          "co_param_z": -0.82,
+          "co_param_p": 0.4112
+        },
+        {
+          "name": "D2:Embryo_LEA(3)",
+          "rg": null,
+          "co_param_z": -0.84,
+          "co_param_p": 0.3932
+        },
+        {
+          "name": "D3:Aleurone_LTP(9)",
+          "rg": -0.931,
+          "co_param_z": -1.86,
+          "co_param_p": 0.0539
+        },
+        {
+          "name": "D4:Storage_Endo(10)",
+          "rg": null,
+          "co_param_z": -0.06,
+          "co_param_p": 0.9581
+        },
+        {
+          "name": "D5:Storage_Endo(14)",
+          "rg": -0.712,
+          "co_param_z": -1.77,
+          "co_param_p": 0.0719
+        },
+        {
+          "name": "D6:Storage_Endo(13)",
+          "rg": -0.912,
+          "co_param_z": -0.37,
+          "co_param_p": 0.7405
+        },
+        {
+          "name": "D7:Storage_Endo(12)",
+          "rg": -0.911,
+          "co_param_z": -2.1,
+          "co_param_p": 0.0419
+        }
+      ]
+    },
+    "CN_GLng_vs_CN_GWid": {
+      "n_overlap": 829,
+      "null_rg_bg": 0.531,
+      "domains": [
+        {
+          "name": "D0:Storage_Endo(20)",
+          "rg": null,
+          "co_param_z": 0.89,
+          "co_param_p": 0.3633
+        },
+        {
+          "name": "D1:Mixed",
+          "rg": 0.866,
+          "co_param_z": -0.59,
+          "co_param_p": 0.5269
+        },
+        {
+          "name": "D2:Embryo_LEA(3)",
+          "rg": -0.835,
+          "co_param_z": -0.93,
+          "co_param_p": 0.3513
+        },
+        {
+          "name": "D3:Aleurone_LTP(9)",
+          "rg": null,
+          "co_param_z": -0.6,
+          "co_param_p": 0.5429
+        },
+        {
+          "name": "D4:Storage_Endo(10)",
+          "rg": 0.867,
+          "co_param_z": -0.01,
+          "co_param_p": 0.99
+        },
+        {
+          "name": "D5:Storage_Endo(14)",
+          "rg": null,
+          "co_param_z": 0.04,
+          "co_param_p": 0.9641
+        },
+        {
+          "name": "D6:Storage_Endo(13)",
+          "rg": -0.033,
+          "co_param_z": 0.2,
+          "co_param_p": 0.8303
+        },
+        {
+          "name": "D7:Storage_Endo(12)",
+          "rg": null,
+          "co_param_z": 1.63,
+          "co_param_p": 0.0898
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 921.9
+}
